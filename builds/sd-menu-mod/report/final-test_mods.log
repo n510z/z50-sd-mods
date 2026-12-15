@@ -1,0 +1,3 @@
+DENDY 0 43 46 ['cede6384edac6b725dccfe102417567202fb63d795e0febb924b00be46f68859', '0df88c556fa7cd980daa7d128bbfa6786cd8b2c5f4afc890e10680c1ada7bdd9']
+DENDY 1 43 46 ['cede6384edac6b725dccfe102417567202fb63d795e0febb924b00be46f68859', '0df88c556fa7cd980daa7d128bbfa6786cd8b2c5f4afc890e10680c1ada7bdd9']
+PASS {'sha256': 'dedcd892655e18783bef27857ca6c46e13f5735b913794867a3d0c5ad1dd56c0', 'fixture': 'Unicorn C2.60, mocked SD, RTOS, key, screen and audio services', 'tabs': ['SETTINGS', 'VIDEO PROFILES', 'SD PICTURE CONTROL', 'APPS', 'GAMES', 'THEMES', 'LIVE GUIDES'], 'photo': ['SETTINGS', 'SD PICTURE CONTROL', 'APPS', 'GAMES', 'THEMES', 'PHOTO TOOLS', 'LIVE GUIDES'], 'toggles': True, 'reload': True, 'rate_and_mode': True, 'invalid_skipped': True, 'dendy_frames': [43, 43]}

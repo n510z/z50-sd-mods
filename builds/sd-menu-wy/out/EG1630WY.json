@@ -1,0 +1,81 @@
+{
+  "sha256": "c8818b6ad1ad420c6424dd29e05810547063c6b3c96e2eeb9640d5b31283d6cf",
+  "source_sha256": "75a1395208dbe7fee99d964452801e35780405432c7f6452f440e92c4adc5198",
+  "bytes": 31451870,
+  "edits": [
+    {
+      "address": "0x102f3f84",
+      "before": "19f1c4f9fcf734fe",
+      "after": "dff800f071eae111"
+    },
+    {
+      "address": "0x102f257c",
+      "before": "81f0faff63f097fc",
+      "after": "dff800f095eae111"
+    },
+    {
+      "address": "0x11e1a4f4",
+      "before": "4ff49b50",
+      "after": "4ff49c50"
+    },
+    {
+      "address": "0x11e1a506",
+      "before": "4ff49b51",
+      "after": "4ff49c51"
+    },
+    {
+      "address": "0x11e19732",
+      "before": "73b10a4b0b4a",
+      "after": "73b101207047"
+    },
+    {
+      "address": "0x11e152d8",
+      "before": "aa1e082a05d840f22113",
+      "after": "6a1e092a05d840f24323"
+    },
+    {
+      "address": "0x11e1402c",
+      "before": "06f0d2fb",
+      "after": "0af020fc"
+    },
+    {
+      "address": "0x11e14372",
+      "before": "06f089ff",
+      "after": "0af017fb"
+    },
+    {
+      "address": "0x11e1c91c",
+      "before": "f7f73cf9",
+      "after": "02f018f8"
+    },
+    {
+      "address": "0x11e15222",
+      "before": "fef7b9fc",
+      "after": "09f06dfb"
+    },
+    {
+      "address": "0x11e1cb44",
+      "before": "f7f728f8",
+      "after": "01f0dcfe"
+    }
+  ],
+  "append_address": "0x11e1e768",
+  "symbols": {
+    "sd_menu": 300010217,
+    "sd_mount": 299979129,
+    "sd_read_menu": 299973529,
+    "sd_tile_ok": 299986597,
+    "sd_pc_i": 299986533,
+    "sd_direct": 300006585,
+    "wy_lv": 300018289,
+    "wy_ready": 300018325,
+    "wy_start": 300018113,
+    "wy_scan": 300017921,
+    "wy_picker": 300018001,
+    "wy_restore": 300018085,
+    "wy_present": 300017777,
+    "sd_apply": 299977157
+  },
+  "crc_residue": 0,
+  "camera_verified": false
+}

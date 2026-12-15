@@ -1,0 +1,5 @@
+Z50_REC_LCD_DMA slot=0 y=ef194000 uv=ef2c1400 input=0
+Z50_REC_LCD_DMA slot=1 y=ef358000 uv=ef485400 input=0
+Z50_REC_LCD_DMA slot=2 y=ef51c000 uv=ef649400 input=0
+Z50_REC_LCD_DMA slot=3 y=ef6e0000 uv=ef80d400 input=0
+PASS LCD 4 banks, motion, padding, occupied planes, format and address guards

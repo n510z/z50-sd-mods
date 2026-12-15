@@ -1,0 +1,14 @@
+{
+  "name": "DSC_0068.MOV",
+  "sha256": "a896fe3bc2daae8ceed811f94132f2c12edf34ab54d58501f03add6ff9128b29",
+  "frames": 51,
+  "corrupt": 0,
+  "width": 3840,
+  "height": 2560,
+  "duration": 2.04,
+  "rate": "25/1",
+  "max_mean_jump_lower": 1.1479370915032678,
+  "mean_jump_2160": 0.9079861111111112,
+  "mean_jump_lower": 0.576929483251634,
+  "peak_y": 2174
+}

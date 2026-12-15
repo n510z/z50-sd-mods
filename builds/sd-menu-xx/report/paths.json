@@ -1,0 +1,53 @@
+{
+  "sha": "fe97a93241487dc2e870b0e989714313b0f2547f15a54aff180fad95647f7e3d",
+  "checks": 576,
+  "access": [
+    [
+      "open",
+      "A:\\MODS\\CONFIG\\NES.CFG"
+    ],
+    [
+      "list",
+      "A:\\MODS\\NES\\"
+    ],
+    [
+      "list",
+      "A:\\"
+    ],
+    [
+      "open",
+      "A:\\MODS\\NES\\SCROLL.NES"
+    ],
+    [
+      "close",
+      "A:\\MODS\\NES\\SCROLL.NES"
+    ],
+    [
+      "open",
+      "A:\\MODS\\CONFIG\\NES.CFG"
+    ],
+    [
+      "close",
+      "A:\\MODS\\CONFIG\\NES.CFG"
+    ],
+    [
+      "open",
+      "A:\\MODS\\LOGS\\NESLOG.TXT"
+    ],
+    [
+      "close",
+      "A:\\MODS\\LOGS\\NESLOG.TXT"
+    ]
+  ],
+  "frames": 34,
+  "writes": [
+    "A:\\MODS\\CONFIG\\NES.CFG",
+    "A:\\MODS\\LOGS\\NESLOG.TXT"
+  ],
+  "lines": [
+    " NES - CHOOSE A GAME",
+    "",
+    " > SCROLL.NES",
+    ""
+  ]
+}

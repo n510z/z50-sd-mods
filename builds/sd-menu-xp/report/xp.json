@@ -1,0 +1,150 @@
+{
+  "module": "d8ed5a5ddbd45c6e5529b0bda840ba8eede89e4f720ad4989bf0bca578b3e9dd",
+  "physical": false,
+  "scope": "XN CPU and relocated module, movie setter backend and SD, LCD, clock, heap and buttons simulated; physical XM layout samples",
+  "cases": {
+    "good": {
+      "actions": [
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "last_delay": 44,
+      "frames": 0,
+      "ms": 8640,
+      "status": "5b64f795ff8df403f97bd5c92eae4e88cdb15e98a3c1166ce6558157abb0b1be"
+    },
+    "unstable": {
+      "actions": [
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "last_delay": 46,
+      "frames": 0,
+      "ms": 9240,
+      "status": "5b64f795ff8df403f97bd5c92eae4e88cdb15e98a3c1166ce6558157abb0b1be"
+    },
+    "stuck": {
+      "actions": [
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "last_delay": 80,
+      "frames": 0,
+      "ms": 8140,
+      "status": "6a63e14aece0b1c09d00ade036b2c8a7e1b8d46c4dfe2bd2cbd477ace6267622"
+    },
+    "bad-cap": {
+      "actions": [
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "last_delay": 80,
+      "frames": 0,
+      "ms": 12240,
+      "status": "d507e0ee04b84b4d1c9fcebcbd5d47074111b967b0f2b5ae2fa4fe9742d51c90"
+    },
+    "interrupted": {
+      "actions": [
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "last_delay": 12,
+      "frames": 0,
+      "ms": 1320,
+      "status": ""
+    },
+    "already": {
+      "actions": [],
+      "last_delay": 5,
+      "frames": 0,
+      "ms": 640,
+      "status": "5b64f795ff8df403f97bd5c92eae4e88cdb15e98a3c1166ce6558157abb0b1be"
+    },
+    "busy": {
+      "actions": [],
+      "last_delay": 0,
+      "frames": 0,
+      "ms": 140,
+      "status": "afb8943752cde24d8a03e193ef17fceb59ce8f8fd1697eeeaf176f448fb2cd44"
+    },
+    "wrong": {
+      "actions": [],
+      "last_delay": 0,
+      "frames": 0,
+      "ms": 140,
+      "status": "87e46f5d718caa7d055745c7ad840baefa61a2994d5f4f60946ee01dc663a1b0"
+    },
+    "preview": {
+      "actions": [],
+      "last_delay": 0,
+      "frames": 51,
+      "ms": 2301,
+      "status": ""
+    },
+    "exit": {
+      "actions": [],
+      "last_delay": 0,
+      "frames": 3,
+      "ms": 321,
+      "status": ""
+    },
+    "pause": {
+      "actions": [],
+      "last_delay": 0,
+      "frames": 51,
+      "ms": 2341,
+      "status": ""
+    },
+    "og30": {
+      "actions": [],
+      "last_delay": 0,
+      "frames": 30,
+      "ms": 1301,
+      "status": ""
+    },
+    "short": {
+      "actions": [],
+      "last_delay": 0,
+      "frames": 1,
+      "ms": 221,
+      "status": ""
+    },
+    "missing": {
+      "actions": [],
+      "last_delay": 0,
+      "frames": 0,
+      "ms": 200,
+      "status": ""
+    }
+  }
+}

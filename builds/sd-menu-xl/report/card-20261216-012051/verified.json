@@ -1,0 +1,14 @@
+{
+  "release": "XL",
+  "files": 50,
+  "matched": 47,
+  "unchanged": 47,
+  "bin_index": 48,
+  "crc16": 0,
+  "backup": "EG1630XH.BIN",
+  "updated": {
+    "MOD06.Z50": "988c10472915005ace5f30d746aff5177781d1b7acd691bce0ae4e0add634ae7",
+    "PLAYDBG.NKA": "3bca7145e297bddb37d61d168be7ed9c4e167f65ad280c674f4996d2b9c42ffe",
+    "EG1630XL.BIN": "18cdd15777b234658cb9f701f669fa769e6feebfe3b5a8e26af060cd3fb5b495"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "device": "Z 50",
+  "version": "V2.60",
+  "operations": [
+    "0x1001",
+    "0x1002",
+    "0x1003",
+    "0x1006",
+    "0x1007",
+    "0x1008",
+    "0x1014",
+    "0x1015",
+    "0x1016",
+    "0x90c7",
+    "0x941c"
+  ],
+  "objects": {
+    "DSC_0015.MOV": {
+      "ptp_size": [
+        3840,
+        2160
+      ],
+      "length": 44369332,
+      "prior_card_header": {
+        "size": [
+          3840,
+          2160
+        ],
+        "rate": "25/1",
+        "frames": 63,
+        "duration": 2.52
+      }
+    },
+    "DSC_0016.MOV": {
+      "ptp_size": [
+        3840,
+        2160
+      ],
+      "length": 23559522,
+      "prior_card_header": {
+        "size": [
+          3840,
+          2160
+        ],
+        "rate": "25/1",
+        "frames": 30,
+        "duration": 1.2
+      }
+    },
+    "DSC_0017.MOV": {
+      "ptp_size": [
+        3840,
+        2160
+      ],
+      "length": 22716518,
+      "prior_card_header": {
+        "size": [
+          3840,
+          2160
+        ],
+        "rate": "25/1",
+        "frames": 30,
+        "duration": 1.2
+      }
+    },
+    "DSC_0018.MOV": {
+      "ptp_size": [
+        3840,
+        2160
+      ],
+      "length": 72426689,
+      "prior_card_header": {
+        "size": [
+          3840,
+          2160
+        ],
+        "rate": "25/1",
+        "frames": 108,
+        "duration": 4.32
+      }
+    },
+    "DSC_0019.MOV": {
+      "ptp_size": [
+        3216,
+        2160
+      ],
+      "length": 58338274,
+      "prior_card_header": {
+        "size": [
+          3840,
+          2560
+        ],
+        "rate": "25/1",
+        "frames": 81,
+        "duration": 3.24
+      }
+    },
+    "DSC_0021.MOV": {
+      "ptp_size": [
+        3216,
+        2160
+      ],
+      "length": 26352544,
+      "prior_card_header": {
+        "size": [
+          3840,
+          2560
+        ],
+        "rate": "25/1",
+        "frames": 30,
+        "duration": 1.2
+      }
+    },
+    "DSC_0022.MOV": {
+      "ptp_size": [
+        3840,
+        2160
+      ],
+      "length": 36821506
+    },
+    "DSC_0023.MOV": {
+      "ptp_size": [
+        3840,
+        2160
+      ],
+      "length": 128936282
+    },
+    "DSC_0024.MOV": {
+      "ptp_size": [
+        3216,
+        2160
+      ],
+      "length": 74017883
+    },
+    "DSC_0025.MOV": {
+      "ptp_size": [
+        3216,
+        2160
+      ],
+      "length": 61566985
+    }
+  }
+}

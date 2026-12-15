@@ -1,0 +1,9 @@
+{'key_word8': 3, 'key_word9': 65536, 'movie_switch': True, 'setting_158e': 1, 'capture_mode': 2}
+pages 7
+0 [{'label': 'SD ADD-ONS', 'callback': '0x11e1aaf1'}, {'label': 'VIDEO PROFILES', 'callback': '0x11e1aae5'}, {'label': 'SD PICTURE CONTROL', 'callback': '0x11e1aad9'}, {'label': 'APPS', 'callback': '0x11e1aacd'}, {'label': 'GAMES', 'callback': '0x11e1aac1'}, {'label': 'THEMES', 'callback': '0x11e1aab5'}, {'label': 'LIVE GUIDES', 'callback': '0x11e1aa85'}]
+2 [{'label': 'SD ADD-ONS', 'callback': '0x11e1aaf1'}, {'label': 'LIVE GUIDES', 'callback': '0x11e1aa85'}]
+3 [{'label': 'SD PICTURE CONTROL', 'callback': '0x11e1aad9'}]
+4 [{'label': 'OG 25P - 144 / 120', 'callback': '0x11e1c795'}, {'label': 'OG 30P - 150 / 126', 'callback': '0x11e1c7a1'}, {'label': 'UHD 25P', 'callback': '0x11e1c7ad'}, {'label': 'UHD 30P', 'callback': '0x11e1c7b9'}]
+pages 1
+0 [{'label': 'SD ADD-ONS', 'callback': '0x11e1aaf1'}]
+pages 7

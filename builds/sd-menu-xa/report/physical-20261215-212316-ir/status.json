@@ -1,0 +1,534 @@
+{
+  "before": {
+    "0xd1f0": 0,
+    "0xd1a2": 0,
+    "0xd1a6": 1,
+    "0xd0a0": 1,
+    "0xd0a7": 0,
+    "0x5001": 100
+  },
+  "initial": {
+    "version": "XA",
+    "movie": true,
+    "pages": {
+      "0": [
+        8193,
+        826366042,
+        1,
+        1,
+        161814616
+      ],
+      "1": [
+        8193,
+        32,
+        4,
+        32,
+        105
+      ],
+      "2": [
+        8193,
+        1230393929,
+        777209154,
+        4469594,
+        7
+      ],
+      "3": [
+        8193,
+        18874346,
+        4,
+        15,
+        8194
+      ],
+      "4": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5": [
+        8193,
+        2952960155,
+        1498932903,
+        2952960155,
+        1498932903
+      ],
+      "6": [
+        8193,
+        58,
+        106,
+        77,
+        189
+      ],
+      "7": [
+        8193,
+        58,
+        99,
+        71,
+        187
+      ]
+    },
+    "effect": 32,
+    "epoch": 4,
+    "last_live_effect": 32,
+    "trial": false,
+    "direct": true,
+    "blocked": false,
+    "scan": false,
+    "lcd": true,
+    "rec": false,
+    "saved_name": "IRVIBES.Z3D",
+    "generation": 7,
+    "cube_crc32": "0xb002989b",
+    "profile_crc32": "0x5957e6a7",
+    "imp0": {
+      "seen": "0x11fffea",
+      "epoch": 4,
+      "mask": "0xf",
+      "busy": false,
+      "handle": true,
+      "applied": 32
+    },
+    "bank0": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 106,
+      "readback_vs_computed": 77,
+      "nonzero": 189
+    },
+    "imp1": {
+      "seen": "0x0",
+      "epoch": 0,
+      "mask": "0x0",
+      "busy": false,
+      "handle": false,
+      "applied": 0
+    },
+    "bank1": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 99,
+      "readback_vs_computed": 71,
+      "nonzero": 187
+    }
+  },
+  "live0": {
+    "version": "XA",
+    "movie": true,
+    "pages": {
+      "0": [
+        8193,
+        826366042,
+        1,
+        1,
+        161814616
+      ],
+      "1": [
+        8193,
+        32,
+        4,
+        32,
+        105
+      ],
+      "2": [
+        8193,
+        1230393929,
+        777209154,
+        4469594,
+        7
+      ],
+      "3": [
+        8193,
+        18874346,
+        4,
+        15,
+        8194
+      ],
+      "4": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5": [
+        8193,
+        2952960155,
+        1498932903,
+        2952960155,
+        1498932903
+      ],
+      "6": [
+        8193,
+        58,
+        106,
+        77,
+        189
+      ],
+      "7": [
+        8193,
+        58,
+        99,
+        71,
+        187
+      ]
+    },
+    "effect": 32,
+    "epoch": 4,
+    "last_live_effect": 32,
+    "trial": false,
+    "direct": true,
+    "blocked": false,
+    "scan": false,
+    "lcd": true,
+    "rec": false,
+    "saved_name": "IRVIBES.Z3D",
+    "generation": 7,
+    "cube_crc32": "0xb002989b",
+    "profile_crc32": "0x5957e6a7",
+    "imp0": {
+      "seen": "0x11fffea",
+      "epoch": 4,
+      "mask": "0xf",
+      "busy": false,
+      "handle": true,
+      "applied": 32
+    },
+    "bank0": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 106,
+      "readback_vs_computed": 77,
+      "nonzero": 189
+    },
+    "imp1": {
+      "seen": "0x0",
+      "epoch": 0,
+      "mask": "0x0",
+      "busy": false,
+      "handle": false,
+      "applied": 0
+    },
+    "bank1": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 99,
+      "readback_vs_computed": 71,
+      "nonzero": 187
+    }
+  },
+  "live1": {
+    "version": "XA",
+    "movie": true,
+    "pages": {
+      "0": [
+        8193,
+        826366042,
+        1,
+        1,
+        161814616
+      ],
+      "1": [
+        8193,
+        32,
+        4,
+        32,
+        105
+      ],
+      "2": [
+        8193,
+        1230393929,
+        777209154,
+        4469594,
+        7
+      ],
+      "3": [
+        8193,
+        18874346,
+        4,
+        15,
+        8194
+      ],
+      "4": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5": [
+        8193,
+        2952960155,
+        1498932903,
+        2952960155,
+        1498932903
+      ],
+      "6": [
+        8193,
+        58,
+        106,
+        77,
+        189
+      ],
+      "7": [
+        8193,
+        58,
+        99,
+        71,
+        187
+      ]
+    },
+    "effect": 32,
+    "epoch": 4,
+    "last_live_effect": 32,
+    "trial": false,
+    "direct": true,
+    "blocked": false,
+    "scan": false,
+    "lcd": true,
+    "rec": false,
+    "saved_name": "IRVIBES.Z3D",
+    "generation": 7,
+    "cube_crc32": "0xb002989b",
+    "profile_crc32": "0x5957e6a7",
+    "imp0": {
+      "seen": "0x11fffea",
+      "epoch": 4,
+      "mask": "0xf",
+      "busy": false,
+      "handle": true,
+      "applied": 32
+    },
+    "bank0": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 106,
+      "readback_vs_computed": 77,
+      "nonzero": 189
+    },
+    "imp1": {
+      "seen": "0x0",
+      "epoch": 0,
+      "mask": "0x0",
+      "busy": false,
+      "handle": false,
+      "applied": 0
+    },
+    "bank1": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 99,
+      "readback_vs_computed": 71,
+      "nonzero": 187
+    }
+  },
+  "live2": {
+    "version": "XA",
+    "movie": true,
+    "pages": {
+      "0": [
+        8193,
+        826366042,
+        1,
+        1,
+        161814616
+      ],
+      "1": [
+        8193,
+        32,
+        4,
+        32,
+        105
+      ],
+      "2": [
+        8193,
+        1230393929,
+        777209154,
+        4469594,
+        7
+      ],
+      "3": [
+        8193,
+        18874346,
+        4,
+        15,
+        8194
+      ],
+      "4": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5": [
+        8193,
+        2952960155,
+        1498932903,
+        2952960155,
+        1498932903
+      ],
+      "6": [
+        8193,
+        58,
+        106,
+        77,
+        189
+      ],
+      "7": [
+        8193,
+        58,
+        99,
+        71,
+        187
+      ]
+    },
+    "effect": 32,
+    "epoch": 4,
+    "last_live_effect": 32,
+    "trial": false,
+    "direct": true,
+    "blocked": false,
+    "scan": false,
+    "lcd": true,
+    "rec": false,
+    "saved_name": "IRVIBES.Z3D",
+    "generation": 7,
+    "cube_crc32": "0xb002989b",
+    "profile_crc32": "0x5957e6a7",
+    "imp0": {
+      "seen": "0x11fffea",
+      "epoch": 4,
+      "mask": "0xf",
+      "busy": false,
+      "handle": true,
+      "applied": 32
+    },
+    "bank0": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 106,
+      "readback_vs_computed": 77,
+      "nonzero": 189
+    },
+    "imp1": {
+      "seen": "0x0",
+      "epoch": 0,
+      "mask": "0x0",
+      "busy": false,
+      "handle": false,
+      "applied": 0
+    },
+    "bank1": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 99,
+      "readback_vs_computed": 71,
+      "nonzero": 187
+    }
+  },
+  "end": "0x2001",
+  "after": {
+    "0xd1f0": 0,
+    "0xd1a2": 0,
+    "0xd1a6": 1,
+    "0xd0a0": 1,
+    "0xd0a7": 0,
+    "0x5001": 100
+  },
+  "final": {
+    "version": "XA",
+    "movie": true,
+    "pages": {
+      "0": [
+        8193,
+        826366042,
+        1,
+        1,
+        161814616
+      ],
+      "1": [
+        8193,
+        32,
+        4,
+        32,
+        105
+      ],
+      "2": [
+        8193,
+        1230393929,
+        777209154,
+        4469594,
+        7
+      ],
+      "3": [
+        8193,
+        18874346,
+        4,
+        15,
+        8194
+      ],
+      "4": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5": [
+        8193,
+        2952960155,
+        1498932903,
+        2952960155,
+        1498932903
+      ],
+      "6": [
+        8193,
+        58,
+        106,
+        77,
+        189
+      ],
+      "7": [
+        8193,
+        58,
+        99,
+        71,
+        187
+      ]
+    },
+    "effect": 32,
+    "epoch": 4,
+    "last_live_effect": 32,
+    "trial": false,
+    "direct": true,
+    "blocked": false,
+    "scan": false,
+    "lcd": true,
+    "rec": false,
+    "saved_name": "IRVIBES.Z3D",
+    "generation": 7,
+    "cube_crc32": "0xb002989b",
+    "profile_crc32": "0x5957e6a7",
+    "imp0": {
+      "seen": "0x11fffea",
+      "epoch": 4,
+      "mask": "0xf",
+      "busy": false,
+      "handle": true,
+      "applied": 32
+    },
+    "bank0": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 106,
+      "readback_vs_computed": 77,
+      "nonzero": 189
+    },
+    "imp1": {
+      "seen": "0x0",
+      "epoch": 0,
+      "mask": "0x0",
+      "busy": false,
+      "handle": false,
+      "applied": 0
+    },
+    "bank1": {
+      "computed_vs_stock": 58,
+      "readback_vs_stock": 99,
+      "readback_vs_computed": 71,
+      "nonzero": 187
+    }
+  }
+}

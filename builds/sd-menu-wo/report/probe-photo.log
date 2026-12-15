@@ -1,0 +1,8 @@
+Z50_EXMCU_SELECTOR scheduled=1 relative_ms=1300 selector=photo key_word8=3 hypothesis=1
+{'key_word8': 3, 'key_word9': 0, 'movie_switch': False, 'setting_158e': 0, 'capture_mode': 2}
+pages 7
+1 [{'label': 'SD ADD-ONS', 'callback': '0x11e1aaf1'}, {'label': 'SD PICTURE CONTROL', 'callback': '0x11e1aad9'}, {'label': 'APPS', 'callback': '0x11e1aacd'}, {'label': 'GAMES', 'callback': '0x11e1aac1'}, {'label': 'THEMES', 'callback': '0x11e1aab5'}, {'label': 'PHOTO TOOLS', 'callback': '0x11e1aa9d'}, {'label': 'LIVE GUIDES', 'callback': '0x11e1aa85'}]
+2 [{'label': 'SD ADD-ONS', 'callback': '0x11e1aaf1'}, {'label': 'LIVE GUIDES', 'callback': '0x11e1aa85'}]
+pages 1
+1 [{'label': 'SD ADD-ONS', 'callback': '0x11e1aaf1'}]
+pages 7

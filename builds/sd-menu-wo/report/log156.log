@@ -1,0 +1,49 @@
+PASS  1 power_transition(ctx,new,a,b) : same state as the original at 0x1005cf38
+PASS  1 power_transition(ctx,new,a,b) : record
+PASS  2 power_sm(ctx,event,arg) : same state as the original at 0x1005d4e8
+PASS  2 power_sm(ctx,event,arg) : record
+PASS  3 appctl_request(ctx,event,arg) : same state as the original at 0x10099ed0
+PASS  3 appctl_request(ctx,event,arg) : record
+PASS  4 appctl_message(ctx,msg) : same state as the original at 0x1005c8b0
+PASS  4 appctl_message(ctx,msg) : record
+PASS  5 appctl_continue(ctx,arg) : same state as the original at 0x1005d140
+PASS  5 appctl_continue(ctx,arg) : record
+PASS  6 mcu_family1_receive(buf) : same state as the original at 0x10059818
+PASS  6 mcu_family1_receive(buf) : record
+PASS  7 event8_sender(obj,msg) : same state as the original at 0x1006ab5c
+PASS  7 event8_sender(obj,msg) : record
+PASS  8 power_st18(obj,arg) : same state as the original at 0x1006ba58
+PASS  8 power_st18(obj,arg) : record
+PASS  9 power_st14(obj,status) : same state as the original at 0x1006b9cc
+PASS  9 power_st14(obj,status) : record
+PASS 10 display_message(x,msg) : same state as the original at 0x10249cb4
+PASS 10 display_message(x,msg) : record
+PASS 11 display_layer1(obj) : same state as the original at 0x1024ce68
+PASS 11 display_layer1(obj) : record
+PASS 12 open_menu(obj,n) : same state as the original at 0x10173180
+PASS 12 open_menu(obj,n) : record
+PASS 13 ui_42060000(...) : same state as the original at 0x1038f344
+PASS 13 ui_42060000(...) : record
+PASS 14 ui_42060001(...) : same state as the original at 0x10365f34
+PASS 14 ui_42060001(...) : record
+PASS 15 ui_42060005(...) : same state as the original at 0x10332ec8
+PASS 15 ui_42060005(...) : record
+PASS 16 ui_42060006(...) : same state as the original at 0x10332bba
+PASS 16 ui_42060006(...) : record
+PASS 17 appctl_slot54(ctx,event,arg) : same state as the original at 0x10058c10
+PASS 17 appctl_slot54(ctx,event,arg) : record
+PASS 18 ui_42061007(...) : same state as the original at 0x1036c056
+PASS 18 ui_42061007(...) : record
+PASS  3 appctl_request beq taken: same exit 0x10099ed2
+PASS  3 appctl_request beq not taken: same exit 0x10099ed0
+PASS per-hook limit: 48 records, 60 calls counted, 12 dropped
+PASS capacity: 510 records, the rest counted as dropped, nothing written past 32 KB
+PASS pointer outside RAM (flash 0x10020000): not copied, flag 0
+PASS re-arm by clearing the magic word
+PASS image: 154 body bytes changed, all inside the 18 hook windows
+43/43 passed
+PASS S156: no ldrex/strex/clrex/ldaex/stlex in the appended code
+PASS S155 (WN) logger did use exclusives (the cause being fixed)
+PASS hook windows: 154 changed body bytes, as many as in WN
+PASS build_log156 accepts the image (its own exclusive check)
+47/47 passed

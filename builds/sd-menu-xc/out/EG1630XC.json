@@ -1,0 +1,161 @@
+{
+  "sha256": "ff2b4c1e2aeefc7f525a184e12cffb573de751e8f63305cf2c8b99eab6873161",
+  "xb_sha256": "1b2bdc2cb2ead4b8c956f18f5e6aeb47c71e2fddcfb2fc2c743d8f3ccaf89dfb",
+  "length": 31456522,
+  "symbols": {
+    "sd_menu": 300010217,
+    "sd_mount": 299979129,
+    "sd_read_menu": 299973529,
+    "sd_tile_ok": 299986597,
+    "sd_pc_i": 299986533,
+    "sd_direct": 300006585,
+    "wy_lv": 300019597,
+    "wy_ready": 300019633,
+    "wy_start": 300019421,
+    "wy_scan": 300018661,
+    "wy_picker": 300019265,
+    "wy_restore": 300019393,
+    "wy_present": 300018517,
+    "wz_publish": 300019237,
+    "wz_route": 300018973,
+    "wz_crc": 300018933,
+    "wz_release": 300018741,
+    "wz_alloc": 300018789,
+    "wz_consume": 300018885,
+    "sd_apply": 299977157,
+    "badge": 300022241,
+    "row30": 300022157,
+    "resume_photo": 300022005
+  },
+  "usb": "0x11e1f485",
+  "edits": [
+    {
+      "site": "0x11e19732",
+      "old": "73b1",
+      "new": "00bf",
+      "name": "photo base Picture Control"
+    },
+    {
+      "site": "0x11e1eee8",
+      "old": "3fd1",
+      "new": "3fd8",
+      "name": "accept mode 0/1"
+    },
+    {
+      "site": "0x11e1ea46",
+      "old": "efd1",
+      "new": "efd8",
+      "name": "accept mode 0/1"
+    },
+    {
+      "site": "0x11e1ea56",
+      "old": "e7d1",
+      "new": "e7d8",
+      "name": "accept mode 0/1"
+    },
+    {
+      "site": "0x11e1ea98",
+      "old": "01d1",
+      "new": "01d8",
+      "name": "accept mode 0/1"
+    },
+    {
+      "site": "0x11e1e9f0",
+      "old": "07d1",
+      "new": "07d8",
+      "name": "accept mode 0/1"
+    },
+    {
+      "site": "0x11e1e798",
+      "old": "0ad1",
+      "new": "0ad8",
+      "name": "accept mode 0/1"
+    },
+    {
+      "site": "0x11e1e7ea",
+      "old": "40f0c380",
+      "new": "1ef2ba84",
+      "name": "accept mode 0/1"
+    },
+    {
+      "site": "0x11e1ec92",
+      "old": "02d1",
+      "new": "02d8",
+      "name": "accept mode 0/1"
+    },
+    {
+      "site": "0x11e1ef2c",
+      "old": "c4f86053",
+      "new": "00f03cfe",
+      "name": "start single worker"
+    },
+    {
+      "site": "0x11e1cdd8",
+      "old": "fcf78cfb",
+      "new": "02f08cfd",
+      "name": "photo post-menu refresh"
+    },
+    {
+      "site": "0x11e16de8",
+      "old": "fcf706fe",
+      "new": "08f0fafd",
+      "name": "status label"
+    },
+    {
+      "site": "0x11e16d82",
+      "old": "fcf739fe",
+      "new": "08f02dfe",
+      "name": "remove label"
+    },
+    {
+      "site": "0x11e16e0c",
+      "old": "a020",
+      "new": "2020",
+      "name": "refresh dirty LCD rows"
+    },
+    {
+      "site": "0x11e1456c",
+      "old": "05f080f807f044fb",
+      "new": "0bf00efa00bf00bf",
+      "name": "OG30 row"
+    },
+    {
+      "site": "0x11e18486",
+      "old": "3c2903d13c78022c00d128214ef62470ccf26120",
+      "new": "07f093bb00bf00bf00bf00bf00bf00bf00bf00bf",
+      "name": "OG30 ring"
+    },
+    {
+      "site": "0x100b2e42",
+      "old": "b0f5706fb146a04606d0",
+      "new": "00bfdff800f0edfbe111",
+      "name": "STOP descriptor class"
+    },
+    {
+      "site": "0x100b2f56",
+      "old": "b1f5f06f02d0b1f5706f01d0",
+      "new": "00bfdff800f01dfce11100bf",
+      "name": "STOP output class"
+    },
+    {
+      "site": "0x11e15f5a",
+      "old": "40f20000c0f20000",
+      "new": "09f073be00bf00bf",
+      "name": "live rectangle sensor check"
+    },
+    {
+      "site": "0x104f442c",
+      "old": "d15fe111",
+      "new": "5dfce111",
+      "name": "match screen to registered DPB"
+    },
+    {
+      "site": "0x10463ca0",
+      "old": "996801609968c0e90112",
+      "new": "dff800f0b1fce11100bf",
+      "name": "OG25 full-field LCD input"
+    }
+  ],
+  "camera_verified": false,
+  "crc16": 0
+}

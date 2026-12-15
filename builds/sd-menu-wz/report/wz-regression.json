@@ -1,0 +1,97 @@
+{
+  "sha256": "09a518585368e8252f4bfbeb6ed5a0b40c52593243880d808052d016a0dc7481",
+  "tests": {
+    "IR/cancel/OFF/reselect/config/OFF warm=False": true,
+    "IR/cancel/OFF/reselect/config/OFF warm=True": true,
+    "ARCTIC full vs instant and OFF": true,
+    "guard record": true,
+    "guard wrong_channel": true,
+    "guard invalid_handle": true,
+    "guard busy": true,
+    "guard partial": true,
+    "guard blank": true,
+    "saved IR on live IMP0 before menu": true,
+    "first click after launch without journal": true,
+    "abandoned picker + removal of files": true,
+    "CRC32 unaligned": true,
+    "model only": {
+      "bottle_body": [
+        95.6,
+        44.9,
+        44.9
+      ],
+      "bottle_top": [
+        146.6,
+        110.6,
+        110.7
+      ],
+      "table_left": [
+        249.2,
+        233.7,
+        218.6
+      ],
+      "wall_left": [
+        185.1,
+        162.9,
+        146.7
+      ],
+      "wall_rear": [
+        126.4,
+        94.9,
+        41.0
+      ],
+      "cupboard": [
+        84.4,
+        71.1,
+        75.9
+      ],
+      "light_spot": [
+        201.5,
+        215.4,
+        251.1
+      ],
+      "wood": [
+        100.7,
+        58.7,
+        27.3
+      ],
+      "green": [
+        255.0,
+        8.1,
+        10.2
+      ],
+      "teal": [
+        97.1,
+        26.1,
+        26.0
+      ],
+      "blue": [
+        0.0,
+        0.0,
+        255.0
+      ],
+      "yellow": [
+        255.0,
+        255.0,
+        0.0
+      ],
+      "red": [
+        255.0,
+        0.0,
+        0.0
+      ],
+      "tan": [
+        185.0,
+        128.0,
+        90.0
+      ],
+      "grey": [
+        191.0,
+        191.0,
+        191.0
+      ]
+    }
+  },
+  "fixture": "Unicorn and model predictions, no physical WZ test",
+  "passed": true
+}

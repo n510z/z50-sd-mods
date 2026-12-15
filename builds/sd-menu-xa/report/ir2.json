@@ -1,0 +1,126 @@
+{
+  "camera_verified": false,
+  "firmware": "ad0ffd74a615094bdbf535e1e6acc0f887ef9f33ecd8433c7cbaa1cf08703d4c",
+  "crc": {
+    "IRVIBES.Z3D": "6f18a23b",
+    "IRVIBES.D4P": "445f8210"
+  },
+  "model": {
+    "body": {
+      "off": [
+        13.3,
+        41.8,
+        44.3
+      ],
+      "IR2_model": [
+        55.9,
+        30.5,
+        30.5
+      ],
+      "IR2_cube": [
+        54.1,
+        31.0,
+        31.2
+      ]
+    },
+    "shoulder": {
+      "off": [
+        111.4,
+        128.7,
+        112.7
+      ],
+      "IR2_model": [
+        135.7,
+        112.7,
+        112.6
+      ],
+      "IR2_cube": [
+        135.3,
+        113.2,
+        113.0
+      ]
+    },
+    "top": {
+      "off": [
+        188.7,
+        215.1,
+        164.3
+      ],
+      "IR2_model": [
+        217.5,
+        190.7,
+        173.5
+      ],
+      "IR2_cube": [
+        217.6,
+        190.7,
+        173.3
+      ]
+    },
+    "table": {
+      "off": [
+        238.9,
+        221.7,
+        211.6
+      ],
+      "IR2_model": [
+        238.9,
+        221.7,
+        211.6
+      ],
+      "IR2_cube": [
+        238.9,
+        221.7,
+        211.6
+      ]
+    },
+    "wall": {
+      "off": [
+        83.3,
+        62.9,
+        24.3
+      ],
+      "IR2_model": [
+        83.3,
+        62.9,
+        24.3
+      ],
+      "IR2_cube": [
+        83.3,
+        62.9,
+        24.3
+      ]
+    },
+    "white": {
+      "off": [
+        238.8,
+        239.7,
+        233.4
+      ],
+      "IR2_model": [
+        239.0,
+        239.5,
+        233.5
+      ],
+      "IR2_cube": [
+        240.1,
+        238.8,
+        233.4
+      ]
+    }
+  },
+  "XA-IR2.zip": {
+    "sha256": "55fcc99cf6671033c687e4b9da77bf33d0178641ad412d7f4c4c848ad1a35e03",
+    "files": {
+      "IRVIBES.Z3D": "3dae09a7adb654e20d2afacf2b6e89438b2697d3dabaff5ab38a40bc689df43b",
+      "IRVIBES.D4P": "bed77900759c09eec05984ab0b3eda2e353648854b004bedbb80d50a671ede94"
+    }
+  },
+  "XA-IR-original.zip": {
+    "sha256": "99c5b51428a6683277880d3bcca5d9d051ef69fc21208b1750332ff8340f9d08",
+    "files": {
+      "IRVIBES.Z3D": "21929bc6102efd961bb04645126c62bb70fee9edcca85463f5c588ab036cb541",
+      "IRVIBES.D4P": "fb6cfa54ede405b13691bf7ef8e366153eed9cc26bbfed156997924beba3af24"
+    }
+  }
+}

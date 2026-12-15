@@ -1,0 +1,189 @@
+{
+  "before": [
+    285229056,
+    286851072,
+    1494810628,
+    1494810629,
+    689504262,
+    1494810631
+  ],
+  "initial": {
+    "time": "2026-12-15T12:52:11.200811",
+    "state": "0xc2aca0f8",
+    "task": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mode": 1,
+    "cube": "OFF",
+    "curves": 0,
+    "grid": [
+      0,
+      0
+    ],
+    "scene": 0,
+    "monitor": [
+      3,
+      0,
+      0,
+      1
+    ],
+    "hue": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "worker": [],
+    "geometry": {
+      "osd_enabled": true,
+      "osd_format": "0x30006",
+      "osd_w": 720,
+      "osd_h": 480,
+      "osd_color_stride": 1440,
+      "osd_color": "0xecee7000",
+      "osd_alpha": "0xecf8fc00",
+      "osd_alpha_stride": 720,
+      "src_enabled": true,
+      "src_format": "0x300004",
+      "src_w": 720,
+      "src_h": 404,
+      "src_bank": 0,
+      "src_y": "0xf1e1ec00",
+      "src_uv": "0xf1f4c000",
+      "src_y_stride": 768,
+      "src_uv_stride": 768,
+      "src_uv_h": 202,
+      "src_x0": 0,
+      "src_y0": 38
+    }
+  },
+  "clips": [
+    [
+      1494810632,
+      "DSC_0008.MOV",
+      38851639
+    ]
+  ],
+  "samples": [
+    [
+      {
+        "rec": 1,
+        "prep": 3,
+        "ready": 3,
+        "error": 0
+      },
+      [
+        3,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      {
+        "rec": 1,
+        "prep": 3,
+        "ready": 3,
+        "error": 0
+      },
+      [
+        3,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      {
+        "rec": 1,
+        "prep": 3,
+        "ready": 3,
+        "error": 0
+      },
+      [
+        3,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ]
+  ],
+  "start": 8193,
+  "stop": 8193,
+  "restore": 8193,
+  "after": {
+    "rec": 0,
+    "prep": 0,
+    "ready": 3,
+    "error": 0
+  },
+  "app": 0,
+  "post": {
+    "time": "2026-12-15T12:52:19.305853",
+    "state": "0xc2aca0f8",
+    "task": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mode": 1,
+    "cube": "OFF",
+    "curves": 0,
+    "grid": [
+      0,
+      0
+    ],
+    "scene": 0,
+    "monitor": [
+      3,
+      0,
+      0,
+      1
+    ],
+    "hue": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "worker": [],
+    "geometry": {
+      "osd_enabled": true,
+      "osd_format": "0x30006",
+      "osd_w": 720,
+      "osd_h": 480,
+      "osd_color_stride": 1440,
+      "osd_color": "0xecca7000",
+      "osd_alpha": "0xecd4fc00",
+      "osd_alpha_stride": 720,
+      "src_enabled": true,
+      "src_format": "0x300004",
+      "src_w": 720,
+      "src_h": 404,
+      "src_bank": 0,
+      "src_y": "0xf1fe2c00",
+      "src_uv": "0xf2110000",
+      "src_y_stride": 768,
+      "src_uv_stride": 768,
+      "src_uv_h": 202,
+      "src_x0": 0,
+      "src_y0": 38
+    }
+  }
+}

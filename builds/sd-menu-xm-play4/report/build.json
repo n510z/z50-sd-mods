@@ -1,0 +1,10 @@
+{
+  "image": 3452,
+  "bss": 0,
+  "entry": "0x339",
+  "relocations": 29,
+  "target": "9da748669619739b16141a605440eafe347a97f2c7fe10807ffc58f145cb6373",
+  "nka": "32c10fb51f4af110723a8778981a6b8ededd71efda2b351cc275222f7616e549",
+  "old": "8c8503bfeaef18cdffff38058883b534abe8005c96254f9f374c2ba5810198e8",
+  "length": 3504
+}

@@ -1,0 +1,1069 @@
+{
+  "prohibit": {
+    "summary": "Запрет в момент проверки Nikon, D0A4 = 0x1",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      }
+    ],
+    "total": 1,
+    "marker": 0,
+    "player_samples": 0
+  },
+  "busy": {
+    "summary": "Служба была занята при проверке готовности.",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 2,
+        "stage": "application_wait",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 3,
+        "stage": "rec_busy",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 4,
+        "stage": "start_result",
+        "value": 30,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      }
+    ],
+    "total": 4,
+    "marker": 0,
+    "player_samples": 0
+  },
+  "mode": {
+    "summary": "Нет отправки заявки. Проверить состояние готовности службы, ожидается 2. Возможен пропуск события.",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 2,
+        "stage": "application_wait",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 3,
+        "stage": "rec_busy",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 4,
+        "stage": "start_result",
+        "value": 30,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      }
+    ],
+    "total": 4,
+    "marker": 0,
+    "player_samples": 0
+  },
+  "submit": {
+    "summary": "Отказ при отправке заявки. Проверить подтверждение 0x10 и статус службы.",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 2,
+        "stage": "application_wait",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 3,
+        "stage": "rec_busy",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 4,
+        "stage": "submit_result",
+        "value": 7,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 5,
+        "stage": "start_result",
+        "value": 7,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      }
+    ],
+    "total": 5,
+    "marker": 0,
+    "player_samples": 0
+  },
+  "no_event": {
+    "summary": "Не получено успешное подтверждение события 0x40000.",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 2,
+        "stage": "application_wait",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 3,
+        "stage": "rec_busy",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 4,
+        "stage": "submit_result",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 5,
+        "stage": "wait_result",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 6,
+        "stage": "start_result",
+        "value": 30,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      }
+    ],
+    "total": 6,
+    "marker": 0,
+    "player_samples": 0
+  },
+  "rejected": {
+    "summary": "Подтверждение есть, значение завершения подготовки 0x1E.",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 30,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 2,
+        "stage": "application_wait",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 30,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 3,
+        "stage": "rec_busy",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 30,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 4,
+        "stage": "submit_result",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 30,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 5,
+        "stage": "wait_result",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 30,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 6,
+        "stage": "start_result",
+        "value": 30,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 30,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      }
+    ],
+    "total": 6,
+    "marker": 0,
+    "player_samples": 0
+  },
+  "success": {
+    "summary": "Внутренний старт принят. Проверить последующие события, очередь и файл.",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 2,
+        "stage": "application_wait",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 3,
+        "stage": "rec_busy",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 4,
+        "stage": "submit_result",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 5,
+        "stage": "wait_result",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 6,
+        "stage": "start_result",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      }
+    ],
+    "total": 6,
+    "marker": 0,
+    "player_samples": 0
+  },
+  "wait1_nonzero": {
+    "summary": "Внутренний старт принят. Проверить последующие события, очередь и файл.",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 2,
+        "stage": "application_wait",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 3,
+        "stage": "rec_busy",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 4,
+        "stage": "submit_result",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 5,
+        "stage": "wait_result",
+        "value": 1,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      },
+      {
+        "n": 6,
+        "stage": "start_result",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 0
+      }
+    ],
+    "total": 6,
+    "marker": 0,
+    "player_samples": 0
+  },
+  "replay": {
+    "summary": "Нет отправки заявки. Проверить состояние готовности службы, ожидается 2. Возможен пропуск события.",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 27
+      },
+      {
+        "n": 2,
+        "stage": "application_wait",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 27
+      },
+      {
+        "n": 3,
+        "stage": "rec_busy",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 27
+      },
+      {
+        "n": 4,
+        "stage": "start_result",
+        "value": 30,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 0,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 27
+      }
+    ],
+    "total": 4,
+    "marker": 0,
+    "player_samples": 0
+  },
+  "ready": {
+    "summary": "Отказ при отправке заявки. Проверить подтверждение 0x10 и статус службы.",
+    "events": [
+      {
+        "n": 1,
+        "stage": "prohibit",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 2,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 27
+      },
+      {
+        "n": 2,
+        "stage": "application_wait",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 2,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 27
+      },
+      {
+        "n": 3,
+        "stage": "rec_busy",
+        "value": 0,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 2,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 27
+      },
+      {
+        "n": 4,
+        "stage": "submit_result",
+        "value": 30,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 2,
+        "busy": 1,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 27
+      },
+      {
+        "n": 5,
+        "stage": "start_result",
+        "value": 30,
+        "rec": 0,
+        "result": 0,
+        "error": 0,
+        "pending": 0,
+        "depth": 0,
+        "avc": [
+          0,
+          0
+        ],
+        "mode": 2,
+        "busy": 0,
+        "completion": 0,
+        "layout": "0x33475657",
+        "active": "0x3154474f",
+        "guard": "0x0",
+        "marker": 27
+      }
+    ],
+    "total": 5,
+    "marker": 0,
+    "player_samples": 0
+  }
+}

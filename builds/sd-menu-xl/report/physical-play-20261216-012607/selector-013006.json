@@ -1,0 +1,31 @@
+{
+  "state": {
+    "battery": 100,
+    "mode": 1,
+    "props": {
+      "0xd1a6": 1,
+      "0xd1f0": 0,
+      "0xd1a2": 0,
+      "0xd0a0": 1,
+      "0xd0a4": 16384,
+      "0xd0a7": 0
+    },
+    "request": 827606863,
+    "active": 827606863,
+    "tall": 892487503,
+    "map": 0,
+    "rec": 0,
+    "error": 0,
+    "pending": 5,
+    "depth": 5,
+    "encoded": 0,
+    "avc1": 0,
+    "sensor_word": 16777221,
+    "guard": 0
+  },
+  "descriptor": "a6d102000000010202000001",
+  "rc": [
+    8193,
+    []
+  ]
+}

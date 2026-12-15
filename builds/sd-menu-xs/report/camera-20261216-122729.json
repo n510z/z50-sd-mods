@@ -1,0 +1,27 @@
+{
+  "card": "E:\\",
+  "after": "DSC_0076.MOV",
+  "clips": [
+    {
+      "name": "DSC_0077.MOV",
+      "bytes": 10523553,
+      "width": 1920,
+      "height": 1080,
+      "frames": 171,
+      "seconds": 5.706,
+      "profile": "not Open Gate",
+      "verdict": "FAIL"
+    },
+    {
+      "name": "DSC_0078.MOV",
+      "bytes": 90533131,
+      "width": 3216,
+      "height": 2160,
+      "frames": 171,
+      "seconds": 5.706,
+      "profile": "OG 3216x2160 30p",
+      "verdict": "SHORT"
+    }
+  ],
+  "physical": true
+}

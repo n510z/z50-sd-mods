@@ -1,0 +1,195 @@
+{
+  "before": [
+    285229056,
+    286851072,
+    1494810628,
+    1494810629,
+    689504262,
+    1494810631,
+    1494810632,
+    1494810633
+  ],
+  "initial": {
+    "time": "2026-12-15T12:58:37.789695",
+    "state": "0xc2aca0f8",
+    "task": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mode": 1,
+    "cube": "IRVIBES.Z3D",
+    "curves": 0,
+    "grid": [
+      0,
+      0
+    ],
+    "scene": 0,
+    "monitor": [
+      6,
+      2,
+      3268566232,
+      1
+    ],
+    "hue": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "worker": [
+      6,
+      3268134880,
+      101
+    ],
+    "geometry": {
+      "osd_enabled": true,
+      "osd_format": "0x30006",
+      "osd_w": 720,
+      "osd_h": 480,
+      "osd_color_stride": 1440,
+      "osd_color": "0xecee7000",
+      "osd_alpha": "0xecf8fc00",
+      "osd_alpha_stride": 720,
+      "src_enabled": true,
+      "src_format": "0x300004",
+      "src_w": 720,
+      "src_h": 404,
+      "src_bank": 0,
+      "src_y": "0xf21a6c00",
+      "src_uv": "0xf22d4000",
+      "src_y_stride": 768,
+      "src_uv_stride": 768,
+      "src_uv_h": 202,
+      "src_x0": 0,
+      "src_y0": 38
+    }
+  },
+  "clips": [
+    [
+      1494810634,
+      "DSC_0010.MOV",
+      41403347
+    ]
+  ],
+  "samples": [
+    [
+      {
+        "rec": 1,
+        "prep": 3,
+        "ready": 3,
+        "error": 0
+      },
+      [
+        6,
+        0,
+        0,
+        1,
+        1,
+        1,
+        3,
+        0
+      ]
+    ],
+    [
+      {
+        "rec": 1,
+        "prep": 3,
+        "ready": 3,
+        "error": 0
+      },
+      [
+        6,
+        0,
+        0,
+        1,
+        1,
+        1,
+        3,
+        0
+      ]
+    ],
+    [
+      {
+        "rec": 1,
+        "prep": 3,
+        "ready": 3,
+        "error": 0
+      },
+      [
+        6,
+        0,
+        0,
+        1,
+        1,
+        1,
+        3,
+        0
+      ]
+    ]
+  ],
+  "start": 8193,
+  "stop": 8193,
+  "restore": 8193,
+  "after": {
+    "rec": 0,
+    "prep": 0,
+    "ready": 3,
+    "error": 0
+  },
+  "app": 0,
+  "post": {
+    "time": "2026-12-15T12:58:45.930866",
+    "state": "0xc2aca0f8",
+    "task": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mode": 1,
+    "cube": "IRVIBES.Z3D",
+    "curves": 0,
+    "grid": [
+      0,
+      0
+    ],
+    "scene": 0,
+    "monitor": [
+      6,
+      0,
+      0,
+      1
+    ],
+    "hue": [
+      1,
+      1,
+      3,
+      0
+    ],
+    "worker": [],
+    "geometry": {
+      "osd_enabled": true,
+      "osd_format": "0x30006",
+      "osd_w": 720,
+      "osd_h": 480,
+      "osd_color_stride": 1440,
+      "osd_color": "0xed127000",
+      "osd_alpha": "0xed1cfc00",
+      "osd_alpha_stride": 720,
+      "src_enabled": true,
+      "src_format": "0x300004",
+      "src_w": 720,
+      "src_h": 404,
+      "src_bank": 0,
+      "src_y": "0xf1c5ac00",
+      "src_uv": "0xf1d88000",
+      "src_y_stride": 768,
+      "src_uv_stride": 768,
+      "src_uv_h": 202,
+      "src_x0": 0,
+      "src_y0": 38
+    }
+  }
+}

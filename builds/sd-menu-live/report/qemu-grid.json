@@ -1,0 +1,62 @@
+{
+  "entry": "grid",
+  "sha256": "0a74cf6ff047c9e3e002798ca71e15ff8c9310b5ccd4bccf5948cb31135e642c",
+  "card": {
+    "ARCTIC.Z3D": "bde73f7fcc9839f5d36b8af53a4f84354baaec60190ad9948241ecdd4a219969",
+    "CINE.NKC": "18ed7d21317dd7030def9e5678a3d39fb01b1811c5a1c83730439dea1e648f26",
+    "LEVEL.NKA": "35f20f782769a77d0cfb05fa7e134676e1c6dfed3c0e9105ee61f1329967a50f",
+    "LOG10.NKC": "a48643181a2a068cd277cdc2c14c66d61ac5d6045924416b12163a6f97bdcb50",
+    "LOG12.NKC": "c0d6a1bff3454d92efd082cf0d4045dfdd2775c72a8a77ef56f4d68e8829e548",
+    "SUNSET.Z3D": "f078c900d26633fc88042274d39176cf13ae385ddeae35f32c5d6bd1859152db",
+    "WARM.NKC": "570010e8730b408653b382a4151929e45ec64189896f378556da364a551233e4",
+    "Z50MENU.TXT": "83655687b8117eaab2551fe48e50c447bf6648ebed9f2d1decc25eb487ff42b1"
+  },
+  "frames": {
+    "sunset": {
+      "pixels": "793eb75caecaaa8f7b109d56c9477616ef3fdff42066cb157ea98c624434adce",
+      "title": "65dd4a088898c5744a1446ceab44a0295a3efd49d91842136defd1bf0b881b71",
+      "sample": "33337666333376663333766634347666343476663535776535357765",
+      "key": null
+    },
+    "motion": {
+      "pixels": "728329286355c75fc00e4de16190bd2b8fa35199d16991df359c0ae07a39faef",
+      "title": "65dd4a088898c5744a1446ceab44a0295a3efd49d91842136defd1bf0b881b71",
+      "sample": "d8d87f65d8d87e66d8d87e66d9d97e67d9d97e67d9d97e67d9d97e67",
+      "key": "right"
+    },
+    "arctic": {
+      "pixels": "4740e7b434b3d18b9a85aabf7bf81fd7a7322f15ebe007ad13633ebc3f0409b8",
+      "title": "8f391b9c382ca02497631bf11ce1f12cda8363ed6c6dc6cad5798af6a15e3ccd",
+      "sample": "d3d38a61d4d48a61d4d48a61d4d48a62d4d48a62d4d48a62d4d48a62",
+      "key": null
+    },
+    "compare": {
+      "pixels": "4740e7b434b3d18b9a85aabf7bf81fd7a7322f15ebe007ad13633ebc3f0409b8",
+      "title": "8f391b9c382ca02497631bf11ce1f12cda8363ed6c6dc6cad5798af6a15e3ccd",
+      "sample": "d3d38a61d4d48a61d4d48a61d4d48a62d4d48a62d4d48a62d4d48a62",
+      "key": "up"
+    },
+    "original": {
+      "pixels": "22d5380205f3d7bcba65e4c9783e86630326a6803cd7910e9de19160b1da65ab",
+      "title": "c9204ea57d94ef0a6b1cae30ff529036f68b956cab0acb333a7f84839a77914b",
+      "sample": "d6d6895dd6d6895ed6d6895ed7d7895fd7d7895fd7d7895fd7d7895f",
+      "key": null
+    },
+    "save": {
+      "pixels": "22d5380205f3d7bcba65e4c9783e86630326a6803cd7910e9de19160b1da65ab",
+      "title": "c9204ea57d94ef0a6b1cae30ff529036f68b956cab0acb333a7f84839a77914b",
+      "sample": "d6d6895dd6d6895ed6d6895ed7d7895fd7d7895fd7d7895fd7d7895f",
+      "key": "ok"
+    }
+  },
+  "scope": "QEMU EG, OS and FAT. GDB sets selector state, plane addresses, NV12 samples and decoded key pulses. Entry via actual native callback table.",
+  "callback": "0x11e1a019",
+  "method": "direct tile callback",
+  "task": [
+    0,
+    0,
+    0
+  ],
+  "committed": "ARCTIC",
+  "passed": true
+}

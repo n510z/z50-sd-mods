@@ -1,0 +1,99 @@
+{
+  "time": "2026-12-15T12:47:48.132132",
+  "state": "0xc2aca0f8",
+  "task": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "mode": 1,
+  "cube": "ARCTIC.Z3D",
+  "curves": 0,
+  "grid": [
+    0,
+    0
+  ],
+  "scene": 0,
+  "monitor": [
+    1,
+    1,
+    3267546096,
+    1
+  ],
+  "hue": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "worker": [
+    1,
+    3267114744,
+    0
+  ],
+  "geometry": {
+    "osd_enabled": true,
+    "osd_format": "0x30006",
+    "osd_w": 720,
+    "osd_h": 480,
+    "osd_color_stride": 1440,
+    "osd_color": "0xed127000",
+    "osd_alpha": "0xed1cfc00",
+    "osd_alpha_stride": 720,
+    "src_enabled": true,
+    "src_format": "0x300004",
+    "src_w": 720,
+    "src_h": 404,
+    "src_bank": 0,
+    "src_y": "0xf1e1ec00",
+    "src_uv": "0xf1f4c000",
+    "src_y_stride": 768,
+    "src_uv_stride": 768,
+    "src_uv_h": 202,
+    "src_x0": 0,
+    "src_y0": 38
+  },
+  "alpha": [
+    [
+      0,
+      18727
+    ],
+    [
+      255,
+      1778
+    ],
+    [
+      128,
+      599
+    ],
+    [
+      204,
+      135
+    ],
+    [
+      191,
+      38
+    ],
+    [
+      63,
+      27
+    ],
+    [
+      195,
+      12
+    ],
+    [
+      239,
+      12
+    ],
+    [
+      159,
+      11
+    ],
+    [
+      15,
+      11
+    ]
+  ]
+}

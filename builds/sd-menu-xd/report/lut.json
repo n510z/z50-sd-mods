@@ -1,0 +1,97 @@
+{
+  "sha256": "e5048aff32fdf07475e72eec2419104a216f2692ee05dc6aec286412333dbc29",
+  "passed": true,
+  "invalid_modes": 4,
+  "tests": [
+    {
+      "photo": true,
+      "pc": 0,
+      "saved": {
+        "name": "IRVIBES.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 2,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 16,
+        "attempt": 1
+      },
+      "ir_changed": 182
+    },
+    {
+      "photo": true,
+      "pc": 1,
+      "saved": {
+        "name": "IRVIBES.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 2,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 16,
+        "attempt": 1
+      },
+      "ir_changed": 182
+    },
+    {
+      "photo": true,
+      "pc": 2,
+      "saved": {
+        "name": "IRVIBES.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 2,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 16,
+        "attempt": 1
+      },
+      "ir_changed": 182
+    },
+    {
+      "photo": false,
+      "pc": 0,
+      "saved": {
+        "name": "IRVIBES.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 2,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 16,
+        "attempt": 1
+      },
+      "ir_changed": 182
+    },
+    {
+      "photo": false,
+      "pc": 1,
+      "saved": {
+        "name": "IRVIBES.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 2,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 16,
+        "attempt": 1
+      },
+      "ir_changed": 182
+    },
+    {
+      "photo": false,
+      "pc": 2,
+      "saved": {
+        "name": "IRVIBES.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 2,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 16,
+        "attempt": 1
+      },
+      "ir_changed": 182
+    }
+  ]
+}

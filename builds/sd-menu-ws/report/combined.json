@@ -1,0 +1,12 @@
+{
+  "sha256": "1b5377a0062c9e80a827aa17187ba0ab2afdb8924930c56bd366d0b54a369405",
+  "passed": true,
+  "method": "WS ARM Unicorn, simulated services and ISP upload, synthetic green NV12 frame, no camera or file recording",
+  "lcd_after_exit": [
+    255,
+    24,
+    58
+  ],
+  "task_stopped_after_isp_upload": true,
+  "source_unchanged": true
+}

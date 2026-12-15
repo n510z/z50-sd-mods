@@ -1,0 +1,18 @@
+{
+  "name": "DSC_0071.MOV",
+  "sha256": "2efeb273bf747be357b99ea336a5c2207afa431614f3980e3cd11c2baec90be6",
+  "bytes": 995684635,
+  "frames": 1950,
+  "corrupt": 0,
+  "width": 3216,
+  "height": 2160,
+  "fps": "30000/1001",
+  "duration": 65.065,
+  "audio": 65.065,
+  "sample_rate": 48000,
+  "bitrate": 120524770,
+  "pts_step": [
+    1001
+  ],
+  "complete": true
+}

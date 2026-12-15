@@ -1,0 +1,199 @@
+{
+  "fw": "21ed5c0da109b8f96146d16ab36eb1ff5f60cabb2d42b1a45ae682f724034372",
+  "profiles": [
+    {
+      "name": "LUT02.Z3D",
+      "slot": 4,
+      "direct": 1,
+      "epoch": 23,
+      "effect": 32,
+      "blocked": 0,
+      "generation": 6,
+      "attempt": 1,
+      "trial": {
+        "name": "LUT01.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 22,
+        "effect": 152,
+        "blocked": 0,
+        "generation": 5,
+        "attempt": 1
+      },
+      "live_same": true,
+      "alpha": [
+        0,
+        true
+      ],
+      "label": "< AEROCHROME                 >",
+      "footer": " ISP4  UP A/B  OK SET  MENU",
+      "sha256": "d57871e024224a691c03a0994e34de58a436a92555123d0b19c229905567bac9",
+      "hs_match": true,
+      "rgb_match": true,
+      "gain_match": true,
+      "both_processors": true
+    },
+    {
+      "name": "LUT03.Z3D",
+      "slot": 3,
+      "direct": 1,
+      "epoch": 26,
+      "effect": 24,
+      "blocked": 0,
+      "generation": 7,
+      "attempt": 1,
+      "trial": {
+        "name": "LUT02.Z3D",
+        "slot": 4,
+        "direct": 1,
+        "epoch": 25,
+        "effect": 152,
+        "blocked": 0,
+        "generation": 6,
+        "attempt": 1
+      },
+      "live_same": true,
+      "alpha": [
+        0,
+        true
+      ],
+      "label": "< LOMO PURPLE                >",
+      "footer": " ISP4  UP A/B  OK SET  MENU",
+      "sha256": "042f25dea12a52b90ad0fbf249dff0e77aad3050cd8144047c38b640ef12894c",
+      "hs_match": true,
+      "rgb_match": true,
+      "gain_match": true,
+      "both_processors": true
+    },
+    {
+      "name": "LUT04.Z3D",
+      "slot": 4,
+      "direct": 1,
+      "epoch": 29,
+      "effect": 32,
+      "blocked": 0,
+      "generation": 8,
+      "attempt": 1,
+      "trial": {
+        "name": "LUT03.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 28,
+        "effect": 152,
+        "blocked": 0,
+        "generation": 7,
+        "attempt": 1
+      },
+      "live_same": true,
+      "alpha": [
+        0,
+        true
+      ],
+      "label": "< CINESTILL 800T             >",
+      "footer": " ISP4  UP A/B  OK SET  MENU",
+      "sha256": "454145a7dfdc9f055c7234c4d663357ddc7123ccd350882a92be81e62a4c7715",
+      "hs_match": true,
+      "rgb_match": true,
+      "gain_match": true,
+      "both_processors": true
+    },
+    {
+      "name": "LUT05.Z3D",
+      "slot": 3,
+      "direct": 1,
+      "epoch": 32,
+      "effect": 24,
+      "blocked": 0,
+      "generation": 9,
+      "attempt": 1,
+      "trial": {
+        "name": "LUT04.Z3D",
+        "slot": 4,
+        "direct": 1,
+        "epoch": 31,
+        "effect": 152,
+        "blocked": 0,
+        "generation": 8,
+        "attempt": 1
+      },
+      "live_same": true,
+      "alpha": [
+        0,
+        true
+      ],
+      "label": "< PORTRA 400                 >",
+      "footer": " ISP4  UP A/B  OK SET  MENU",
+      "sha256": "fb3cb5915df35c7ac49e66e5af65f5c508f8bc2c80c99d8b5dd3d6de55672835",
+      "hs_match": true,
+      "rgb_match": true,
+      "gain_match": true,
+      "both_processors": true
+    },
+    {
+      "name": "LUT06.Z3D",
+      "slot": 4,
+      "direct": 1,
+      "epoch": 35,
+      "effect": 32,
+      "blocked": 0,
+      "generation": 10,
+      "attempt": 1,
+      "trial": {
+        "name": "LUT05.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 34,
+        "effect": 152,
+        "blocked": 0,
+        "generation": 9,
+        "attempt": 1
+      },
+      "live_same": true,
+      "alpha": [
+        0,
+        true
+      ],
+      "label": "< KODAK 2383                 >",
+      "footer": " ISP4  UP A/B  OK SET  MENU",
+      "sha256": "63ab1deddc6537abc094326349c1d58a6a5dadd12df4c188c01835b13fdbc27c",
+      "hs_match": true,
+      "rgb_match": true,
+      "gain_match": true,
+      "both_processors": true
+    },
+    {
+      "name": "LUT07.Z3D",
+      "slot": 3,
+      "direct": 1,
+      "epoch": 38,
+      "effect": 24,
+      "blocked": 0,
+      "generation": 11,
+      "attempt": 1,
+      "trial": {
+        "name": "LUT06.Z3D",
+        "slot": 4,
+        "direct": 1,
+        "epoch": 37,
+        "effect": 152,
+        "blocked": 0,
+        "generation": 10,
+        "attempt": 1
+      },
+      "live_same": true,
+      "alpha": [
+        0,
+        true
+      ],
+      "label": "< ALEXA 709                  >",
+      "footer": " ISP4  UP A/B  OK SET  MENU",
+      "sha256": "d8266da5cf355e68390974fe875d0915e734384defe51050a05a97c96135ff3f",
+      "hs_match": true,
+      "rgb_match": true,
+      "gain_match": true,
+      "both_processors": true
+    }
+  ],
+  "off": true,
+  "camera": false
+}

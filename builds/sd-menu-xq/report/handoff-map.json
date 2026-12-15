@@ -1,0 +1,39 @@
+{
+  "firmware_sha256": "71ff05cf18459d3938a94c103f08f6501049e927261e49c2a0ea11deaab87f72",
+  "source": "handoff-usb.json",
+  "physical": false,
+  "scope": "Physical USB snapshot after REC + simulated tick. Non-USB fields 0xc261ef00 and size settings supplied by test_q.feed, other non-page fields from fixture. Only map varied offline. Does not prove when the marker changed.",
+  "results": [
+    {
+      "case": "observed",
+      "map": "0x33475657",
+      "worker_calls": 255,
+      "requests": [
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "worker_counter": 0
+    },
+    {
+      "case": "offline_counterfactual",
+      "map": "0x0",
+      "worker_calls": 129,
+      "requests": [
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "worker_counter": 257
+    }
+  ]
+}

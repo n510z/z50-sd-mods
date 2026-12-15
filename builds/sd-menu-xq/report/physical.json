@@ -1,0 +1,18 @@
+[
+  {
+    "name": "DSC_0073.MOV",
+    "sha256": "3105ee197346835647a5cab7951609f282695602d89d5671950dac7da471f34f",
+    "fps": "30000/1001",
+    "frames": 30,
+    "step": 1001,
+    "seconds": 1.001
+  },
+  {
+    "name": "DSC_0074.MOV",
+    "sha256": "70004fea610f92b3820cfcbd86f03baacf2d8d7a4a6aa1b10141292b01609818",
+    "fps": "30000/1001",
+    "frames": 210,
+    "step": 1001,
+    "seconds": 7.007
+  }
+]

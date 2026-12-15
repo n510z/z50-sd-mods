@@ -1,0 +1,14 @@
+{
+  "DSC_0312.MOV": {
+    "size": [
+      3840,
+      2560
+    ],
+    "frames": 162,
+    "rate": "25/1",
+    "avc_level": 51,
+    "sha256": "923bba5f8c7a555a78127c28b24e9f641deb0aae1fe82ca6e36973cd4f60d0bc",
+    "xb": "1b2bdc2cb2ead4b8c956f18f5e6aeb47c71e2fddcfb2fc2c743d8f3ccaf89dfb",
+    "test": "PyAV PC decode, checked against ARM slot calculations"
+  }
+}

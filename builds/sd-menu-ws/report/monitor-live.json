@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "worker_states": [
+    2,
+    1,
+    2
+  ],
+  "host_sha256": "1b5377a0062c9e80a827aa17187ba0ab2afdb8924930c56bd366d0b54a369405",
+  "isolated_text_sha256": "a246ee2ef43a7e127cccfecca9f3bfcd5b893bb7d74e9785da1b168b031fd435",
+  "source_sha256": "3623f8116073c07759dacf513b588a17dc2c44c9ba16ed4875555d2419335990",
+  "scope": "Isolated ARM / mocked SD and task launch, explicit frame calls. No camera timing or recording.",
+  "height": [
+    404,
+    480
+  ],
+  "opaque_ui_preserved": true,
+  "new_frame_changed": true,
+  "y_uv_unchanged": true,
+  "rejected": [
+    "wrong pair",
+    "wrong OSD address",
+    "zero UV stripe"
+  ],
+  "paused": [
+    "menu",
+    "loader",
+    "grid"
+  ],
+  "task_released_after_off": true
+}

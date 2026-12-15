@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "sha256": "a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8",
+  "profiles": {
+    "IRVIBES": [
+      9,
+      387,
+      380,
+      512
+    ],
+    "ARCTIC": [
+      9,
+      390,
+      374,
+      506
+    ],
+    "NORDIC": [
+      7,
+      377,
+      366,
+      486
+    ],
+    "EMBER": [
+      9,
+      382,
+      376,
+      500
+    ],
+    "SUNSET": [
+      9,
+      387,
+      368,
+      506
+    ],
+    "SILVER": [
+      8,
+      383,
+      254,
+      0
+    ],
+    "LUT01": [
+      9,
+      387,
+      354,
+      488
+    ]
+  },
+  "order": [
+    "CMAT",
+    "RGB65",
+    "HS",
+    "Y2C"
+  ],
+  "method": "ARM Unicorn C2.60 imp_config init=0, simulated MMIO and SD, synthetic P and Nikon identity sector table",
+  "instances": [
+    0,
+    1
+  ],
+  "identity": true,
+  "partial": true,
+  "replay": true,
+  "photo_bypass": true,
+  "invalid_rejected": 5,
+  "d4p": {
+    "ARCTIC.D4P": "873f4e3c158131872005c02593c6893bdc1f67115ae31093749f39d7b81a2234",
+    "EMBER.D4P": "47feeccb5a948a959e96d58a3a7a5018f93d626028e45518fe224ec29be137ef",
+    "IRVIBES.D4P": "2a874361f98380e798e351258b4869db87adf0885db9f75f6b822759b3a40643",
+    "LUT01.D4P": "9a8191fe4d1ad1e8bebbca074a0e2136af91e66a1e3f57325789996e1e121810",
+    "NORDIC.D4P": "280b02c9c4c771fe475f181c4888dc3e04a898f215f66e2e606ea773452cf17b",
+    "SILVER.D4P": "19a9b21c912388cf4b7b0de9c106e4a48b3be488415aa9076a918e732e0cc9ee",
+    "SUNSET.D4P": "4ad973bb3b107ab4cc1c219174fdeb06732c3386546f2a5484c95803fc9f0efc"
+  }
+}

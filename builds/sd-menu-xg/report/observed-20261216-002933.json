@@ -1,0 +1,232 @@
+{
+  "battery": 100,
+  "props": {
+    "0xd1a6": 1,
+    "0xd1f0": 0,
+    "0xd1a2": 0,
+    "0xd0a0": 0,
+    "0xd0a4": 16384,
+    "0xd0a7": 0
+  },
+  "request": 827606863,
+  "active": 827606863,
+  "tall": 0,
+  "map": 0,
+  "imp": 2956345344,
+  "ring": 2330984448,
+  "preview": 3095531520,
+  "capacity": 625360896,
+  "rec": 0,
+  "error": 0,
+  "pending": 5,
+  "depth": 5,
+  "encoded": 0,
+  "avc1": 0,
+  "sensor_word": 16777221,
+  "guard": 1431655765,
+  "lut": {
+    "version": "XA",
+    "movie": true,
+    "pages": {
+      "0": [
+        8193,
+        826366042,
+        1,
+        1,
+        161814616
+      ],
+      "1": [
+        8193,
+        24,
+        2,
+        24,
+        105
+      ],
+      "2": [
+        8193,
+        1397642579,
+        1512985669,
+        17459,
+        17
+      ],
+      "3": [
+        8193,
+        18874346,
+        2,
+        15,
+        6146
+      ],
+      "4": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5": [
+        8193,
+        2623299776,
+        3659597413,
+        0,
+        0
+      ],
+      "6": [
+        8193,
+        186,
+        188,
+        86,
+        189
+      ],
+      "7": [
+        8193,
+        185,
+        189,
+        80,
+        192
+      ]
+    },
+    "effect": 24,
+    "epoch": 2,
+    "last_live_effect": 24,
+    "trial": false,
+    "direct": true,
+    "blocked": false,
+    "scan": false,
+    "lcd": true,
+    "rec": false,
+    "saved_name": "SUNSET.Z3D",
+    "generation": 17,
+    "cube_crc32": "0x9c5c60c0",
+    "profile_crc32": "0xda210665",
+    "imp0": {
+      "seen": "0x11fffea",
+      "epoch": 2,
+      "mask": "0xf",
+      "busy": false,
+      "handle": true,
+      "applied": 24
+    },
+    "bank0": {
+      "computed_vs_stock": 186,
+      "readback_vs_stock": 188,
+      "readback_vs_computed": 86,
+      "nonzero": 189
+    },
+    "imp1": {
+      "seen": "0x0",
+      "epoch": 0,
+      "mask": "0x0",
+      "busy": false,
+      "handle": false,
+      "applied": 0
+    },
+    "bank1": {
+      "computed_vs_stock": 185,
+      "readback_vs_stock": 189,
+      "readback_vs_computed": 80,
+      "nonzero": 192
+    }
+  },
+  "movies": [
+    {
+      "name": "DSC_0055.MOV",
+      "bytes": 191083891,
+      "width": 3216,
+      "height": 2160,
+      "fps": "30000/1001",
+      "frames": 372,
+      "duration": 12.4124,
+      "bps": 120015692,
+      "avcc": "01640033ffe1001967640033ad00d200c9010fa6e020202800001f48000753042001000468ce1f2c"
+    },
+    {
+      "name": "DSC_0056.MOV",
+      "bytes": 48801168,
+      "width": 4096,
+      "height": 2304,
+      "fps": "25/1",
+      "frames": 150,
+      "duration": 6.000000000000001,
+      "bps": 60342794,
+      "avcc": "01640033ffe1001b67640033ad00d20040004869b808080a000003000200000300650801000468ce1f2c"
+    },
+    {
+      "name": "DSC_0058.MOV",
+      "bytes": 23076592,
+      "width": 3216,
+      "height": 2160,
+      "fps": "30000/1001",
+      "frames": 30,
+      "duration": 1.0010000000000001,
+      "bps": 161679792,
+      "avcc": "01640033ffe1001967640033ad00d200c9010fa6e020202800001f48000753042001000468ce1f2c"
+    },
+    {
+      "name": "DSC_0059.MOV",
+      "bytes": 298024955,
+      "width": 4096,
+      "height": 2304,
+      "fps": "25/1",
+      "frames": 948,
+      "duration": 37.92,
+      "bps": 60771588,
+      "avcc": "01640033ffe1001b67640033ad00d20040004869b808080a000003000200000300650801000468ce1f2c"
+    },
+    {
+      "name": "DSC_0060.MOV",
+      "bytes": 46036433,
+      "width": 3840,
+      "height": 2560,
+      "fps": "25/1",
+      "frames": 66,
+      "duration": 2.64,
+      "bps": 129130887,
+      "avcc": "01640033ffe1001b67640033ad00d200f00141a6e0202028000003000800000301942001000468ce1f2c"
+    },
+    {
+      "name": "DSC_0061.MOV",
+      "bytes": 53129250,
+      "width": 3840,
+      "height": 2560,
+      "fps": "25/1",
+      "frames": 75,
+      "duration": 3.0000000000000004,
+      "bps": 131840752,
+      "avcc": "01640033ffe1001b67640033ad00d200f00141a6e0202028000003000800000301942001000468ce1f2c"
+    },
+    {
+      "name": "DSC_0062.MOV",
+      "bytes": 152455438,
+      "width": 3840,
+      "height": 2560,
+      "fps": "25/1",
+      "frames": 228,
+      "duration": 9.120000000000001,
+      "bps": 129437422,
+      "avcc": "01640033ffe1001b67640033ad00d200f00141a6e0202028000003000800000301942001000468ce1f2c"
+    },
+    {
+      "name": "DSC_0063.MOV",
+      "bytes": 19351920,
+      "width": 3216,
+      "height": 2160,
+      "fps": "30000/1001",
+      "frames": 30,
+      "duration": 1.0010000000000001,
+      "bps": 129031480,
+      "avcc": "01640033ffe1001967640033ad00d200c9010fa6e020202800001f48000753042001000468ce1f2c"
+    },
+    {
+      "name": "DSC_0064.MOV",
+      "bytes": 54522874,
+      "width": 3216,
+      "height": 2160,
+      "fps": "30000/1001",
+      "frames": 93,
+      "duration": 3.1031,
+      "bps": 131255670,
+      "avcc": "01640033ffe1001967640033ad00d200c9010fa6e020202800001f48000753042001000468ce1f2c"
+    }
+  ],
+  "events": []
+}

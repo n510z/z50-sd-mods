@@ -1,0 +1,22 @@
+{
+  "sha256": "dedcd892655e18783bef27857ca6c46e13f5735b913794867a3d0c5ad1dd56c0",
+  "model": "Normalized RGB. No compression, no YUV conversion.",
+  "profiles": [
+    {
+      "name": "LOG10-to-Stock.cube",
+      "sha256": "170e8eccff4736e6c691d9c4d91af38bf405ff17e4c06ee66f16cff2471d9288",
+      "curve": "be27600556768e2afaf2d7d5f96d3e65592bf0ef1216391ed0e226755768fa60",
+      "levels": 65536,
+      "max_error_8bit": 0.7276264591439688,
+      "mean_error_8bit": 0.07493163825009119
+    },
+    {
+      "name": "LOG12-to-Stock.cube",
+      "sha256": "b5adcef8f2a4e0515a01fb0c5617e476c16c98ae09c2b73c97b05fba0662977d",
+      "curve": "b9d4a1c4adedb0245f72e8b94f81701293cb10be32bca7b61bbda92b109e6ca1",
+      "levels": 65536,
+      "max_error_8bit": 0.311284046692607,
+      "mean_error_8bit": 0.09710972411159412
+    }
+  ]
+}

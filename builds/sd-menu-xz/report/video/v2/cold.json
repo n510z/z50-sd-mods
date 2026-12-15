@@ -1,0 +1,144 @@
+{
+ "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+ "app": "3ff592100b9d85d01d9dbc3347b2e2a823f482c14fc1f4e25d83e6bdb3ecfe3c",
+ "menu": "0142a3946cd340ed01ddee3d53a7b68015b3ccbb57241005b1868c98e0d8154d",
+ "log": "XZ / VIDEO LUT 1 CLIP / V2\r\nSTART OFF\r\nLIVE SEEN 2097151 TONES 63 MASK 0 ACTIVE 1 IDLE 1 PREP 0 REC 0 FX 0 ACK 0 APPLIED 0 EPOCH 25/25 ERROR 0\r\nREADY / 18 x 3000 ms\r\nSTART REC SEEN 2097151 TONES 63 MASK 0 ACTIVE 1 IDLE 1 PREP 0 REC 1 FX 0 ACK 0 APPLIED 0 EPOCH 25/25 ERROR 0\r\n1 ms  OFF  DISABLE 3D LUT  mask=0 prep=0 sample=2790672543\r\n3006 ms  SUNSET.Z3D  SUNSET  mask=15 prep=0 sample=2239367827\r\n6010 ms  ARCTIC.Z3D  ARCTIC  mask=15 prep=0 sample=519942436\r\n9014 ms  LOG10.NKC  LOG 10  mask=16 prep=0 sample=710613526\r\n12018 ms  LOG12.NKC  LOG 12  mask=16 prep=0 sample=1817499413\r\n15001 ms  CINE.NKC  CINE  mask=16 prep=0 sample=2467173613\r\n18005 ms  WARM.NKC  WARM  mask=16 prep=0 sample=4099445978\r\n21009 ms  IRVIBES.Z3D  INFRARED VIBES  mask=15 prep=0 sample=330063891\r\n24013 ms  NORDIC.Z3D  NORDIC PORTRAIT  mask=15 prep=0 sample=1311776126\r\n27017 ms  EMBER.Z3D  AMBER DUSK  mask=15 prep=0 sample=2788237527\r\n30021 ms  SILVER.Z3D  SILVER MONO  mask=15 prep=0 sample=864423867\r\n33004 ms  LUT01.Z3D  SEA GLASS  mask=15 prep=0 sample=3904531239\r\n36008 ms  LUT02.Z3D  AEROCHROME  mask=15 prep=0 sample=1890801577\r\n39012 ms  LUT03.Z3D  LOMO PURPLE  mask=15 prep=0 sample=2146548184\r\n42016 ms  LUT04.Z3D  CINESTILL 800T  mask=15 prep=0 sample=2388037218\r\n45020 ms  LUT05.Z3D  PORTRA 400  mask=15 prep=0 sample=862243984\r\n48003 ms  LUT06.Z3D  KODAK 2383  mask=15 prep=0 sample=1466249658\r\n51007 ms  LUT07.Z3D  ALEXA 709  mask=15 prep=0 sample=3044869089\r\nEND 55103 ms\r\nEND TEST SEEN 2097151 TONES 63 MASK 15 ACTIVE 1 IDLE 1 PREP 0 REC 0 FX 24 ACK 24 APPLIED 24 EPOCH 42/42 ERROR 0\r\nRESTORED OFF\r\nSTEP ALEXA 709\r\nDONE 18\r\n",
+ "osd": [
+  "LOADING ALL 18 LOOKS",
+  "READY / REC AFTER MESSAGE",
+  "DONE 18"
+ ],
+ "physical": false,
+ "order": [
+  "OFF",
+  "SUNSET.Z3D",
+  "ARCTIC.Z3D",
+  "LOG10.NKC",
+  "LOG12.NKC",
+  "CINE.NKC",
+  "WARM.NKC",
+  "IRVIBES.Z3D",
+  "NORDIC.Z3D",
+  "EMBER.Z3D",
+  "SILVER.Z3D",
+  "LUT01.Z3D",
+  "LUT02.Z3D",
+  "LUT03.Z3D",
+  "LUT04.Z3D",
+  "LUT05.Z3D",
+  "LUT06.Z3D",
+  "LUT07.Z3D"
+ ],
+ "timing": [
+  [
+   1010,
+   0,
+   0
+  ],
+  [
+   4014,
+   24,
+   15
+  ],
+  [
+   7018,
+   32,
+   15
+  ],
+  [
+   10001,
+   5,
+   16
+  ],
+  [
+   13005,
+   6,
+   16
+  ],
+  [
+   16009,
+   1,
+   16
+  ],
+  [
+   19013,
+   2,
+   16
+  ],
+  [
+   22017,
+   24,
+   15
+  ],
+  [
+   25000,
+   32,
+   15
+  ],
+  [
+   28004,
+   24,
+   15
+  ],
+  [
+   31008,
+   32,
+   15
+  ],
+  [
+   34012,
+   24,
+   15
+  ],
+  [
+   37016,
+   32,
+   15
+  ],
+  [
+   40020,
+   24,
+   15
+  ],
+  [
+   43003,
+   32,
+   15
+  ],
+  [
+   46007,
+   24,
+   15
+  ],
+  [
+   49011,
+   32,
+   15
+  ],
+  [
+   52015,
+   24,
+   15
+  ]
+ ],
+ "hashes": [
+  "67510f075dec923e2b591a17b7f909729dd5decb4f61be8074806ffad7c0e7c1",
+  "f3a672b1e95eae081703fa1a8316b074d035c42e863a92fb73a4117729ee0c7b",
+  "70f7a525e1367690b551897d6ee46225d62f0f2c273c4c0316a7419bdd0fc030",
+  "c690883ced10172f9cf7397deb443e2f363c62b8944ee1ea8a1b8986f420d041",
+  "f6dc31732948e94a31f0fbca1836fc7c0c625ae758c5b33d8eadbca3dc8782ac",
+  "33bb1ea55e499c72c829425408333ada3563154af33685513bb97d21f4c44686",
+  "84c82640e964dc6d4258979debe8449743bf593ad3b83df682079e0dc4db249a",
+  "c37656e9f7a4f084aafae56dd2cd3c4e81765566362d706bf37e1a9292dbbcc8",
+  "9c1b012c1639c4fcde80f01223b391b2a9dbade48e321e6146bd98b0a0cc3f96",
+  "08fad729c54c82291cdb9c94b5d0241df8d45fff094f1dbe010f96fde2167ea9",
+  "f9503e949a3320ef4d4d792a28c881cb80a2ab740850dbafb3daf967ae4d86a8",
+  "ef894b5d48e03af0683f658d9b7698c56c4e091bd6408f474d4c9d3c84be7d6e",
+  "1176ad7066e0a240e008292590de90e217b8fe0500af67221e1c438472dc048e",
+  "ea21e8e9e8774d5030a4f5bb4d566014a0e83ff72c69f667b9ab6d1215d729e5",
+  "060e4aed3560d84644db0b1a58b4b77755d8b34f983b68e72e84ca25b7135294",
+  "13e9accec33e2c2a4fcd0b2fd565efbaae047f3730363d4926f561ccff652b99",
+  "4e5b0b69a9169205b4edc4ec5d3c45ff077e62b6c80727e9bbdd634cbad82ada",
+  "47e4f3317200911d915f8bf98e1d2cb60f2e7ededfa70b5b8152b44501fcfc7b"
+ ]
+}

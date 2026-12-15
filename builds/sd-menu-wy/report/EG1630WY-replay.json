@@ -1,0 +1,107 @@
+{
+  "sha256": "c8818b6ad1ad420c6424dd29e05810547063c6b3c96e2eeb9640d5b31283d6cf",
+  "cases": [
+    {
+      "pc": 0,
+      "first": 0,
+      "after_click": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 1,
+        "effect": 0,
+        "blocked": 0,
+        "generation": 0,
+        "attempt": 1
+      },
+      "root": {
+        "VIDEO PROFILES": 300005041,
+        "SD PICTURE CONTROL": 300005029,
+        "LOG VIEW ASSIST": 300004969,
+        "MY LUTS": 300004933
+      },
+      "frame": {
+        "OG 3840x2560 25p": 300009601,
+        "OG 3216x2160 30p": 300009613
+      },
+      "after_menu": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 1,
+        "effect": 0,
+        "blocked": 0,
+        "generation": 0,
+        "attempt": 1
+      }
+    },
+    {
+      "pc": 1,
+      "first": 0,
+      "after_click": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 1,
+        "effect": 0,
+        "blocked": 0,
+        "generation": 0,
+        "attempt": 1
+      },
+      "root": {
+        "VIDEO PROFILES": 300005041,
+        "SD PICTURE CONTROL": 300005029,
+        "LOG VIEW ASSIST": 300004969,
+        "MY LUTS": 300004933
+      },
+      "frame": {
+        "OG 3840x2560 25p": 300009601,
+        "OG 3216x2160 30p": 300009613
+      },
+      "after_menu": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 1,
+        "effect": 0,
+        "blocked": 0,
+        "generation": 0,
+        "attempt": 1
+      }
+    },
+    {
+      "pc": 2,
+      "first": 0,
+      "after_click": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 1,
+        "effect": 0,
+        "blocked": 0,
+        "generation": 0,
+        "attempt": 1
+      },
+      "root": {
+        "VIDEO PROFILES": 300005041,
+        "SD PICTURE CONTROL": 300005029,
+        "LOG VIEW ASSIST": 300004969,
+        "MY LUTS": 300004933
+      },
+      "frame": {
+        "OG 3840x2560 25p": 300009601,
+        "OG 3216x2160 30p": 300009613
+      },
+      "after_menu": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 1,
+        "effect": 0,
+        "blocked": 0,
+        "generation": 0,
+        "attempt": 1
+      }
+    }
+  ]
+}

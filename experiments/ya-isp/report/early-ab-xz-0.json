@@ -1,0 +1,26 @@
+{
+  "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+  "mode": 0,
+  "labels": [
+    [
+      1,
+      " OK OFF     MENU CANCEL"
+    ],
+    [
+      3,
+      " WAIT ISP4   UP A/B   OK SET"
+    ]
+  ],
+  "restore": 350,
+  "cancel": 380,
+  "after": {
+    "name": "",
+    "slot": 0,
+    "direct": 1,
+    "epoch": 4,
+    "effect": 0,
+    "blocked": 0,
+    "generation": 0,
+    "attempt": 1
+  }
+}

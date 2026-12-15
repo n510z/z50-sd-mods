@@ -1,0 +1,281 @@
+{
+  "summary": "Внутренний старт принят. Проверить последующие события, очередь и файл.",
+  "events": [
+    {
+      "n": 1,
+      "stage": "prohibit",
+      "value": 0,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 5,
+      "depth": 5,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 0,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 2,
+      "stage": "application_wait",
+      "value": 1,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 5,
+      "depth": 5,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 0,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 3,
+      "stage": "rec_busy",
+      "value": 0,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 5,
+      "depth": 5,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 0,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 4,
+      "stage": "submit_result",
+      "value": 0,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 5,
+      "depth": 5,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 1,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 5,
+      "stage": "build_request",
+      "value": 3306301400,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 1,
+      "depth": 0,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 1,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 6,
+      "stage": "request",
+      "value": 3306301320,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 1,
+      "depth": 1,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 1,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 7,
+      "stage": "gate_enter",
+      "value": 0,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 1,
+      "depth": 1,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 1,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 8,
+      "stage": "mux_setup",
+      "value": 0,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 1,
+      "depth": 1,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 1,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 9,
+      "stage": "encoder_config",
+      "value": 3254217920,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 2,
+      "depth": 2,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 1,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 10,
+      "stage": "encoder_submit",
+      "value": 3254218032,
+      "rec": 0,
+      "result": 0,
+      "error": 0,
+      "pending": 2,
+      "depth": 2,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 1,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 11,
+      "stage": "wait_result",
+      "value": 1,
+      "rec": 1,
+      "result": 0,
+      "error": 0,
+      "pending": 5,
+      "depth": 5,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 1,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 12,
+      "stage": "start_result",
+      "value": 0,
+      "rec": 1,
+      "result": 0,
+      "error": 0,
+      "pending": 5,
+      "depth": 5,
+      "avc": [
+        0,
+        0
+      ],
+      "mode": 2,
+      "busy": 2,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    },
+    {
+      "n": 13,
+      "stage": "control_start",
+      "value": 0,
+      "rec": 1,
+      "result": 0,
+      "error": 0,
+      "pending": 6,
+      "depth": 6,
+      "avc": [
+        1959,
+        1950
+      ],
+      "mode": 2,
+      "busy": 3,
+      "completion": 0,
+      "layout": "0x33475657",
+      "active": "0x3154474f",
+      "guard": "0x55555555",
+      "marker": 0
+    }
+  ],
+  "total": 13,
+  "marker": 0,
+  "player_samples": 0
+}

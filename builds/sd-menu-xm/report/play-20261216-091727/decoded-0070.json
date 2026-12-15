@@ -1,0 +1,14 @@
+{
+  "name": "DSC_0070.MOV",
+  "sha256": "35ba9a7ca9e5a9a20f03bceb5eb7ddd91f91c2ec36183436569ff63dc3a66701",
+  "frames": 30,
+  "corrupt": 0,
+  "width": 3216,
+  "height": 2160,
+  "fps": "30000/1001",
+  "duration": 1.001,
+  "audio": 1.001,
+  "pts_step": [
+    1001
+  ]
+}

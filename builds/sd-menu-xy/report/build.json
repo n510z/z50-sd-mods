@@ -1,0 +1,67 @@
+{
+ "sha": "3afa14da5ef0549a291166531ad76f8277d3613b302da93d04c57850c60ca6a5",
+ "parent": "fe97a93241487dc2e870b0e989714313b0f2547f15a54aff180fad95647f7e3d",
+ "changes": [
+  {
+   "site": "0x11e12cd0",
+   "length": 320,
+   "reason": "16x9 IMP geometry"
+  },
+  {
+   "site": "0x11e12e10",
+   "length": 32,
+   "reason": "descriptor selector r0"
+  },
+  {
+   "site": "0x11e18660",
+   "length": 4,
+   "reason": "Guard branch r0"
+  },
+  {
+   "site": "0x11e12e50",
+   "length": 32,
+   "reason": "descriptor selector r4"
+  },
+  {
+   "site": "0x11e186ac",
+   "length": 4,
+   "reason": "Guard branch r4"
+  },
+  {
+   "site": "0x11e12e90",
+   "length": 32,
+   "reason": "descriptor selector r6"
+  },
+  {
+   "site": "0x11e186f8",
+   "length": 4,
+   "reason": "Guard branch r6"
+  },
+  {
+   "site": "0x10127c8e",
+   "length": 12,
+   "reason": "stock affine stage"
+  },
+  {
+   "site": "0x11e12ed0",
+   "length": 24,
+   "reason": "check full selection rather than 25p base mode"
+  },
+  {
+   "site": "0x11e1a320",
+   "length": 4,
+   "reason": "active menu row"
+  },
+  {
+   "site": "0x11e1e287",
+   "length": 3,
+   "reason": "neutral active marker"
+  },
+  {
+   "site": "0x11e1fb9c",
+   "length": 11,
+   "reason": "build"
+  }
+ ],
+ "physical": false
+}

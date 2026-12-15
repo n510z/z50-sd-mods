@@ -1,0 +1,13 @@
+test_atomic (__main__.Cubes.test_atomic) ... ok
+test_cost (__main__.Cubes.test_cost) ... ok
+test_domain_and_cross (__main__.Cubes.test_domain_and_cross) ... ok
+test_large (__main__.Cubes.test_large) ... ok
+test_preview (__main__.Cubes.test_preview) ... ok
+test_reference (__main__.Cubes.test_reference) ... ok
+test_render (__main__.Cubes.test_render) ... ok
+{'sha256': 'b57906ced6582eb23ce86a68e4c4ff047efe3f74aa5a0c40897f7f4c4426a03b', 'model': 'Unicorn, mocked OS/SD/LCD services', 'arm_block_bytes_per_pixel': 845.640625, 'blue_to_red_exact': True, 'identity65_max': 1, 'SUNSET': {'points': 12014, 'max': 1, 'mean': 0.13367737639420676}, 'ARCTIC': {'points': 12014, 'max': 1, 'mean': 0.1511292381110926}, 'groups': 7, 'passed': True}
+
+----------------------------------------------------------------------
+Ran 7 tests in 53.982s
+
+OK

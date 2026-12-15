@@ -1,0 +1,18 @@
+{
+  "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+  "module": "12a79da01cc2cf7447362a416bc0f448353fa150182e3fc073c7b004ce947e97",
+  "service_events": [
+    2147483648,
+    0,
+    2147483648,
+    3221225472,
+    0
+  ],
+  "display": [
+    "18 SHOTS / JPEG",
+    "STOP NO NEW JPEG"
+  ],
+  "jpeg_simulated": false,
+  "device_log_match": true,
+  "limitation": "RTOS wake and GUI consumption are mocked, no physical shutter or JPEG backend."
+}

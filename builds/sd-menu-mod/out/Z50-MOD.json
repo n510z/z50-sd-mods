@@ -1,0 +1,134 @@
+{
+  "source_sha256": "96947f380e678103cd72a81688df9f5f619a87ea8a877a97df17da63875ae7ac",
+  "sha256": "dedcd892655e18783bef27857ca6c46e13f5735b913794867a3d0c5ad1dd56c0",
+  "bytes": 31446454,
+  "crc_residue": 0,
+  "camera_verified": false,
+  "symbols": {
+    "sd_menu": 300007765,
+    "sd_rate": 300005545,
+    "sd_tone": 300005637,
+    "sd_display": 300005989,
+    "sd_read_menu": 299998597,
+    "sd_apply": 300002549,
+    "sd_picture": 300005469,
+    "sd_rgb16": 299998537,
+    "sd_live": 300005065,
+    "sd_pc_i": 300005309,
+    "sd_live_keys": 300000173,
+    "sd_tile_ok": 300005357,
+    "sd_mount": 300006045,
+    "sd_invoke": 300006009,
+    "sd_video": 300007173,
+    "sd_photo": 300007229,
+    "sd_setup": 300007285,
+    "sd_pc_page": 300007341,
+    "sd_grid_tick": 300002293,
+    "sd_menu_event": 300007685,
+    "sd_frame_page": 300007397
+  },
+  "edits": [
+    {
+      "address": "0x11e179c8",
+      "before": "fff70eff",
+      "after": "04f0c4fb"
+    },
+    {
+      "address": "0x11e17d40",
+      "before": "417070733a20534e414b452e4e4b4100",
+      "after": "5344204d454e55000000000000000000"
+    },
+    {
+      "address": "0x1038449a",
+      "before": "2de9f041044699f0f8fd",
+      "after": "dff804f000bf05c1e111"
+    },
+    {
+      "address": "0x103543c4",
+      "before": "dff800f0816ae111",
+      "after": "dff800f0a9b8e111"
+    },
+    {
+      "address": "0x100e271e",
+      "before": "70b50c00054638d02368",
+      "after": "dff804f000bf05b9e111"
+    },
+    {
+      "address": "0x1024b1aa",
+      "before": "e06902f140031df0d7f8",
+      "after": "dff804f000bf65bae111"
+    },
+    {
+      "address": "0x11d3f1c8",
+      "before": "152b3810",
+      "after": "bdb7e111"
+    },
+    {
+      "address": "0x11117238",
+      "before": "25723910",
+      "after": "edb7e111"
+    },
+    {
+      "address": "0x1067d8b4",
+      "before": "857de111",
+      "after": "e5bfe111"
+    },
+    {
+      "address": "0x1067d878",
+      "before": "c9b64210",
+      "after": "05bfe111"
+    },
+    {
+      "address": "0x1067cb30",
+      "before": "17e44310",
+      "after": "3dbfe111"
+    },
+    {
+      "address": "0x1067e818",
+      "before": "a7e34610",
+      "after": "75bfe111"
+    },
+    {
+      "address": "0x1067db70",
+      "before": "23d44210",
+      "after": "adbfe111"
+    },
+    {
+      "address": "0x11e17978",
+      "before": "11485a465946b847",
+      "after": "384604f07df800bf"
+    }
+  ],
+  "card": {
+    "ARCTIC.Z3D": "bde73f7fcc9839f5d36b8af53a4f84354baaec60190ad9948241ecdd4a219969",
+    "CINE.NKC": "18ed7d21317dd7030def9e5678a3d39fb01b1811c5a1c83730439dea1e648f26",
+    "DENDY.NKA": "7b4d714ff7bfe479215209410bbb896e0689e30aa882cfebce00b952d149d7c8",
+    "DIAG.GDE": "5a2eea43a4a4bf78ffcfc33fa6192df6b44b2e0a10622853f585159dfb70e3ac",
+    "EMBER.Z3D": "8e759f9fd956d9d117d2bdca43e57cbd1d5fa8752cbe6e1c2408d615136c0835",
+    "FRAME.GDE": "07ea5b505d0479be3d36cb736aa94428afaf3aada15ffa58835a7bf40f45193e",
+    "GOLD.GDE": "83b738073af4c178554cb94e06af74f73ac61664446ea85d950fba796b480033",
+    "IRVIBES.Z3D": "64b21ef86c2f7e963a094551f1dd64929b9871798066b5de0d9da579975018c6",
+    "LEVEL.NKA": "35f20f782769a77d0cfb05fa7e134676e1c6dfed3c0e9105ee61f1329967a50f",
+    "LOG10.NKC": "a48643181a2a068cd277cdc2c14c66d61ac5d6045924416b12163a6f97bdcb50",
+    "LOG12.NKC": "c0d6a1bff3454d92efd082cf0d4045dfdd2775c72a8a77ef56f4d68e8829e548",
+    "MOD01.Z50": "f08fd57ed7d7519ac9de2c0a4d8091da357824b9f45afd1803d22d3354563694",
+    "MOD02.Z50": "e99da9f25427cac754d5890b227d49667551c95acf8707dd64075ef66316debb",
+    "MOD03.Z50": "4800046aa8501f1c92352c8e8c9244697fb7490f144737d93b57f1ea3be59eea",
+    "MOD04.Z50": "3885cccf171e71972345be9b67477222c6476408154bdb762b996c747b853b48",
+    "MOD05.Z50": "31dd3ce3e026e603bc4b5153dddf74893dc992c67ae0959f00d043756cc5971a",
+    "MOD06.Z50": "95844e2732b56833c1275d0ec41454e44987aad8af7efd61a2b87ae1f01e5e5d",
+    "MOD07.Z50": "af640bbb360a66d98ab22dba1e9950b12c22aa50c321a09e0b03ef1a433f7302",
+    "MOD09.Z50": "59624e2ef1a3bee1f7f49661e430305e3e203524f2b289b7b5e2fc40cdc4cb99",
+    "NORDIC.Z3D": "5960ebca70708d017d9cce105d17ac5270c88362bf93221f6d9a2bec97d21a09",
+    "SCROLL.NES": "3a7b4ae3bde43ef50a24875b7919f1806f5689190cc1c0b2e9338340a5348e57",
+    "SILVER.Z3D": "3ca14eecfced4e5057d8a1e4ef12d87451f09a9605345629c0ab52d0ca8da377",
+    "SPIRAL.GDE": "5eaff0056c87bbc5ea5e3a12bd7d6188f0ee5d22e7c203d0052bf314e2d1cab2",
+    "SPIRALX.GDE": "428a54f8ec3bce90ddb83013b7ed96abc4ea820f74f26fd321ee07bd62cb58e8",
+    "SPIRALXY.GDE": "b31cf95a509a3bf5e0c1d7c8687c0e9f3104ada473170ec1bd71740ca9dbb144",
+    "SPIRALY.GDE": "b1b4208272cf85f8c1c261a6cfd148781d98c225ac3cba3ebf8d7cd41d02ccdc",
+    "SUNSET.Z3D": "f078c900d26633fc88042274d39176cf13ae385ddeae35f32c5d6bd1859152db",
+    "THIRDS.GDE": "c1e3cb0e2925d79e3ca6dc7341d5663d9f8c2d35abdd4ffa8fee862205ef51cd",
+    "TRIANGLE.GDE": "4a705eb2124c4b2b48fc0c71e94901e49097e7604dd85b7e0eeac91e76b9c0e2",
+    "WARM.NKC": "570010e8730b408653b382a4151929e45ec64189896f378556da364a551233e4"
+  }
+}

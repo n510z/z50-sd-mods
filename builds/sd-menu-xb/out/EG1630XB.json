@@ -1,0 +1,50 @@
+{
+  "sha256": "1b2bdc2cb2ead4b8c956f18f5e6aeb47c71e2fddcfb2fc2c743d8f3ccaf89dfb",
+  "xa_sha256": "ad0ffd74a615094bdbf535e1e6acc0f887ef9f33ecd8433c7cbaa1cf08703d4c",
+  "length": 31455478,
+  "usb": "0x11e1f485",
+  "edits": [
+    {
+      "name": "file_class",
+      "site": "0x104b2da2",
+      "old": "b0f5876f14d0b0f5076f",
+      "new": "00bfdff800f095f7e111",
+      "target": "0x11e1f794",
+      "size": 52
+    },
+    {
+      "name": "fit",
+      "site": "0x104b428c",
+      "old": "2de9f04190461c46",
+      "new": "dff800f0c9f7e111",
+      "target": "0x11e1f7c8",
+      "size": 36
+    },
+    {
+      "name": "play_class",
+      "site": "0x104f232a",
+      "old": "b0f5496f024640f67003",
+      "new": "00bfdff800f0edf7e111",
+      "target": "0x11e1f7ec",
+      "size": 36
+    },
+    {
+      "name": "decoder_planes",
+      "site": "0x10518998",
+      "old": "634840f67001efe7",
+      "new": "dff800f011f8e111",
+      "target": "0x11e1f810",
+      "size": 160
+    },
+    {
+      "name": "decoder_slots",
+      "site": "0x10518a7c",
+      "old": "307e0025a84620b1",
+      "new": "dff800f0b1f8e111",
+      "target": "0x11e1f8b0",
+      "size": 68
+    }
+  ],
+  "camera_verified": false,
+  "crc16": 0
+}

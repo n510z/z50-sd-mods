@@ -1,0 +1,25 @@
+{
+  "iip_source": "1bd88f0e1e62e23001a205a17f4b721eb0116632d4808467c617716e46fd4d41",
+  "iip_model": "73907c3b453a4818bbd5e6646a494a298b552b877bb1ce8d658b68937e30ce67",
+  "harness": "490b208c37224d56ae822ff290d958dad6dab266c38b3b4dfc521d5c3048cf6d",
+  "scope": "Standalone S189 harness, synthetic RGGB12 -> RGB16 -> optional tetrahedral LUT -> NV12 -> x264. No RTOS or real-time claim.",
+  "cube": "f078c900d26633fc88042274d39176cf13ae385ddeae35f32c5d6bd1859152db",
+  "stock": {
+    "frames": 3,
+    "size": [
+      3840,
+      2160
+    ],
+    "sha256": "9d0751914d715194dd2cefcb34d7ba2bcbaa9ba7670018a803a0976965e6f6a3"
+  },
+  "sunset": {
+    "frames": 3,
+    "size": [
+      3840,
+      2160
+    ],
+    "sha256": "427e69c71f3b204e1a2ce99af8268b451895bf876377c177a4648714b000bb45"
+  },
+  "mae_graded_to_target": 0.9991385045875967,
+  "mae_bypass_to_target": 9.507112846471633
+}

@@ -1,0 +1,334 @@
+{
+  "packet_sha256": "4656c5c8dfe355f5d31f12c7139c3bfedc703a1f5430ccccf8b63528ebbcffee",
+  "sequence": 52,
+  "uv_offset": "0x960000",
+  "slot_step": "0xe10000",
+  "slot": 0,
+  "frame_size": [
+    3840,
+    2560
+  ],
+  "caution": "No filename or PTS in XM packet. PC captures are scene references only. Approximate luma from RGB. Y sampling steps are 40 and 42.67 source pixels. No hardware register or causal inference from model fit.",
+  "input": {
+    "1": {
+      "grid": [
+        96,
+        64
+      ],
+      "first_repeated_row": 55,
+      "previous_sample_y": 2180.0,
+      "next_sample_y": 2220.0,
+      "transition_mae": 104.677,
+      "top_shift_samples": 13,
+      "dx_in_source": 520.0,
+      "top_shift_mae": 4.461,
+      "top_no_shift_mae": 43.498,
+      "pc_true_bottom_mae": 79.344,
+      "models": [
+        {
+          "rows_per_group": 1,
+          "y": 2184,
+          "dx": 2048,
+          "mae": 48.15
+        },
+        {
+          "rows_per_group": 2,
+          "y": 2184,
+          "dx": 1024,
+          "mae": 41.219
+        },
+        {
+          "rows_per_group": 4,
+          "y": 2184,
+          "dx": 512,
+          "mae": 9.193
+        },
+        {
+          "rows_per_group": 8,
+          "y": 2184,
+          "dx": 256,
+          "mae": 29.753
+        },
+        {
+          "rows_per_group": 16,
+          "y": 2176,
+          "dx": 2048,
+          "mae": 48.173
+        },
+        {
+          "rows_per_group": 32,
+          "y": 2176,
+          "dx": 1024,
+          "mae": 41.19
+        }
+      ]
+    },
+    "25": {
+      "grid": [
+        96,
+        64
+      ],
+      "first_repeated_row": 55,
+      "previous_sample_y": 2180.0,
+      "next_sample_y": 2220.0,
+      "transition_mae": 104.677,
+      "top_shift_samples": 13,
+      "dx_in_source": 520.0,
+      "top_shift_mae": 4.461,
+      "top_no_shift_mae": 43.498,
+      "pc_true_bottom_mae": 82.306,
+      "models": [
+        {
+          "rows_per_group": 1,
+          "y": 2184,
+          "dx": 2048,
+          "mae": 48.975
+        },
+        {
+          "rows_per_group": 2,
+          "y": 2184,
+          "dx": 1024,
+          "mae": 42.348
+        },
+        {
+          "rows_per_group": 4,
+          "y": 2184,
+          "dx": 512,
+          "mae": 12.194
+        },
+        {
+          "rows_per_group": 8,
+          "y": 2184,
+          "dx": 256,
+          "mae": 31.234
+        },
+        {
+          "rows_per_group": 16,
+          "y": 2176,
+          "dx": 2048,
+          "mae": 49.043
+        },
+        {
+          "rows_per_group": 32,
+          "y": 2176,
+          "dx": 1024,
+          "mae": 42.354
+        }
+      ]
+    },
+    "51": {
+      "grid": [
+        96,
+        64
+      ],
+      "first_repeated_row": 55,
+      "previous_sample_y": 2180.0,
+      "next_sample_y": 2220.0,
+      "transition_mae": 104.677,
+      "top_shift_samples": 13,
+      "dx_in_source": 520.0,
+      "top_shift_mae": 4.461,
+      "top_no_shift_mae": 43.498,
+      "pc_true_bottom_mae": 82.544,
+      "models": [
+        {
+          "rows_per_group": 1,
+          "y": 2184,
+          "dx": 2048,
+          "mae": 49.121
+        },
+        {
+          "rows_per_group": 2,
+          "y": 2184,
+          "dx": 1024,
+          "mae": 42.51
+        },
+        {
+          "rows_per_group": 4,
+          "y": 2184,
+          "dx": 512,
+          "mae": 12.28
+        },
+        {
+          "rows_per_group": 8,
+          "y": 2184,
+          "dx": 256,
+          "mae": 31.436
+        },
+        {
+          "rows_per_group": 16,
+          "y": 2176,
+          "dx": 2048,
+          "mae": 49.147
+        },
+        {
+          "rows_per_group": 32,
+          "y": 2176,
+          "dx": 1024,
+          "mae": 42.502
+        }
+      ]
+    }
+  },
+  "panel": {
+    "1": {
+      "grid": [
+        90,
+        60
+      ],
+      "first_repeated_row": 51,
+      "previous_sample_y": 2154.6666666666665,
+      "next_sample_y": 2197.3333333333335,
+      "transition_mae": 105.267,
+      "top_shift_samples": 12,
+      "dx_in_source": 512.0,
+      "top_shift_mae": 3.188,
+      "top_no_shift_mae": 43.126,
+      "pc_true_bottom_mae": 72.811,
+      "models": [
+        {
+          "rows_per_group": 1,
+          "y": 2184,
+          "dx": 2048,
+          "mae": 46.768
+        },
+        {
+          "rows_per_group": 2,
+          "y": 2184,
+          "dx": 1024,
+          "mae": 39.603
+        },
+        {
+          "rows_per_group": 4,
+          "y": 2184,
+          "dx": 512,
+          "mae": 6.102
+        },
+        {
+          "rows_per_group": 8,
+          "y": 2184,
+          "dx": 256,
+          "mae": 28.921
+        },
+        {
+          "rows_per_group": 16,
+          "y": 2176,
+          "dx": 2048,
+          "mae": 46.692
+        },
+        {
+          "rows_per_group": 32,
+          "y": 2176,
+          "dx": 1024,
+          "mae": 39.405
+        }
+      ]
+    },
+    "25": {
+      "grid": [
+        90,
+        60
+      ],
+      "first_repeated_row": 51,
+      "previous_sample_y": 2154.6666666666665,
+      "next_sample_y": 2197.3333333333335,
+      "transition_mae": 105.267,
+      "top_shift_samples": 12,
+      "dx_in_source": 512.0,
+      "top_shift_mae": 3.188,
+      "top_no_shift_mae": 43.126,
+      "pc_true_bottom_mae": 75.562,
+      "models": [
+        {
+          "rows_per_group": 1,
+          "y": 2184,
+          "dx": 2048,
+          "mae": 46.888
+        },
+        {
+          "rows_per_group": 2,
+          "y": 2184,
+          "dx": 1024,
+          "mae": 39.925
+        },
+        {
+          "rows_per_group": 4,
+          "y": 2184,
+          "dx": 512,
+          "mae": 6.127
+        },
+        {
+          "rows_per_group": 8,
+          "y": 2184,
+          "dx": 256,
+          "mae": 28.484
+        },
+        {
+          "rows_per_group": 16,
+          "y": 2176,
+          "dx": 2048,
+          "mae": 46.849
+        },
+        {
+          "rows_per_group": 32,
+          "y": 2176,
+          "dx": 1024,
+          "mae": 39.734
+        }
+      ]
+    },
+    "51": {
+      "grid": [
+        90,
+        60
+      ],
+      "first_repeated_row": 51,
+      "previous_sample_y": 2154.6666666666665,
+      "next_sample_y": 2197.3333333333335,
+      "transition_mae": 105.267,
+      "top_shift_samples": 12,
+      "dx_in_source": 512.0,
+      "top_shift_mae": 3.188,
+      "top_no_shift_mae": 43.126,
+      "pc_true_bottom_mae": 75.738,
+      "models": [
+        {
+          "rows_per_group": 1,
+          "y": 2184,
+          "dx": 2048,
+          "mae": 46.999
+        },
+        {
+          "rows_per_group": 2,
+          "y": 2184,
+          "dx": 1024,
+          "mae": 40.021
+        },
+        {
+          "rows_per_group": 4,
+          "y": 2184,
+          "dx": 512,
+          "mae": 6.125
+        },
+        {
+          "rows_per_group": 8,
+          "y": 2184,
+          "dx": 256,
+          "mae": 28.546
+        },
+        {
+          "rows_per_group": 16,
+          "y": 2176,
+          "dx": 2048,
+          "mae": 46.901
+        },
+        {
+          "rows_per_group": 32,
+          "y": 2176,
+          "dx": 1024,
+          "mae": 39.904
+        }
+      ]
+    }
+  }
+}

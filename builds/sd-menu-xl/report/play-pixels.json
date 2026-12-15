@@ -1,0 +1,124 @@
+{
+  "sha256": "18cdd15777b234658cb9f701f669fa769e6feebfe3b5a8e26af060cd3fb5b495",
+  "physical": false,
+  "usb_controller": false,
+  "scope": "CPU emulation of player setup, input/UV hook, scaler setup, menu app and native USB callbacks. PyAV substitutes for codec and LCD scaling. RTOS, LCD register contents and USB transport are fixtures.",
+  "movie_menu": [
+    "VIDEO PROFILES",
+    "SD PICTURE CONTROL",
+    "LOG VIEW ASSIST",
+    "MY LUTS"
+  ],
+  "setup": [
+    "SD ADD-ONS",
+    "APPS",
+    "GAMES",
+    "PLAY DEBUG",
+    "MY TOOLS",
+    "LIVE GUIDES"
+  ],
+  "movie_sha256": "f63df33912e678d302a6620d97ee0ff8513e5b49195a225a59670dbf59cda73b",
+  "decoder": {
+    "size": [
+      3840,
+      2560
+    ],
+    "restart": false,
+    "info": 0,
+    "decoder": 0,
+    "slots": 10,
+    "step": 14745600,
+    "codec_uv": 9830400,
+    "screen_uv": 9830400,
+    "lcd": [
+      576,
+      384,
+      72,
+      48,
+      648,
+      432
+    ],
+    "hdmi": [
+      1616,
+      1080,
+      152,
+      0,
+      1768,
+      1080
+    ]
+  },
+  "scaler": [
+    3840,
+    2560,
+    3840,
+    9830400,
+    436906,
+    436906
+  ],
+  "passed": true,
+  "distinct": 4,
+  "sequence": [
+    [
+      1,
+      1,
+      7
+    ],
+    [
+      2,
+      1,
+      7
+    ],
+    [
+      3,
+      1,
+      7
+    ],
+    [
+      4,
+      4,
+      7
+    ],
+    [
+      5,
+      4,
+      7
+    ],
+    [
+      6,
+      4,
+      7
+    ],
+    [
+      7,
+      4,
+      7
+    ],
+    [
+      8,
+      8,
+      7
+    ],
+    [
+      9,
+      8,
+      7
+    ],
+    [
+      10,
+      8,
+      7
+    ],
+    [
+      11,
+      8,
+      7
+    ],
+    [
+      12,
+      12,
+      7
+    ]
+  ],
+  "off_rejected": true,
+  "free_after_off": true
+}

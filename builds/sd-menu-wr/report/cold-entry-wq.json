@@ -1,0 +1,14 @@
+{
+  "sha256": "73a948df96f7577aed18de37d8c53d53bfe6cd6c17c55e181c86d8d30ee5bea6",
+  "method": "Unicorn, physical WQ state before first SD read, mocked OS, files, Nikon UI",
+  "cold": [
+    1431655765,
+    1431655765,
+    1431688533,
+    1431590229,
+    1431655765,
+    1431655765
+  ],
+  "initial": [],
+  "passed": true
+}

@@ -1,0 +1,374 @@
+{
+  "sha256": "d1b453e00644eaf33b36e53945090411b2ad2f57d0fbbcc62e847b14da44b2ae",
+  "card": {
+    "CINE.NKC": "18ed7d21317dd7030def9e5678a3d39fb01b1811c5a1c83730439dea1e648f26",
+    "LEVEL.NKA": "35f20f782769a77d0cfb05fa7e134676e1c6dfed3c0e9105ee61f1329967a50f",
+    "LOG10.NKC": "a48643181a2a068cd277cdc2c14c66d61ac5d6045924416b12163a6f97bdcb50",
+    "LOG12.NKC": "c0d6a1bff3454d92efd082cf0d4045dfdd2775c72a8a77ef56f4d68e8829e548",
+    "WARM.NKC": "570010e8730b408653b382a4151929e45ec64189896f378556da364a551233e4",
+    "Z50MENU.TXT": "27cf2adb4de22d51f1f3539cd6f286d3cac5065016e8f4908c2839937d1f21ae"
+  },
+  "directory": "%USERPROFILE%\\AppData\\Local\\Temp\\tmpgfkp_xww\\logs",
+  "fixture": "GDB guest calls, CPU 02, generated FAT32, no file or kernel stubs",
+  "provenance": {
+    "firmware": {
+      "path": "%USERPROFILE%\\AppData\\Local\\Temp\\tmpgfkp_xww\\Z50-SDMENU.eg",
+      "bytes": 31433790,
+      "sha256": "d1b453e00644eaf33b36e53945090411b2ad2f57d0fbbcc62e847b14da44b2ae"
+    },
+    "qemu": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+      "bytes": 12993299,
+      "sha256": "c4ba00f303aee5e1bfb4f97eea5d0ac5d2e91857aa6b7af483e8171b521d7d04"
+    },
+    "generator": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+      "bytes": 204294,
+      "sha256": "c05f09071bf372e5db1ac06d45e819cf3a5927233d310713d6804c1475153c88"
+    },
+    "overlay": {
+      "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+      "bytes": 323004,
+      "sha256": "d63c3725a29192fcfcfc8955bb3144111d44acb50a5c03e5ed58a1378408787b"
+    },
+    "python": "3.12.16",
+    "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+    "overlays": [
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+        "bytes": 11928,
+        "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+        "bytes": 323004,
+        "sha256": "d63c3725a29192fcfcfc8955bb3144111d44acb50a5c03e5ed58a1378408787b"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+        "bytes": 19073,
+        "sha256": "6d49a50a76d09fe449bfd053029310183d20cc669a2f7e9f536062986976e2f2"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+        "bytes": 28417,
+        "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-h264.h",
+        "bytes": 40593,
+        "sha256": "d7619432968f3ff91e7185907d2d807867a3a6653441d6b239203b683c342e3e"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-iip-video.h",
+        "bytes": 34242,
+        "sha256": "7821f8cae08a5684fc709900eefbecff26734435d48105039f3d30e6c989b37a"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+        "bytes": 4723,
+        "sha256": "f6fed66f7fca56adfe5a133d347371c73020e56424cd195d89ecdb8f38e9376f"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-stats.h",
+        "bytes": 2519,
+        "sha256": "a54ea01e75fb35cc2be4cef39da80f8194fe0811b5ebafdc6ff4a5515fc1db4b"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+        "bytes": 9295,
+        "sha256": "c35288829453e627b7a460e1fd6768ef909b203fdee2be8bc618da40e24d5bdd"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-jdsdisp.h",
+        "bytes": 5658,
+        "sha256": "076f8016eb6fc80eaa66a1ea1aab8bc2c9502b47e41e98f741fff66fab9b87c7"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-jpeg.h",
+        "bytes": 7088,
+        "sha256": "4dd5e8a9a97a1a1ae700c47cc8ef1391b733e4ce3664aa389790381ae5c58bdc"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-lens-dma.h",
+        "bytes": 4720,
+        "sha256": "59076684f4dbd39a0ae0317fbada41eee7667977572b78d8f6f37a1746380237"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-lens.h",
+        "bytes": 13918,
+        "sha256": "18d527a84e775472887fcab0f6cfacf0b019d14bf885a8441715804f763dd587"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-m3-ipcu.h",
+        "bytes": 4009,
+        "sha256": "8ea7711582ae6f2dcc2c1202c00b79a16b5b8ff4fd5255ec39c2af5af7b0a362"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-mipu-lut.h",
+        "bytes": 16060,
+        "sha256": "77995a690610d79e6a2fcbbfb1fd0856d5fe640db70e532c58e17c2eea781620"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-orientation.h",
+        "bytes": 4798,
+        "sha256": "dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-readout.h",
+        "bytes": 5257,
+        "sha256": "49f703efef8e401530840457a579d75ce494712737569d8aacba47baaeaa34d2"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-usb-idle.h",
+        "bytes": 4248,
+        "sha256": "1f95cc0435f3c6f0b513148fedf7655cf6625f6ac32fcc21e57802891f83fed5"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+        "bytes": 97971,
+        "sha256": "4347136f404f7222334fcc4dade54f8bb42f3672e7f4bb9bcbd20d2013ae77d7"
+      },
+      {
+        "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+        "bytes": 1708,
+        "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+      }
+    ],
+    "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json",
+    "binary_matches_build_manifest": true,
+    "source_matches_build_manifest": true,
+    "command": [
+      "%USERPROFILE%\\AppData\\Local\\Temp\\z50-runtime-z_vltvtj\\qemu-system-arm.exe",
+      "-M",
+      "nikon-z50-display",
+      "-smp",
+      "2",
+      "-accel",
+      "tcg,thread=single",
+      "-display",
+      "none",
+      "-serial",
+      "none",
+      "-monitor",
+      "none",
+      "-chardev",
+      "file,id=z50uart,path=%USERPROFILE%\\AppData\\Local\\Temp\\tmpgfkp_xww\\logs\\uart.log",
+      "-bios",
+      "%USERPROFILE%\\AppData\\Local\\Temp\\tmpgfkp_xww\\Z50-SDMENU.eg",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=0",
+      "-device",
+      "loader,addr=0x10020000,cpu-num=1",
+      "-gdb",
+      "tcp:127.0.0.1:61046",
+      "-S",
+      "-icount",
+      "shift=6,align=off,sleep=off",
+      "-d",
+      "guest_errors",
+      "-drive",
+      "file=%USERPROFILE%\\AppData\\Local\\Temp\\tmpgfkp_xww\\card.img,if=sd,format=raw"
+    ],
+    "device_options": {
+      "Z50_MMIO_QUIET": "1",
+      "Z50_FRAME_DIR": "%USERPROFILE%\\AppData\\Local\\Temp\\tmpgfkp_xww\\logs\\graphics",
+      "Z50_RESEARCH_SHA256": "d1b453e00644eaf33b36e53945090411b2ad2f57d0fbbcc62e847b14da44b2ae",
+      "Z50_RESEARCH_LENGTH": "31433790",
+      "Z50_ORIENTATION_VARIANT": "1",
+      "Z50_ORIENTATION_MODEL": "1",
+      "Z50_EXMCU_TEST_DEVICE": "1",
+      "Z50_EXMCU_SYSTEM": "1",
+      "Z50_EXMCU_SYSTEM_STATUS": "0",
+      "Z50_EXMCU_SYSTEM_PUSH": "03000000000000000000000000000001000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100",
+      "Z50_EXMCU_BOOT_FRAMES": "500:16:2:01000000010000000000000034000000340000001800000000000000de150000ac1e00000000000060000000db8ec4230000000000000000000000000000000000000000000000000000000000000000010c0c0c0c0c0c0c0c0c0c0c50042003cb5500f4;200:4:2:13000000f1000000dd0b000000000000110b110b110b110b000000000000000000000000000000001e00000000001307d20544058307000000000000000000000000000000000000000000000000000000000000000000000000000000000000;200:4:2:03000000020001000100000000000000000000000000000000000000000000000000000000100000;800:4:2:130000000000000000000000000000000000000000000000000000000000000000000000000000000f0000009b09b205b905a0040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000;1300:2:2:01000000010000000000000000000003000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000",
+      "Z50_EXMCU_LENS_ACK": "1",
+      "Z50_LCD_SCANOUT_TEST": "1",
+      "Z50_TG_PERIODIC_TEST": "1",
+      "Z50_TG_PAIRED_TEST": "1",
+      "Z50_TFT_TILT_NORMAL": "1"
+    }
+  },
+  "slot": "01000000",
+  "heap": 3266631008,
+  "rows": 16,
+  "title": "Z50 / SD MENU",
+  "rows_read": [
+    [
+      "OPEN GATE 3216X2160 25P",
+      0,
+      3
+    ],
+    [
+      "OPEN GATE 3216X2160 30P",
+      0,
+      2
+    ],
+    [
+      "UHD 3840X2160 25P",
+      0,
+      1
+    ],
+    [
+      "UHD 3840X2160 30P",
+      0,
+      0
+    ],
+    [
+      "144 / 120 MBPS",
+      1,
+      9437304
+    ],
+    [
+      "120 / 100 MBPS",
+      1,
+      7864420
+    ],
+    [
+      "72 / 60 MBPS",
+      1,
+      4718652
+    ],
+    [
+      "USE NIKON QUALITY",
+      1,
+      0
+    ],
+    [
+      "LOG 10",
+      3,
+      0
+    ],
+    [
+      "LOG 12",
+      3,
+      0
+    ],
+    [
+      "CINE",
+      2,
+      0
+    ],
+    [
+      "WARM",
+      2,
+      0
+    ],
+    [
+      "NIKON PICTURE CONTROL",
+      2,
+      0
+    ],
+    [
+      "LOG PREVIEW / DEVELOPED",
+      4,
+      1
+    ],
+    [
+      "LOG PREVIEW / AS RECORDED",
+      4,
+      0
+    ],
+    [
+      "RGB LEVELS",
+      5,
+      0
+    ]
+  ],
+  "early_mode": 0,
+  "label_wait_ticks": 7,
+  "text63": "SD MENU",
+  "text64": "SD LUT / LOG",
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 0
+  },
+  "display": [
+    "00000000",
+    "00000000",
+    "00000000",
+    "00000000",
+    "00000000"
+  ],
+  "mode": 1,
+  "apply5": 0,
+  "apply8": 0,
+  "apply13": 0,
+  "state": [
+    827147347,
+    7864420,
+    5,
+    1
+  ],
+  "nkc_match": true,
+  "free": 0,
+  "picture_shortcut": 0,
+  "task_state": [
+    0,
+    0,
+    4294967256,
+    0
+  ],
+  "labels_ready": true,
+  "framebuffer": 3266869072,
+  "osd_fixture": {
+    "0x2200": "0x30006",
+    "0x2204": "0x1e002d0",
+    "0x2440": "0xc2b87760",
+    "0x24c0": "0xc2c30360",
+    "0x2500": "0x5a0",
+    "0x2540": "0x2d0",
+    "0x2110": "0x1"
+  },
+  "picture_with_osd": 0,
+  "screen": {
+    "task": [
+      827217234,
+      0,
+      0,
+      0
+    ],
+    "sample": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "alpha": "ffffffffffffffff"
+  },
+  "down": {
+    "task": [
+      827217234,
+      0,
+      0,
+      0
+    ],
+    "sample": "2424857d2424857dbcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a22424857d2424857d",
+    "alpha": "ffffffffffffffff"
+  },
+  "ok": {
+    "task": [
+      827217234,
+      0,
+      0,
+      0
+    ],
+    "sample": "2424857d2424857dbcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a22424857d2424857d",
+    "alpha": "ffffffffffffffff"
+  },
+  "menu": {
+    "task": [
+      827217234,
+      0,
+      0,
+      0
+    ],
+    "sample": "2424857d2424857dbcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a2bcbc33a22424857d2424857d",
+    "alpha": "ffffffffffffffff"
+  },
+  "state_after_keys": [
+    827147347,
+    7864420,
+    5,
+    1
+  ],
+  "log12_match": false
+}

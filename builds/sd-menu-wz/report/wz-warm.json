@@ -1,0 +1,169 @@
+{
+  "sha256": "09a518585368e8252f4bfbeb6ed5a0b40c52593243880d808052d016a0dc7481",
+  "warm": true,
+  "fixture": "Unicorn WZ, PC=1, no CFG, synthetic LCD and stock ISP tables. Service counts, not timings.",
+  "events": {
+    "tile": {
+      "parse": 1,
+      "open": 69,
+      "opened": [
+        "A:\\Z50B.CFG",
+        "A:\\Z50A.CFG",
+        "A:\\MOD01.Z50",
+        "A:\\OG30.LAB",
+        "A:\\MOD02.Z50",
+        "A:\\SUNSET.Z3D",
+        "A:\\SUNSET.D4P",
+        "A:\\ARCTIC.Z3D",
+        "A:\\ARCTIC.D4P",
+        "A:\\LOG10.NKC",
+        "A:\\LOG12.NKC",
+        "A:\\CINE.NKC",
+        "A:\\WARM.NKC",
+        "A:\\IRVIBES.Z3D",
+        "A:\\IRVIBES.D4P",
+        "A:\\NORDIC.Z3D",
+        "A:\\NORDIC.D4P",
+        "A:\\EMBER.Z3D",
+        "A:\\EMBER.D4P",
+        "A:\\SILVER.Z3D",
+        "A:\\SILVER.D4P",
+        "A:\\MOD03.Z50",
+        "A:\\LEVEL.NKA",
+        "A:\\MOD04.Z50",
+        "A:\\SNAKE.NKA",
+        "A:\\DENDY.NKA",
+        "A:\\DENDY.NKA",
+        "A:\\SCROLL.NES",
+        "A:\\MOD05.Z50",
+        "A:\\MOD06.Z50",
+        "A:\\MOD07.Z50",
+        "A:\\MOD08.Z50",
+        "A:\\GRID01.GDE",
+        "A:\\GRID02.GDE",
+        "A:\\GRID03.GDE",
+        "A:\\GRID04.GDE",
+        "A:\\APP01.NKA",
+        "A:\\APP02.NKA",
+        "A:\\APP03.NKA",
+        "A:\\APP04.NKA",
+        "A:\\DENDY.NKA",
+        "A:\\GAME01.NES",
+        "A:\\DENDY.NKA",
+        "A:\\GAME02.NES",
+        "A:\\DENDY.NKA",
+        "A:\\GAME03.NES",
+        "A:\\DENDY.NKA",
+        "A:\\GAME04.NES",
+        "A:\\MOD09.Z50",
+        "A:\\SPIRAL.GDE",
+        "A:\\SPIRALX.GDE",
+        "A:\\SPIRALY.GDE",
+        "A:\\SPIRALXY.GDE",
+        "A:\\GOLD.GDE",
+        "A:\\THIRDS.GDE",
+        "A:\\FRAME.GDE",
+        "A:\\TRIANGLE.GDE",
+        "A:\\DIAG.GDE",
+        "A:\\MOD10.Z50",
+        "A:\\LUT01.Z3D",
+        "A:\\LUT01.D4P",
+        "A:\\LUT02.Z3D",
+        "A:\\LUT03.Z3D",
+        "A:\\LUT04.Z3D",
+        "A:\\LUT05.Z3D",
+        "A:\\LUT06.Z3D",
+        "A:\\LUT07.Z3D",
+        "A:\\LUT08.Z3D",
+        "A:\\DIRECT4.ON"
+      ],
+      "read": 10,
+      "crc": 10,
+      "crc_bytes": 2158
+    },
+    "open_picker": {
+      "publish": 1,
+      "hs_write": 12
+    },
+    "key2_right": {
+      "open": 1,
+      "opened": [
+        "A:\\LOG10.NKC"
+      ],
+      "read": 1,
+      "publish": 1,
+      "hs_write": 12
+    },
+    "key4_right": {
+      "open": 1,
+      "opened": [
+        "A:\\LOG12.NKC"
+      ],
+      "read": 1,
+      "publish": 1,
+      "hs_write": 12
+    },
+    "key6_right": {
+      "open": 1,
+      "opened": [
+        "A:\\CINE.NKC"
+      ],
+      "read": 1,
+      "publish": 1,
+      "hs_write": 12
+    },
+    "key8_right": {
+      "open": 1,
+      "opened": [
+        "A:\\WARM.NKC"
+      ],
+      "read": 1,
+      "publish": 1,
+      "hs_write": 12
+    },
+    "key10_right": {
+      "open": 2,
+      "opened": [
+        "A:\\IRVIBES.Z3D",
+        "A:\\IRVIBES.D4P"
+      ],
+      "read": 10,
+      "crc": 2,
+      "crc_bytes": 432088,
+      "publish": 1,
+      "hs_write": 12
+    },
+    "key12_ok": {
+      "crc": 2,
+      "crc_bytes": 56,
+      "open": 2,
+      "opened": [
+        "A:\\ZCLRA.CFG",
+        "A:\\ZCLRA.CFG"
+      ],
+      "read": 1,
+      "publish": 1,
+      "hs_write": 12
+    },
+    "sparse_config": {
+      "config": 1
+    },
+    "full_config": {
+      "config": 1,
+      "hs_write": 22
+    }
+  },
+  "after_ok": {
+    "name": "IRVIBES.Z3D",
+    "slot": 3,
+    "direct": 1,
+    "epoch": 8,
+    "effect": 24,
+    "blocked": 0,
+    "generation": 1,
+    "attempt": 1
+  },
+  "changed_hs_words_after_ok": 116,
+  "changed_hs_words_after_sparse": 116,
+  "changed_hs_words_after_full": 116
+}

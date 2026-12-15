@@ -1,0 +1,66 @@
+{
+  "sha": "3afa14da5ef0549a291166531ad76f8277d3613b302da93d04c57850c60ca6a5",
+  "selected": [
+    " Z50 / SD ADD-ONS",
+    "< VIDEO PROFILES             >",
+    "",
+    "  OG 3840X2560 25P",
+    "  OG 3216X2160 30P",
+    "  OG 4096X2304 TAG",
+    "  16X9 4096X2304 25P       ON",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    " < > PAGE       * ENABLED",
+    " OK SELECT    MENU CLOSE"
+  ],
+  "steps": [
+    {
+      "label": "OG 3840x2560 25p",
+      "request": [
+        [
+          1,
+          5,
+          0
+        ]
+      ],
+      "target": 3
+    },
+    {
+      "label": "OG 3216x2160 30p",
+      "request": [
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "target": 2
+    },
+    {
+      "label": "OG 4096x2304 TAG",
+      "request": [
+        [
+          1,
+          5,
+          0
+        ]
+      ],
+      "target": 5
+    },
+    {
+      "label": "16x9 4096x2304 25p",
+      "request": [
+        [
+          1,
+          5,
+          0
+        ]
+      ],
+      "target": 6
+    }
+  ]
+}

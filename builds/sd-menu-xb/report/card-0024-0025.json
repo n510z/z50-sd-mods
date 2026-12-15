@@ -1,0 +1,26 @@
+{
+  "DSC_0024.MOV": {
+    "size": [
+      3840,
+      2560
+    ],
+    "frames": 102,
+    "rate": "25/1",
+    "avc_level": 51,
+    "sha256": "e02d03e1ef1621ce9f891720be9430c3725a01a6e1cb0f7e6f963bd7ced71b9c",
+    "xb": "1b2bdc2cb2ead4b8c956f18f5e6aeb47c71e2fddcfb2fc2c743d8f3ccaf89dfb",
+    "test": "PyAV PC decode, checked against ARM slot calculations"
+  },
+  "DSC_0025.MOV": {
+    "size": [
+      3840,
+      2560
+    ],
+    "frames": 90,
+    "rate": "25/1",
+    "avc_level": 51,
+    "sha256": "091b5e43ebb33cc887d83e98d9e084ae28ed7a15694af921c7bf723d0eef3afc",
+    "xb": "1b2bdc2cb2ead4b8c956f18f5e6aeb47c71e2fddcfb2fc2c743d8f3ccaf89dfb",
+    "test": "PyAV PC decode, checked against ARM slot calculations"
+  }
+}

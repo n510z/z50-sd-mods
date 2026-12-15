@@ -1,0 +1,26 @@
+{
+ "app": "eb84fcc52aefc93e56a2fbc063c133109e4c2998e418d909137c4622a3edca16",
+ "menu": "0142a3946cd340ed01ddee3d53a7b68015b3ccbb57241005b1868c98e0d8154d",
+ "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+ "unchanged": 155,
+ "backup": "report/video/before-20261216-180444",
+ "cases": [
+  "normal",
+  "reset",
+  "repeat",
+  "cold",
+  "prep",
+  "seed",
+  "off",
+  "tone",
+  "blank",
+  "bad",
+  "direct",
+  "early",
+  "photo",
+  "cancel",
+  "timeout",
+  "busy"
+ ],
+ "physical": false
+}

@@ -1,0 +1,119 @@
+{
+  "sha256": "dedcd892655e18783bef27857ca6c46e13f5735b913794867a3d0c5ad1dd56c0",
+  "model": "Unicorn ARM, simulated SD and OS. H.264 round trip on host with PyAV.",
+  "runs": [
+    {
+      "mode": "photo",
+      "look": "IRVIBES",
+      "shape": [
+        1,
+        54,
+        96,
+        3
+      ],
+      "max_error": 1,
+      "mean_error": 0.1322659465020576,
+      "sha256": "d7793a9ef5332ed37d8753e80a4b4711701de1a5172f2e9f8e47a4b49d75a044"
+    },
+    {
+      "mode": "photo",
+      "look": "NORDIC",
+      "shape": [
+        1,
+        54,
+        96,
+        3
+      ],
+      "max_error": 1,
+      "mean_error": 0.16210133744855967,
+      "sha256": "6b0861be68907d4448f67e29e98f865d57dcd83c2f11ec1a53465186c06a053e"
+    },
+    {
+      "mode": "photo",
+      "look": "EMBER",
+      "shape": [
+        1,
+        54,
+        96,
+        3
+      ],
+      "max_error": 1,
+      "mean_error": 0.13175154320987653,
+      "sha256": "6c9140ed023a1c3ef435061022a042464c1f475a51ca4d802f6361bbbe75cc1b"
+    },
+    {
+      "mode": "photo",
+      "look": "SILVER",
+      "shape": [
+        1,
+        54,
+        96,
+        3
+      ],
+      "max_error": 1,
+      "mean_error": 0.11439043209876543,
+      "sha256": "dbcfb6c4e2930d63c634a888528f9afb5798b4709514f0c0f8413a2df820a109"
+    },
+    {
+      "mode": "video",
+      "look": "IRVIBES",
+      "shape": [
+        3,
+        54,
+        96,
+        3
+      ],
+      "max_error": 1,
+      "mean_error": 0.12939386145404663,
+      "sha256": "d066686a755a60e5b5270a81580603d90d075c4fc2f6625a780d5bb3e19289a8",
+      "first_matches_photo": true,
+      "host_h264_rgb_mae": 3.749849965706447
+    },
+    {
+      "mode": "video",
+      "look": "NORDIC",
+      "shape": [
+        3,
+        54,
+        96,
+        3
+      ],
+      "max_error": 1,
+      "mean_error": 0.15762174211248287,
+      "sha256": "398c0adf6353eddd92e9f41e5ccdb07b02c2afd83cac77bfdcfdcbc86e95ae7b",
+      "first_matches_photo": true,
+      "host_h264_rgb_mae": 3.868462791495199
+    },
+    {
+      "mode": "video",
+      "look": "EMBER",
+      "shape": [
+        3,
+        54,
+        96,
+        3
+      ],
+      "max_error": 1,
+      "mean_error": 0.12920096021947874,
+      "sha256": "79217e3d1bf47ecfa5ae3d882fe490dd4cd862ab3e5dbe118c35e8146e8e1275",
+      "first_matches_photo": true,
+      "host_h264_rgb_mae": 3.807977537722908
+    },
+    {
+      "mode": "video",
+      "look": "SILVER",
+      "shape": [
+        3,
+        54,
+        96,
+        3
+      ],
+      "max_error": 1,
+      "mean_error": 0.11683384773662552,
+      "sha256": "26434ea96cbe4f2e583293eca075eb42a13c9136b6c5a552247ffcd482d84f57",
+      "first_matches_photo": true,
+      "host_h264_rgb_mae": 0.6930298353909465
+    }
+  ],
+  "passed": true
+}

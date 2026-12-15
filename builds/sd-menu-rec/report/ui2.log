@@ -1,0 +1,65 @@
+boot b57906ced6582eb23ce86a68e4c4ff047efe3f74aa5a0c40897f7f4c4426a03b
+0 0 0 0x0 0 0 0
+1 0 0 0x0 0 0 0
+2 0 0 0x0 0 0 0
+3 0 0 0x0 0 0 0
+4 0 0 0x0 0 0 0
+5 1 0 0x0 0 0 0
+6 6 1 0x0 0 1 0
+7 6 1 0x0 0 1 0
+8 9 2 0x1e002d0 1 1 0
+9 9 2 0x1e002d0 1 1 0
+10 9 2 0x1e002d0 1 1 0
+11 9 2 0x1e002d0 1 1 0
+12 9 2 0x1e002d0 1 1 0
+13 8 1 0x1e002d0 1 1 0
+14 8 2 0x1e002d0 1 1 1
+15 8 2 0x1e002d0 1 1 1
+16 8 2 0x1e002d0 1 1 1
+17 8 2 0x1e002d0 1 1 1
+18 8 2 0x1e002d0 1 1 1
+19 8 2 0x1e002d0 1 1 1
+20 8 2 0x1e002d0 1 1 1
+21 8 2 0x1e002d0 1 1 1
+22 8 2 0x1e002d0 1 1 1
+23 8 2 0x1e002d0 1 1 1
+24 8 2 0x1e002d0 1 1 1
+25 8 2 0x1e002d0 1 1 1
+26 8 2 0x1e002d0 1 1 1
+27 8 2 0x1e002d0 1 1 1
+28 8 2 0x1e002d0 1 1 1
+29 8 2 0x1e002d0 1 1 1
+30 8 2 0x1e002d0 1 1 1
+31 8 2 0x1e002d0 1 1 1
+32 8 2 0x1e002d0 1 1 1
+33 8 2 0x1e002d0 1 1 1
+34 8 2 0x1e002d0 1 1 1
+35 8 2 0x1e002d0 1 1 1
+36 8 2 0x1e002d0 1 1 1
+37 8 2 0x1e002d0 1 1 1
+38 8 2 0x1e002d0 1 1 1
+39 8 2 0x1e002d0 1 1 1
+40 8 2 0x1e002d0 1 1 1
+41 8 2 0x1e002d0 1 1 1
+42 8 2 0x1e002d0 1 1 1
+43 8 2 0x1e002d0 1 1 1
+44 8 2 0x1e002d0 1 1 1
+45 8 2 0x1e002d0 1 1 1
+46 8 2 0x1e002d0 1 1 1
+47 8 2 0x1e002d0 1 1 1
+48 8 2 0x1e002d0 1 1 1
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-rec\quick_path.py", line 121, in <module>
+    run(**vars(p.parse_args()))
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-rec\quick_path.py", line 37, in run
+    s.run_for(5)
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\session_z50.py", line 286, in run_for
+    self.packet = self.remote.receive()
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 27, in receive
+    if self.byte() == ord('$'): break
+       ^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 21, in byte
+    self.buffer.extend(self.sock.recv(65536))
+                       ^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение

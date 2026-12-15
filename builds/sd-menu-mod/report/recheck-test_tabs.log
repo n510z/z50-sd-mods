@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-mod\test_tabs.py", line 98, in <module>
+    if __name__=='__main__':test_tabs()
+                            ^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-mod\test_tabs.py", line 87, in test_tabs
+    assert np.array_equal(a,flip(masks[0])),(out,int((a!=flip(masks[0])).sum()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'sha256': 'b67c09a642d5b085e085bcff7a3650309158ab53f348af81ad0b8c27697eb927', 'model': 'Unicorn. Mock RTOS, LCD, menu object, SD, keys. ARM code for all rendering.', 'switches': 11, 'menu_returns': 2, 'grid_pixels': 3046, 'spiral_pixels': [3364, 3364, 3364, 3364]}, 6588)

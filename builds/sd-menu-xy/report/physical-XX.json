@@ -1,0 +1,145 @@
+{
+ "physical": true,
+ "clips": [
+  {
+   "name": "DSC_0110.MOV",
+   "h": 1494810734,
+   "n": 13105879,
+   "width": 4096,
+   "height": 2304,
+   "frames": 30,
+   "seconds": 1.2,
+   "avc1": [
+    4096,
+    2304
+   ],
+   "sar": "0/1",
+   "fps": "25/1"
+  },
+  {
+   "name": "DSC_0109.MOV",
+   "h": 1494810733,
+   "n": 19704641,
+   "width": 3216,
+   "height": 2160,
+   "frames": 33,
+   "seconds": 1.101,
+   "avc1": [
+    3216,
+    2160
+   ],
+   "sar": "0/1",
+   "fps": "30000/1001"
+  },
+  {
+   "name": "DSC_0108.MOV",
+   "h": 1494810732,
+   "n": 14216821,
+   "width": 3456,
+   "height": 2304,
+   "frames": 33,
+   "seconds": 1.32,
+   "avc1": [
+    4096,
+    2304
+   ],
+   "sar": "27/32",
+   "fps": "25/1"
+  },
+  {
+   "name": "DSC_0107.MOV",
+   "h": 1494810731,
+   "n": 20046576,
+   "width": 4096,
+   "height": 2304,
+   "frames": 51,
+   "seconds": 2.04,
+   "avc1": [
+    4096,
+    2304
+   ],
+   "sar": "0/1",
+   "fps": "25/1"
+  },
+  {
+   "name": "DSC_0106.MOV",
+   "h": 1494810730,
+   "n": 20854858,
+   "width": 3456,
+   "height": 2304,
+   "frames": 54,
+   "seconds": 2.16,
+   "avc1": [
+    4096,
+    2304
+   ],
+   "sar": "27/32",
+   "fps": "25/1"
+  },
+  {
+   "name": "DSC_0105.MOV",
+   "h": 1494810729,
+   "n": 53627131,
+   "width": 4096,
+   "height": 2304,
+   "frames": 153,
+   "seconds": 6.12,
+   "avc1": [
+    4096,
+    2304
+   ],
+   "sar": "0/1",
+   "fps": "25/1"
+  }
+ ],
+ "status": {
+  "model": "Z 50",
+  "version": "V2.60",
+  "battery": 100,
+  "movie": 1,
+  "rec": 0,
+  "error": 0,
+  "pending": 5,
+  "depth": 5,
+  "target": 6,
+  "reason": 0,
+  "generation": 3,
+  "phase": 0,
+  "request": 827606863,
+  "active": 827606863,
+  "tall": 892487503,
+  "map": 0,
+  "imp": 2956345344,
+  "ring": 2330984448,
+  "preview": 3095531520,
+  "capacity": 625360896,
+  "encoded": 0,
+  "avc1": 0,
+  "sensor_word": 16777221,
+  "guard": 0,
+  "deferred": 0,
+  "busy1b": 0,
+  "wait1c": 0,
+  "wait1d": 0,
+  "pool1c": 4056263680,
+  "pool1d": 3991121920,
+  "busy2d": 0,
+  "busy2e": 0,
+  "busy1c": 0,
+  "busy1d": 0,
+  "capacity1d": 65141760,
+  "capacity1b": 47824896
+ },
+ "first_frames_105_vs_106": {
+  "direct": {
+   "mae": 2.5106,
+   "correlation": 0.9985
+  },
+  "expected_center_crop": {
+   "mae": 20.2547,
+   "correlation": 0.8346
+  },
+  "width": 4096,
+  "height": 2304
+ }
+}

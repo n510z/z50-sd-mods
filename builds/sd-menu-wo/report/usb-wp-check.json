@@ -1,0 +1,47 @@
+{
+  "model": "Z 50",
+  "version": "V2.60",
+  "read_only": true,
+  "markers": {
+    "0x11e17d40": {
+      "live": "5344204d454e55000000000000000000",
+      "wp": "5344204d454e55000000000000000000",
+      "match": true
+    },
+    "0x1067d878": {
+      "live": "0dd0e11199b74210fdd041109bb74210",
+      "wp": "0dd0e11199b74210fdd041109bb74210",
+      "match": true
+    },
+    "0x1067cb30": {
+      "live": "45d0e111fde44310fdd04110ffe44310",
+      "wp": "45d0e111fde44310fdd04110ffe44310",
+      "match": true
+    },
+    "0x1067e818": {
+      "live": "7dd0e111dde34610fdd04110e1e34610",
+      "wp": "7dd0e111dde34610fdd04110e1e34610",
+      "match": true
+    },
+    "0x1067db70": {
+      "live": "b5d0e11173d44210fdd04110bfd54210",
+      "wp": "b5d0e11173d44210fdd04110bfd54210",
+      "match": true
+    },
+    "0x1067d8b4": {
+      "live": "edd0e1112b884210fdd041102d884210",
+      "wp": "edd0e1112b884210fdd041102d884210",
+      "match": true
+    },
+    "0x11e179c8": {
+      "live": "05f048fc054b0022bde81040c3f8e80e",
+      "wp": "05f048fc054b0022bde81040c3f8e80e",
+      "match": true
+    },
+    "0x11e17978": {
+      "live": "384605f001f900bf834614b10b4b2046",
+      "wp": "384605f001f900bf834614b10b4b2046",
+      "match": true
+    }
+  }
+}

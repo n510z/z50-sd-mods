@@ -1,0 +1,1113 @@
+{
+  "..\\..\\emulator\\reports\\wz-usb-01\\DSC_0023.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 201,
+    "fps": "25/1",
+    "seconds": 8.04,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\usb-probe\\s237-uhd30-xe\\DSC_0048.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 30,
+    "fps": "30000/1001",
+    "seconds": 1.001,
+    "same_avcc_as_0055": true,
+    "min_sample": 467920,
+    "max_sample": 877411,
+    "bytes_sum": 15753786
+  },
+  "..\\..\\emulator\\reports\\usb-probe\\s236-xe-current\\DSC_0046.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 30,
+    "fps": "30000/1001",
+    "seconds": 1.001,
+    "same_avcc_as_0055": true,
+    "min_sample": 465796,
+    "max_sample": 866358,
+    "bytes_sum": 15508426
+  },
+  "..\\..\\emulator\\reports\\usb-probe\\s236-user-xe\\DSC_0045.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 30,
+    "fps": "30000/1001",
+    "seconds": 1.001,
+    "same_avcc_as_0055": true,
+    "min_sample": 462203,
+    "max_sample": 858423,
+    "bytes_sum": 15545123
+  },
+  "..\\..\\emulator\\reports\\usb-probe\\s236-user-xe\\DSC_0044.MOV": {
+    "w": 3840,
+    "h": 2560,
+    "frames": 81,
+    "fps": "25/1",
+    "seconds": 3.24,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\usb-probe\\s236-og30-trace\\DSC_0047.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 51,
+    "fps": "30000/1001",
+    "seconds": 1.7017,
+    "same_avcc_as_0055": true,
+    "min_sample": 433769,
+    "max_sample": 900009,
+    "bytes_sum": 26017709
+  },
+  "..\\..\\emulator\\reports\\usb-probe\\s235-uhd25b\\DSC_0043.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 126,
+    "fps": "25/1",
+    "seconds": 5.04,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\usb-pdaf-session\\DSC_0295.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 99,
+    "fps": "24000/1001",
+    "seconds": 4.129125,
+    "same_avcc_as_0055": false,
+    "min_sample": 739812,
+    "max_sample": 1778907,
+    "bytes_sum": 88238820
+  },
+  "..\\..\\emulator\\reports\\usb-pdaf-session\\DSC_0294.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 96,
+    "fps": "24000/1001",
+    "seconds": 4.004,
+    "same_avcc_as_0055": false,
+    "min_sample": 726412,
+    "max_sample": 1781000,
+    "bytes_sum": 84582954
+  },
+  "..\\..\\emulator\\reports\\usb-pdaf-session\\DSC_0293.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "24000/1001",
+    "seconds": 4.25425,
+    "same_avcc_as_0055": false,
+    "min_sample": 582667,
+    "max_sample": 1782405,
+    "bytes_sum": 90587850
+  },
+  "..\\..\\emulator\\reports\\usb-pdaf-session\\DSC_0292.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 99,
+    "fps": "24000/1001",
+    "seconds": 4.129125,
+    "same_avcc_as_0055": false,
+    "min_sample": 702302,
+    "max_sample": 1825117,
+    "bytes_sum": 89239746
+  },
+  "..\\..\\emulator\\reports\\usb-pdaf-session\\DSC_0291.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 96,
+    "fps": "24000/1001",
+    "seconds": 4.004,
+    "same_avcc_as_0055": false,
+    "min_sample": 669468,
+    "max_sample": 1797734,
+    "bytes_sum": 86041688
+  },
+  "..\\..\\emulator\\reports\\s149-live\\DSC_0240.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 150,
+    "fps": "25/1",
+    "seconds": 6.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 608769,
+    "max_sample": 1499041,
+    "bytes_sum": 102663328
+  },
+  "..\\..\\emulator\\reports\\s143\\usb-stock4k-1\\DSC_0201.MOV.head": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 120,
+    "fps": "30000/1001",
+    "seconds": 4.004,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0014.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 84,
+    "fps": "25/1",
+    "seconds": 3.36,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0013.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 84,
+    "fps": "25/1",
+    "seconds": 3.36,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0012.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 57,
+    "fps": "25/1",
+    "seconds": 2.28,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0011.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 1494,
+    "fps": "25/1",
+    "seconds": 59.76,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0010.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 54,
+    "fps": "25/1",
+    "seconds": 2.16,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0009.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 54,
+    "fps": "25/1",
+    "seconds": 2.16,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0008.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 54,
+    "fps": "25/1",
+    "seconds": 2.16,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0007.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 54,
+    "fps": "25/1",
+    "seconds": 2.16,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0005.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 30,
+    "fps": "25/1",
+    "seconds": 1.2,
+    "same_avcc_as_0055": false
+  },
+  "..\\card-backup\\E-2026-12-15-before-WV\\DCIM\\100NZ_50\\DSC_0004.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 30,
+    "fps": "25/1",
+    "seconds": 1.2,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s143\\card\\DSC_0200.MOV.head": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 33,
+    "fps": "30000/1001",
+    "seconds": 1.1011,
+    "same_avcc_as_0055": true,
+    "min_sample": 343659,
+    "max_sample": 795081,
+    "bytes_sum": 16299237
+  },
+  "..\\..\\emulator\\reports\\s143\\card\\DSC_0199.MOV.head": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s143\\card\\DSC_0198.MOV.head": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 1086,
+    "fps": "30000/1001",
+    "seconds": 36.2362,
+    "same_avcc_as_0055": true,
+    "min_sample": 319791,
+    "max_sample": 957415,
+    "bytes_sum": 550385673
+  },
+  "..\\..\\emulator\\reports\\enctest2-camera-20261115\\DSC_0233.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 72,
+    "fps": "25/1",
+    "seconds": 2.88,
+    "same_avcc_as_0055": false,
+    "min_sample": 383287,
+    "max_sample": 1359782,
+    "bytes_sum": 44478608
+  },
+  "..\\..\\emulator\\reports\\enctest2-camera-20261115\\DSC_0232.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false,
+    "min_sample": 396861,
+    "max_sample": 1302762,
+    "bytes_sum": 63192063
+  },
+  "..\\..\\emulator\\reports\\enctest2-camera-20261115\\DSC_0224.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\enctest2-camera-20261115\\DSC_0223.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 78,
+    "fps": "25/1",
+    "seconds": 3.12,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\c2b-live\\DSC_0261.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 240,
+    "fps": "24000/1001",
+    "seconds": 10.01,
+    "same_avcc_as_0055": false,
+    "min_sample": 497265,
+    "max_sample": 1201398,
+    "bytes_sum": 155964199
+  },
+  "..\\..\\emulator\\reports\\c2b-live\\DSC_0260.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 75,
+    "fps": "25/1",
+    "seconds": 3.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 493593,
+    "max_sample": 1214008,
+    "bytes_sum": 49212455
+  },
+  "..\\..\\emulator\\reports\\c2b-live\\DSC_0259.MOV": {
+    "error": "tuple index out of range"
+  },
+  "..\\..\\emulator\\reports\\c2b-live\\DSC_0258.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 75,
+    "fps": "25/1",
+    "seconds": 3.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 530252,
+    "max_sample": 1182184,
+    "bytes_sum": 49330891
+  },
+  "..\\..\\emulator\\reports\\c2-live\\DSC_0241.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 75,
+    "fps": "25/1",
+    "seconds": 3.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 481111,
+    "max_sample": 1160374,
+    "bytes_sum": 47622775
+  },
+  "..\\..\\emulator\\reports\\s125-research\\source-clips\\DSC_0139.MOV": {
+    "w": 1920,
+    "h": 1080,
+    "frames": 72,
+    "fps": "30000/1001",
+    "seconds": 2.4024,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\source-clips\\DSC_0138.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 216,
+    "fps": "30000/1001",
+    "seconds": 7.2072,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\ring40-camera\\DSC_0239.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 207,
+    "fps": "25/1",
+    "seconds": 8.28,
+    "same_avcc_as_0055": false,
+    "min_sample": 511852,
+    "max_sample": 1098120,
+    "bytes_sum": 124530151
+  },
+  "..\\..\\emulator\\reports\\ring40-camera\\DSC_0237.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 228,
+    "fps": "25/1",
+    "seconds": 9.12,
+    "same_avcc_as_0055": false,
+    "min_sample": 518321,
+    "max_sample": 1099319,
+    "bytes_sum": 136799893
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\194401-t1w3440\\DSC_0137.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\live-camera-20261115\\DSC_0228.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 75,
+    "fps": "25/1",
+    "seconds": 3.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 547260,
+    "max_sample": 1288054,
+    "bytes_sum": 49325775
+  },
+  "..\\..\\emulator\\reports\\live-camera-20261115\\DSC_0225.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 75,
+    "fps": "25/1",
+    "seconds": 3.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 526296,
+    "max_sample": 1261047,
+    "bytes_sum": 49364534
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\193543-v6mid-rearm\\DSC_0136.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\193011-noop-rearm4\\DSC_0135.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\192930-plain-noToggle2\\DSC_0134.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 147,
+    "fps": "30000/1001",
+    "seconds": 4.9049,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\192857-plain-toggle\\DSC_0133.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\184719-e1-noop\\DSC_0132.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 177,
+    "fps": "30000/1001",
+    "seconds": 5.9059,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\184918-base2\\DSC_0133.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\192828-plain-boot\\DSC_0132.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\184945-e1-clean2\\DSC_0134.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\184353-base\\DSC_0131.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 180,
+    "fps": "30000/1001",
+    "seconds": 6.006,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s125-research\\prior-s122\\192604-noop-rearm3\\DSC_0131.MOV": {
+    "w": 3248,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf2\\DSC_0272.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 72,
+    "fps": "24000/1001",
+    "seconds": 3.003,
+    "same_avcc_as_0055": false,
+    "min_sample": 495635,
+    "max_sample": 1557130,
+    "bytes_sum": 52233704
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf2\\DSC_0271.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 72,
+    "fps": "24000/1001",
+    "seconds": 3.003,
+    "same_avcc_as_0055": false,
+    "min_sample": 464794,
+    "max_sample": 1558792,
+    "bytes_sum": 50028886
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf2\\DSC_0270.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 72,
+    "fps": "24000/1001",
+    "seconds": 3.003,
+    "same_avcc_as_0055": false,
+    "min_sample": 497624,
+    "max_sample": 1568040,
+    "bytes_sum": 52349784
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf2\\DSC_0269.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 78,
+    "fps": "24000/1001",
+    "seconds": 3.25325,
+    "same_avcc_as_0055": false,
+    "min_sample": 490708,
+    "max_sample": 1566238,
+    "bytes_sum": 57079815
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0289.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false,
+    "min_sample": 663354,
+    "max_sample": 1249098,
+    "bytes_sum": 77750903
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0288.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 99,
+    "fps": "25/1",
+    "seconds": 3.96,
+    "same_avcc_as_0055": false,
+    "min_sample": 652344,
+    "max_sample": 1250459,
+    "bytes_sum": 76281052
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0285.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "24000/1001",
+    "seconds": 4.25425,
+    "same_avcc_as_0055": false,
+    "min_sample": 591297,
+    "max_sample": 1844907,
+    "bytes_sum": 89606255
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0284.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 129,
+    "fps": "24000/1001",
+    "seconds": 5.380375,
+    "same_avcc_as_0055": false,
+    "min_sample": 607985,
+    "max_sample": 1855454,
+    "bytes_sum": 112097044
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0283.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 129,
+    "fps": "25/1",
+    "seconds": 5.16,
+    "same_avcc_as_0055": false,
+    "min_sample": 653537,
+    "max_sample": 1581292,
+    "bytes_sum": 106498733
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0282.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 126,
+    "fps": "24000/1001",
+    "seconds": 5.25525,
+    "same_avcc_as_0055": false,
+    "min_sample": 637800,
+    "max_sample": 1892907,
+    "bytes_sum": 111193475
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0281.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 129,
+    "fps": "24000/1001",
+    "seconds": 5.380375,
+    "same_avcc_as_0055": false,
+    "min_sample": 674334,
+    "max_sample": 1939338,
+    "bytes_sum": 113543510
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0280.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 138,
+    "fps": "24000/1001",
+    "seconds": 5.75575,
+    "same_avcc_as_0055": false,
+    "min_sample": 668932,
+    "max_sample": 1903798,
+    "bytes_sum": 121202459
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0279.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 123,
+    "fps": "24000/1001",
+    "seconds": 5.130125,
+    "same_avcc_as_0055": false,
+    "min_sample": 599791,
+    "max_sample": 1924712,
+    "bytes_sum": 111328228
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0278.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 126,
+    "fps": "24000/1001",
+    "seconds": 5.25525,
+    "same_avcc_as_0055": false,
+    "min_sample": 724864,
+    "max_sample": 1879536,
+    "bytes_sum": 112809951
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0277.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 258,
+    "fps": "24000/1001",
+    "seconds": 10.76075,
+    "same_avcc_as_0055": false,
+    "min_sample": 582855,
+    "max_sample": 1952385,
+    "bytes_sum": 220881428
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0276.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 153,
+    "fps": "25/1",
+    "seconds": 6.12,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0268.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 75,
+    "fps": "25/1",
+    "seconds": 3.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 519130,
+    "max_sample": 1309992,
+    "bytes_sum": 49077844
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0266.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 66,
+    "fps": "24000/1001",
+    "seconds": 2.75275,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\sro-pdaf\\DSC_0265.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 69,
+    "fps": "25/1",
+    "seconds": 2.76,
+    "same_avcc_as_0055": false,
+    "min_sample": 482083,
+    "max_sample": 991110,
+    "bytes_sum": 41300066
+  },
+  "..\\..\\emulator\\reports\\s199-evidence\\trial1\\guard\\video\\DSC_0025.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 162,
+    "fps": "25/1",
+    "seconds": 6.48,
+    "same_avcc_as_0055": false,
+    "min_sample": 565007,
+    "max_sample": 1683464,
+    "bytes_sum": 108774498
+  },
+  "..\\..\\emulator\\reports\\usb-captures\\chip-stage11-movie-20261113\\DSC_0199.MOV": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s199-evidence\\minute\\guard\\video\\DSC_0026.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 1503,
+    "fps": "25/1",
+    "seconds": 60.12,
+    "same_avcc_as_0055": false,
+    "min_sample": 443127,
+    "max_sample": 1663131,
+    "bytes_sum": 923706943
+  },
+  "..\\..\\emulator\\reports\\s198-evidence\\trial1\\field\\video\\DSC_0021.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 153,
+    "fps": "25/1",
+    "seconds": 6.12,
+    "same_avcc_as_0055": false,
+    "min_sample": 530962,
+    "max_sample": 1605543,
+    "bytes_sum": 103935539
+  },
+  "..\\..\\emulator\\reports\\s198-evidence\\s199field\\field\\video\\DSC_0024.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 150,
+    "fps": "25/1",
+    "seconds": 6.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 550819,
+    "max_sample": 1671656,
+    "bytes_sum": 100684434
+  },
+  "..\\..\\emulator\\reports\\usb-captures\\20261114-203629-enctest-check\\DSC_0207.MOV.head": {
+    "w": 1920,
+    "h": 1080,
+    "frames": 78,
+    "fps": "30000/1001",
+    "seconds": 2.6026,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\usb-captures\\20261114-203629-enctest-check\\DSC_0206.MOV.head": {
+    "w": 1920,
+    "h": 1080,
+    "frames": 84,
+    "fps": "30000/1001",
+    "seconds": 2.8028,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\usb-captures\\20261114-203629-enctest-check\\DSC_0205.MOV.head": {
+    "w": 1920,
+    "h": 1080,
+    "frames": 60,
+    "fps": "30000/1001",
+    "seconds": 2.002,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\usb-captures\\20261114-203629-enctest-check\\DSC_0203.MOV.head": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 27,
+    "fps": "24000/1001",
+    "seconds": 1.126125,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\usb-captures\\20261114-203629-enctest-check\\DSC_0202.MOV.head": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 57,
+    "fps": "30000/1001",
+    "seconds": 1.9019,
+    "same_avcc_as_0055": true,
+    "min_sample": 409031,
+    "max_sample": 780361,
+    "bytes_sum": 28514551
+  },
+  "..\\..\\emulator\\reports\\usb-captures\\20261114-203629-enctest-check\\DSC_0201.MOV.head": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 120,
+    "fps": "30000/1001",
+    "seconds": 4.004,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\usb-captures\\20261114-203629-enctest-check\\DSC_0200.MOV.head": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 33,
+    "fps": "30000/1001",
+    "seconds": 1.1011,
+    "same_avcc_as_0055": true,
+    "min_sample": 343659,
+    "max_sample": 795081,
+    "bytes_sum": 16299237
+  },
+  "..\\..\\emulator\\reports\\usb-captures\\20261114-203629-enctest-check\\DSC_0199.MOV.head": {
+    "w": 3840,
+    "h": 2160,
+    "frames": 150,
+    "fps": "30000/1001",
+    "seconds": 5.005,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s198-evidence\\minute\\field\\video\\DSC_0022.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 1500,
+    "fps": "25/1",
+    "seconds": 60.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 468836,
+    "max_sample": 1579784,
+    "bytes_sum": 917246580
+  },
+  "..\\..\\emulator\\reports\\s197-evidence\\second\\w2\\video\\DSC_0312.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 162,
+    "fps": "25/1",
+    "seconds": 6.48,
+    "same_avcc_as_0055": false,
+    "min_sample": 471787,
+    "max_sample": 1669397,
+    "bytes_sum": 108768765
+  },
+  "..\\..\\emulator\\reports\\s197-evidence\\minute\\w2\\video\\DSC_0313.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 1503,
+    "fps": "25/1",
+    "seconds": 60.12,
+    "same_avcc_as_0055": false,
+    "min_sample": 359967,
+    "max_sample": 1670037,
+    "bytes_sum": 927030432
+  },
+  "..\\..\\emulator\\reports\\s197-evidence\\first\\w4\\video\\DSC_0311.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 153,
+    "fps": "25/1",
+    "seconds": 6.12,
+    "same_avcc_as_0055": false,
+    "min_sample": 473066,
+    "max_sample": 1655480,
+    "bytes_sum": 103469302
+  },
+  "..\\..\\emulator\\reports\\s197-evidence\\DSC_0312-level-auto.mov": {
+    "w": 3840,
+    "h": 2560,
+    "frames": 162,
+    "fps": "25/1",
+    "seconds": 6.48,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s195-evidence\\pair\\p666\\video\\DSC_0015.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 153,
+    "fps": "25/1",
+    "seconds": 6.12,
+    "same_avcc_as_0055": false,
+    "min_sample": 420163,
+    "max_sample": 1966099,
+    "bytes_sum": 103202030
+  },
+  "..\\..\\emulator\\reports\\s195-evidence\\pair\\p666\\DSC_0015-clean.mov": {
+    "w": 3840,
+    "h": 2560,
+    "frames": 150,
+    "fps": "25/1",
+    "seconds": 6.0,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s195-evidence\\pair\\p660\\video\\DSC_0014.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 150,
+    "fps": "25/1",
+    "seconds": 6.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 408669,
+    "max_sample": 1939566,
+    "bytes_sum": 100542447
+  },
+  "..\\..\\emulator\\reports\\s195-evidence\\minute\\p666\\video\\DSC_0016.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 1509,
+    "fps": "25/1",
+    "seconds": 60.36,
+    "same_avcc_as_0055": false,
+    "min_sample": 404235,
+    "max_sample": 1957705,
+    "bytes_sum": 921297113
+  },
+  "..\\..\\emulator\\reports\\s195-evidence\\minute\\p666\\DSC_0016-clean.mov": {
+    "w": 3840,
+    "h": 2560,
+    "frames": 1506,
+    "fps": "25/1",
+    "seconds": 60.24,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s195-evidence\\baseline\\p660\\video\\DSC_0012.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 150,
+    "fps": "25/1",
+    "seconds": 6.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 422656,
+    "max_sample": 1858022,
+    "bytes_sum": 100288941
+  },
+  "..\\..\\emulator\\reports\\s229-evidence\\4224m\\DSC_0046-4096-diagnostic.MOV": {
+    "w": 4096,
+    "h": 2816,
+    "frames": 12,
+    "fps": "25/1",
+    "seconds": 0.48,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s195-evidence\\196b\\p666\\video\\DSC_0019.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 1500,
+    "fps": "25/1",
+    "seconds": 60.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 425342,
+    "max_sample": 1558232,
+    "bytes_sum": 921426854
+  },
+  "..\\..\\emulator\\reports\\s195-evidence\\196a\\p666\\video\\DSC_0018.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 150,
+    "fps": "25/1",
+    "seconds": 6.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 550233,
+    "max_sample": 1558825,
+    "bytes_sum": 99203386
+  },
+  "..\\..\\emulator\\reports\\s193-evidence\\band\\DSC_0307-processed.mov": {
+    "w": 3840,
+    "h": 2560,
+    "frames": 98,
+    "fps": "25/1",
+    "seconds": 3.92,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s193-evidence\\band\\DSC_0306-processed.mov": {
+    "w": 3840,
+    "h": 2560,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false
+  },
+  "..\\..\\emulator\\reports\\s194-evidence\\shift\\i4\\video\\DSC_0008.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 126,
+    "fps": "25/1",
+    "seconds": 5.04,
+    "same_avcc_as_0055": false,
+    "min_sample": 390562,
+    "max_sample": 1858433,
+    "bytes_sum": 86887877
+  },
+  "..\\..\\emulator\\reports\\s194-evidence\\minute\\2624\\video\\DSC_0011.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 1500,
+    "fps": "25/1",
+    "seconds": 60.0,
+    "same_avcc_as_0055": false,
+    "min_sample": 365599,
+    "max_sample": 1829005,
+    "bytes_sum": 919225069
+  },
+  "..\\..\\emulator\\reports\\s194-evidence\\height\\2628\\video\\DSC_0010.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false,
+    "min_sample": 403431,
+    "max_sample": 1825121,
+    "bytes_sum": 72294575
+  },
+  "..\\..\\emulator\\reports\\s194-evidence\\height\\2624\\video\\DSC_0009.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false,
+    "min_sample": 523359,
+    "max_sample": 1828628,
+    "bytes_sum": 71633922
+  },
+  "..\\..\\emulator\\reports\\s194-evidence\\pair\\control\\video\\DSC_0006.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false,
+    "min_sample": 399929,
+    "max_sample": 1880467,
+    "bytes_sum": 71321471
+  },
+  "..\\..\\emulator\\reports\\s194-evidence\\pair\\adjacent\\video\\DSC_0007.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false,
+    "min_sample": 400168,
+    "max_sample": 1880893,
+    "bytes_sum": 71307350
+  },
+  "..\\..\\emulator\\reports\\s191-evidence\\usb-y4\\video\\DSC_0307.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 99,
+    "fps": "24000/1001",
+    "seconds": 4.129125,
+    "same_avcc_as_0055": false,
+    "min_sample": 440171,
+    "max_sample": 2175651,
+    "bytes_sum": 72613416
+  },
+  "..\\..\\emulator\\reports\\s190-evidence\\usb-light\\DSC_0301.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false,
+    "min_sample": 495217,
+    "max_sample": 1582095,
+    "bytes_sum": 68225725
+  },
+  "..\\..\\emulator\\reports\\s190-evidence\\usb-light\\DSC_0300.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 102,
+    "fps": "25/1",
+    "seconds": 4.08,
+    "same_avcc_as_0055": false,
+    "min_sample": 480036,
+    "max_sample": 1561887,
+    "bytes_sum": 68665414
+  },
+  "..\\..\\emulator\\reports\\s190-evidence\\usb-pair\\DSC_0299.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 108,
+    "fps": "25/1",
+    "seconds": 4.32,
+    "same_avcc_as_0055": false,
+    "min_sample": 529191,
+    "max_sample": 2029979,
+    "bytes_sum": 75245335
+  },
+  "..\\..\\emulator\\reports\\s190-evidence\\usb-pair\\DSC_0298.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 105,
+    "fps": "25/1",
+    "seconds": 4.2,
+    "same_avcc_as_0055": false,
+    "min_sample": 540562,
+    "max_sample": 1925779,
+    "bytes_sum": 73601898
+  },
+  "..\\..\\emulator\\reports\\s191-evidence\\usb-fov2\\video\\DSC_0306.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 105,
+    "fps": "25/1",
+    "seconds": 4.2,
+    "same_avcc_as_0055": false,
+    "min_sample": 437491,
+    "max_sample": 2179829,
+    "bytes_sum": 73223061
+  },
+  "..\\..\\emulator\\reports\\s191-evidence\\usb-fov\\video\\DSC_0302.MOV": {
+    "w": 3216,
+    "h": 2160,
+    "frames": 237,
+    "fps": "25/1",
+    "seconds": 9.48,
+    "same_avcc_as_0055": false,
+    "min_sample": 494554,
+    "max_sample": 1432809,
+    "bytes_sum": 143919978
+  }
+}

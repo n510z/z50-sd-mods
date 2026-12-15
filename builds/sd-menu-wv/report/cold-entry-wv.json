@@ -1,0 +1,24 @@
+{
+  "sha256": "a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8",
+  "method": "Unicorn, physical WQ state before first SD read, mocked OS, files, Nikon UI",
+  "cold": [
+    1431655765,
+    1431655765,
+    1431688533,
+    1431590229,
+    1431655765,
+    1431655765
+  ],
+  "initial": [
+    "SD ADD-ONS",
+    "APPS",
+    "GAMES",
+    "MY TOOLS",
+    "LIVE GUIDES"
+  ],
+  "native_reentry": true,
+  "active_loader_blocked": true,
+  "first_i": true,
+  "frame_before_first_task": true,
+  "passed": true
+}

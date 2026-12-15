@@ -1,0 +1,4 @@
+wide {'og': 25, 'guard': True, 'state': 2, 'request': 60, 'count': 36, 'slot': '0xe18c00', 'total': '0x1fb7b000', 'capacity': '0x25464000', 'end': '0xb0364000'}
+25 {'og': 25, 'guard': True, 'state': 2, 'request': 60, 'count': 40, 'slot': '0xeb4400', 'total': '0x24c2a000', 'capacity': '0x25464000', 'end': '0xb0364000'}
+30 {'og': 30, 'guard': False, 'state': 2, 'request': 60, 'count': 48, 'slot': '0xc6cc00', 'total': '0x25464000', 'capacity': '0x25464000', 'end': '0xb0364000'}
+0 {'og': 0, 'guard': False, 'state': 2, 'request': 60, 'count': 40, 'slot': '0xc6cc00', 'total': '0x1f0fe000', 'capacity': '0x25464000', 'end': '0xb0364000'}

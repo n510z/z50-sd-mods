@@ -1,0 +1,90 @@
+{
+  "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+  "app": "62a4b029cb57d15d5146d98d6eeeb39ffd3274e70719f1207cb50d1b57031127",
+  "cases": [
+    {
+      "case": "ok",
+      "pulses": [
+        0,
+        "SUNSET.Z3D",
+        "ARCTIC.Z3D",
+        5,
+        6,
+        1,
+        2,
+        "IRVIBES.Z3D",
+        "NORDIC.Z3D",
+        "EMBER.Z3D",
+        "SILVER.Z3D",
+        "LUT01.Z3D",
+        "LUT02.Z3D",
+        "LUT03.Z3D",
+        "LUT04.Z3D",
+        "LUT05.Z3D",
+        "LUT06.Z3D",
+        "LUT07.Z3D"
+      ],
+      "returned": 0,
+      "log": "XZ / PHOTO / 100NZ_50 / MENU = STOP\r\nSTART ARCTIC.Z3D\r\nDSC_0123.JPG  OFF  DISABLE 3D LUT\r\nDSC_0124.JPG  SUNSET.Z3D  SUNSET\r\nDSC_0125.JPG  ARCTIC.Z3D  ARCTIC\r\nDSC_0126.JPG  LOG10.NKC  LOG 10\r\nDSC_0127.JPG  LOG12.NKC  LOG 12\r\nDSC_0128.JPG  CINE.NKC  CINE\r\nDSC_0129.JPG  WARM.NKC  WARM\r\nDSC_0130.JPG  IRVIBES.Z3D  INFRARED VIBES\r\nDSC_0131.JPG  NORDIC.Z3D  NORDIC PORTRAIT\r\nDSC_0132.JPG  EMBER.Z3D  AMBER DUSK\r\nDSC_0133.JPG  SILVER.Z3D  SILVER MONO\r\nDSC_0134.JPG  LUT01.Z3D  SEA GLASS\r\nDSC_0135.JPG  LUT02.Z3D  AEROCHROME\r\nDSC_0136.JPG  LUT03.Z3D  LOMO PURPLE\r\nDSC_0137.JPG  LUT04.Z3D  CINESTILL 800T\r\nDSC_0138.JPG  LUT05.Z3D  PORTRA 400\r\nDSC_0139.JPG  LUT06.Z3D  KODAK 2383\r\nDSC_0140.JPG  LUT07.Z3D  ALEXA 709\r\nDONE 18\r\nRESTORED ARCTIC.Z3D\r\n",
+      "registers": [
+        "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491",
+        "eb25dfef4c86eb4cf0a6994bb0d07162e28dbff3a7193eba3d97a666e68a8e81",
+        "a04f4b07ec73721a1b9928bb5acb8f0f920d69cf6e6652ecb06673399a4d552e",
+        "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491",
+        "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491",
+        "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491",
+        "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491",
+        "54377e19766e5e29abb6e22d59ca3517d2e21a564a64bba034648005231dcabc",
+        "3e1b173ad60bb155f61b92e88600c03c7ad7d79220ed8f6684409c5e9fa8990d",
+        "f9e97d907df55910d785e3e2c54d950793aefa7561e20943ce0ffef96dbd3c17",
+        "07cc95f48bb5cb30ec9fe0c3e9ede2f9d9eb07eddbaa235c72d4632413b92fdf",
+        "4806c1238c534f9a8234f1e7bb788f4bb4ef44d7d28f247c4aceeac4b7896eed",
+        "bc2afd3947e060ab398fb699e14154f430aa63399b487379dba972ec2fe7ef26",
+        "4cc5e7a28f63bbc7ea105f39206ae9d50f68e0834105cafe38b5614751afadeb",
+        "ad5c1428197f129935901b2b05ffcbf6129245273a307de81107ac1b8d139187",
+        "9e01c367e9980088b5a42c0977619ca56c85310a1df3e38a7922bb29e827b408",
+        "42eaf994d9e74b18297ce3c65e5a05baa24688e0b5c25b3540a078995a4bfff2",
+        "fdeefb0819b7ddc65fd1ec20b2404211d114cb21eabeccc06203a6eeafd958ff"
+      ]
+    },
+    {
+      "case": "timeout",
+      "pulses": [
+        0
+      ],
+      "returned": 4294967291,
+      "log": "XZ / PHOTO / 100NZ_50 / MENU = STOP\r\nSTART ARCTIC.Z3D\r\nSTOP NO NEW JPEG\r\nRESTORED ARCTIC.Z3D\r\n",
+      "registers": [
+        "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491"
+      ]
+    },
+    {
+      "case": "cancel",
+      "pulses": [
+        0,
+        "SUNSET.Z3D"
+      ],
+      "returned": 4294967291,
+      "log": "XZ / PHOTO / 100NZ_50 / MENU = STOP\r\nSTART ARCTIC.Z3D\r\nDSC_0123.JPG  OFF  DISABLE 3D LUT\r\nCANCEL DURING SHOT\r\nRESTORED ARCTIC.Z3D\r\n",
+      "registers": [
+        "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491",
+        "eb25dfef4c86eb4cf0a6994bb0d07162e28dbff3a7193eba3d97a666e68a8e81"
+      ]
+    },
+    {
+      "case": "video",
+      "pulses": [],
+      "returned": 4294967294,
+      "log": "",
+      "registers": []
+    },
+    {
+      "case": "old",
+      "pulses": [],
+      "returned": 4294967295,
+      "log": "",
+      "registers": []
+    }
+  ],
+  "mock": "RTOS, settings, keys, files, shutter and JPEG"
+}

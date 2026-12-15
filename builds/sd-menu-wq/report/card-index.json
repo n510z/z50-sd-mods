@@ -1,0 +1,210 @@
+{
+  "eg": "73a948df96f7577aed18de37d8c53d53bfe6cd6c17c55e181c86d8d30ee5bea6",
+  "photo": [
+    {
+      "slot": 0,
+      "title": "SETTINGS",
+      "entries": [
+        "ALL ADD-ONS",
+        "VIDEO PROFILES",
+        "SD PICTURE CONTROL",
+        "APPS",
+        "GAMES",
+        "THEMES",
+        "PHOTO TOOLS",
+        "MY TOOLS",
+        "LIVE GUIDES",
+        "MY LUTS"
+      ]
+    },
+    {
+      "slot": 2,
+      "title": "SD PICTURE CONTROL",
+      "entries": [
+        "SUNSET",
+        "ARCTIC",
+        "DISABLE 3D LUT",
+        "COMPARE",
+        "RENDER INPUT.R16",
+        "INFRARED VIBES",
+        "NORDIC PORTRAIT",
+        "AMBER DUSK",
+        "SILVER MONO"
+      ]
+    },
+    {
+      "slot": 3,
+      "title": "APPS",
+      "entries": [
+        "RGB LEVELS"
+      ]
+    },
+    {
+      "slot": 4,
+      "title": "GAMES",
+      "entries": [
+        "DENDY - ALL GAMES",
+        "SCROLL TEST"
+      ]
+    },
+    {
+      "slot": 5,
+      "title": "THEMES",
+      "entries": [
+        "GOLD",
+        "LAGOON",
+        "VIOLET",
+        "PAPER"
+      ]
+    },
+    {
+      "slot": 7,
+      "title": "PHOTO TOOLS",
+      "entries": [
+        "RGB LEVELS"
+      ]
+    },
+    {
+      "slot": 8,
+      "title": "MY TOOLS",
+      "entries": [
+        "SQUARE FRAME 16X9",
+        "RGB RAMPS"
+      ]
+    },
+    {
+      "slot": 9,
+      "title": "LIVE GUIDES",
+      "entries": [
+        "SPIRAL LOWER RIGHT",
+        "SPIRAL LOWER LEFT",
+        "SPIRAL UPPER RIGHT",
+        "SPIRAL UPPER LEFT",
+        "GOLDEN GRID",
+        "RULE OF THIRDS",
+        "90% SAFE FRAME",
+        "GOLDEN TRIANGLE",
+        "DIAGONALS",
+        "GUIDES OFF"
+      ]
+    },
+    {
+      "slot": 10,
+      "title": "MY LUTS",
+      "entries": [
+        "SEA GLASS"
+      ]
+    }
+  ],
+  "photo_invalid": [],
+  "movie": [
+    {
+      "slot": 0,
+      "title": "SETTINGS",
+      "entries": [
+        "ALL ADD-ONS",
+        "VIDEO PROFILES",
+        "SD PICTURE CONTROL",
+        "APPS",
+        "GAMES",
+        "THEMES",
+        "PHOTO TOOLS",
+        "MY TOOLS",
+        "LIVE GUIDES",
+        "MY LUTS"
+      ]
+    },
+    {
+      "slot": 1,
+      "title": "VIDEO PROFILES",
+      "entries": [
+        "OG 25P - 144 / 120",
+        "OG 30P - 150 / 126",
+        "UHD 25P",
+        "UHD 30P",
+        "132 / 104 MBPS",
+        "120 / 100 MBPS",
+        "NIKON QUALITY"
+      ]
+    },
+    {
+      "slot": 2,
+      "title": "SD PICTURE CONTROL",
+      "entries": [
+        "SUNSET",
+        "ARCTIC",
+        "DISABLE 3D LUT",
+        "LOG 10",
+        "LOG 12",
+        "CINE",
+        "WARM",
+        "NIKON",
+        "DEVELOPED",
+        "ORIGINAL",
+        "COMPARE",
+        "RENDER INPUT.R16",
+        "INFRARED VIBES",
+        "NORDIC PORTRAIT",
+        "AMBER DUSK",
+        "SILVER MONO"
+      ]
+    },
+    {
+      "slot": 3,
+      "title": "APPS",
+      "entries": [
+        "RGB LEVELS"
+      ]
+    },
+    {
+      "slot": 4,
+      "title": "GAMES",
+      "entries": [
+        "DENDY - ALL GAMES",
+        "SCROLL TEST"
+      ]
+    },
+    {
+      "slot": 5,
+      "title": "THEMES",
+      "entries": [
+        "GOLD",
+        "LAGOON",
+        "VIOLET",
+        "PAPER"
+      ]
+    },
+    {
+      "slot": 8,
+      "title": "MY TOOLS",
+      "entries": [
+        "SQUARE FRAME 16X9",
+        "RGB RAMPS"
+      ]
+    },
+    {
+      "slot": 9,
+      "title": "LIVE GUIDES",
+      "entries": [
+        "SPIRAL LOWER RIGHT",
+        "SPIRAL LOWER LEFT",
+        "SPIRAL UPPER RIGHT",
+        "SPIRAL UPPER LEFT",
+        "GOLDEN GRID",
+        "RULE OF THIRDS",
+        "90% SAFE FRAME",
+        "GOLDEN TRIANGLE",
+        "DIAGONALS",
+        "GUIDES OFF"
+      ]
+    },
+    {
+      "slot": 10,
+      "title": "MY LUTS",
+      "entries": [
+        "SEA GLASS"
+      ]
+    }
+  ],
+  "movie_invalid": []
+}

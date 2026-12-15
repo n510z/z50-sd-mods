@@ -1,0 +1,33 @@
+{
+  "sha256": "21ed5c0da109b8f96146d16ab36eb1ff5f60cabb2d42b1a45ae682f724034372",
+  "crc16": 0,
+  "passed": true,
+  "camera_tested": false,
+  "control_xu_bad_size": [
+    3840,
+    2160
+  ],
+  "modes": {
+    "OG 3216x2160 30p": 14,
+    "OG 3840x2560 25p": 12,
+    "WIDE 4096x2304 25p": 11
+  },
+  "transitions_with_quality": 27,
+  "gate_rejections": 98,
+  "trace_events": 415,
+  "worker_faults_checked": 31,
+  "model": "Unicorn. Native menu and worker, layout selector, ring, guard, recorder config and start check. Simulated property delivery, allocator backend, sensor mode, REC/STOP events and locks. No sensor frames, DMA or MOV writer.",
+  "qemu": "QEMU boot, menu callbacks on CPU 02, no simulated REC button. No sensor or frame model. Virtual device error is cleared before positive menu cases only.",
+  "qemu_photo": true,
+  "osd": 36,
+  "play": 1476,
+  "clips_before_XV": 14,
+  "decoded_before_XV": 2313,
+  "header_mismatch_before_XV": [
+    "DSC_0081.MOV",
+    "DSC_0082.MOV",
+    "DSC_0085.MOV",
+    "DSC_0086.MOV",
+    "DSC_0087.MOV"
+  ]
+}

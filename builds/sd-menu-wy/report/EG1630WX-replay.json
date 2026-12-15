@@ -1,0 +1,83 @@
+{
+  "sha256": "75a1395208dbe7fee99d964452801e35780405432c7f6452f440e92c4adc5198",
+  "cases": [
+    {
+      "pc": 0,
+      "first": 77,
+      "after_click": {},
+      "root": {
+        "SD PICTURE CONTROL": 300005029,
+        "LOG VIEW ASSIST": 300004969,
+        "MY LUTS": 300004933
+      },
+      "frame": {
+        "OG 3840x2560 25p": 300009601
+      },
+      "after_menu": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 1,
+        "effect": 0,
+        "blocked": 1,
+        "generation": 4,
+        "attempt": 1
+      }
+    },
+    {
+      "pc": 1,
+      "first": 0,
+      "after_click": {
+        "name": "EMBER.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 2,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 4,
+        "attempt": 1
+      },
+      "root": {
+        "SD PICTURE CONTROL": 300005029,
+        "LOG VIEW ASSIST": 300004969,
+        "MY LUTS": 300004933
+      },
+      "frame": {
+        "OG 3840x2560 25p": 300009601
+      },
+      "after_menu": {
+        "name": "EMBER.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 2,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 4,
+        "attempt": 1
+      }
+    },
+    {
+      "pc": 2,
+      "first": 77,
+      "after_click": {},
+      "root": {
+        "SD PICTURE CONTROL": 300005029,
+        "LOG VIEW ASSIST": 300004969,
+        "MY LUTS": 300004933
+      },
+      "frame": {
+        "OG 3840x2560 25p": 300009601
+      },
+      "after_menu": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 1,
+        "effect": 0,
+        "blocked": 1,
+        "generation": 4,
+        "attempt": 1
+      }
+    }
+  ]
+}

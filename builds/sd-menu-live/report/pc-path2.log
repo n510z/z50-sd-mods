@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\session_z50.py", line 177, in __init__
+    self.remote = Remote(port)
+                  ^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\rsp.py", line 11, in __init__
+    self.sock = socket.create_connection(('127.0.0.1',port),.2)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 865, in create_connection
+    raise exceptions[0]
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\socket.py", line 850, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-live\pc_path.py", line 69, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-live\pc_path.py", line 20, in run
+    s=Session('lv',firmware=local,sd_image=path,sd_writable=True,output=d/'logs',device_env=env,
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\session_z50.py", line 181, in __init__
+    raise RuntimeError(f'QEMU exited before opening its debugger. See {self.out / "devices.log"}')
+RuntimeError: QEMU exited before opening its debugger. See %USERPROFILE%\AppData\Local\Temp\tmpkh5cbz2z\logs\devices.log

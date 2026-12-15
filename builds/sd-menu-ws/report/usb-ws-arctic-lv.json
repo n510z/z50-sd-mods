@@ -1,0 +1,1300 @@
+[
+  [
+    {
+      "time": "2026-12-15T12:59:41.045696",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecee7000",
+        "osd_alpha": "0xecf8fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1fe2c00",
+        "src_uv": "0xf2110000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecee7000",
+    "0xecee7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:41.132135",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecee7000",
+        "osd_alpha": "0xecf8fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1c5ac00",
+        "src_uv": "0xf1d88000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecca7000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:41.238873",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xed127000",
+        "osd_alpha": "0xed1cfc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf21a6c00",
+        "src_uv": "0xf22d4000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecee7000",
+    "0xecca7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:41.331900",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecca7000",
+        "osd_alpha": "0xecd4fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1e1ec00",
+        "src_uv": "0xf1f4c000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xed127000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:41.436743",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecee7000",
+        "osd_alpha": "0xecf8fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1c5ac00",
+        "src_uv": "0xf1d88000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecca7000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:41.542706",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xed127000",
+        "osd_alpha": "0xed1cfc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1fe2c00",
+        "src_uv": "0xf2110000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecee7000",
+    "0xecca7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:41.644823",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecca7000",
+        "osd_alpha": "0xecd4fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1e1ec00",
+        "src_uv": "0xf1f4c000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecca7000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:41.749764",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecee7000",
+        "osd_alpha": "0xecf8fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf21a6c00",
+        "src_uv": "0xf22d4000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecca7000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:41.848710",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xed127000",
+        "osd_alpha": "0xed1cfc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1fe2c00",
+        "src_uv": "0xf2110000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecee7000",
+    "0xecca7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:41.947006",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecca7000",
+        "osd_alpha": "0xecd4fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1e1ec00",
+        "src_uv": "0xf1f4c000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xed127000",
+    "0xecee7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.045137",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecee7000",
+        "osd_alpha": "0xecf8fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf21a6c00",
+        "src_uv": "0xf22d4000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecee7000",
+    "0xecca7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.141744",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecca7000",
+        "osd_alpha": "0xecd4fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1e1ec00",
+        "src_uv": "0xf1f4c000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecca7000",
+    "0xecca7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.238015",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecca7000",
+        "osd_alpha": "0xecd4fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1c5ac00",
+        "src_uv": "0xf1d88000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecca7000",
+    "0xecca7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.323992",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecca7000",
+        "osd_alpha": "0xecd4fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1fe2c00",
+        "src_uv": "0xf2110000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xed127000",
+    "0xecee7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.425900",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecee7000",
+        "osd_alpha": "0xecf8fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1e1ec00",
+        "src_uv": "0xf1f4c000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecca7000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.520776",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xed127000",
+        "osd_alpha": "0xed1cfc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf21a6c00",
+        "src_uv": "0xf22d4000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xed127000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.612056",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xed127000",
+        "osd_alpha": "0xed1cfc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1fe2c00",
+        "src_uv": "0xf2110000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xed127000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.710833",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xed127000",
+        "osd_alpha": "0xed1cfc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1c5ac00",
+        "src_uv": "0xf1d88000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xed127000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.803941",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecca7000",
+        "osd_alpha": "0xecd4fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1fe2c00",
+        "src_uv": "0xf2110000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecca7000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:42.902205",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xed127000",
+        "osd_alpha": "0xed1cfc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1e1ec00",
+        "src_uv": "0xf1f4c000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecee7000",
+    "0xecee7000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:43.002938",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecca7000",
+        "osd_alpha": "0xecd4fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf21a6c00",
+        "src_uv": "0xf22d4000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecca7000",
+    "0xed127000",
+    21600,
+    5
+  ],
+  [
+    {
+      "time": "2026-12-15T12:59:43.104840",
+      "state": "0xc2aca0f8",
+      "task": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mode": 1,
+      "cube": "ARCTIC.Z3D",
+      "curves": 0,
+      "grid": [
+        0,
+        0
+      ],
+      "scene": 0,
+      "monitor": [
+        7,
+        0,
+        0,
+        1
+      ],
+      "hue": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "worker": [],
+      "geometry": {
+        "osd_enabled": true,
+        "osd_format": "0x30006",
+        "osd_w": 720,
+        "osd_h": 480,
+        "osd_color_stride": 1440,
+        "osd_color": "0xecee7000",
+        "osd_alpha": "0xecf8fc00",
+        "osd_alpha_stride": 720,
+        "src_enabled": true,
+        "src_format": "0x300004",
+        "src_w": 720,
+        "src_h": 404,
+        "src_bank": 0,
+        "src_y": "0xf1fe2c00",
+        "src_uv": "0xf2110000",
+        "src_y_stride": 768,
+        "src_uv_stride": 768,
+        "src_uv_h": 202,
+        "src_x0": 0,
+        "src_y0": 38
+      }
+    },
+    "0xecee7000",
+    "0xecca7000",
+    21600,
+    5
+  ]
+]

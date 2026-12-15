@@ -1,0 +1,35 @@
+{
+  "sha256": "41e107a2c062a7706f175ae91739abbe726371d8fa2b8c5454ba39fc2fa4f41c",
+  "physical": false,
+  "scope": "QEMU boot and direct calls to XM/XN functions on FAT32 header fixtures. Not playback on silicon.",
+  "tests": [
+    [
+      "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      1,
+      "A:\\Z50PLAY\\3CAF8C06.MOV"
+    ],
+    [
+      "A:\\DCIM\\100NZ_50\\DSC_0069.MOV",
+      1,
+      "A:\\Z50PLAY\\242205F2.MOV"
+    ],
+    [
+      "A:\\DCIM\\100NZ_50\\DSC_0070.MOV",
+      0,
+      "A:\\Z50PLAY\\00000000.MOV"
+    ],
+    [
+      "A:\\DCIM\\100NZ_50\\DSC_0071.MOV",
+      0,
+      "A:\\Z50PLAY\\00000000.MOV"
+    ]
+  ],
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 2
+  },
+  "passed": true
+}

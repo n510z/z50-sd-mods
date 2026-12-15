@@ -1,0 +1,15 @@
+{
+  "sha256": "0e074a2aae9823aacdd635e9b26b249242340c01f1cfadcb2b768087566da1c2",
+  "cube": "46d52164ce34e4a97a207b038b4d602a62213f63368c13a21950abd01f50beae",
+  "input": "e88741d1ff639e6226bfb6827a5a67e4b61d43d605169374dbcd97e38e1efba2",
+  "shape": [
+    4,
+    90,
+    160,
+    3
+  ],
+  "method": "QEMU CPU02 guest commands on temporary FAT32. Host decode/encode, no REC.",
+  "load": 0,
+  "render": 0,
+  "output": "f7a38fa5191fbe1d16c2a99db6df993d17f73361c5c9695f9607a9bf953f53a5"
+}

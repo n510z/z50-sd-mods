@@ -1,0 +1,280 @@
+{
+ "firmware": "Z:\\proshivka\\open+lut\\sd-menu-wo\\out\\EG1630WP.BIN",
+ "firmware_sha256": "c3c1d812002f393b64ae4bb330c3fdeb4ef589f03d55d7a5dc9afe9826ffbb2d",
+ "patch_only": true,
+ "static": {
+  "changed": [
+   "0x100e271e",
+   "0x100e271f",
+   "0x100e2720",
+   "0x100e2721",
+   "0x100e2722",
+   "0x100e2723",
+   "0x100e2724",
+   "0x100e2725",
+   "0x100e2726",
+   "0x100e2727",
+   "0x1024b1aa",
+   "0x1024b1ab",
+   "0x1024b1ac",
+   "0x1024b1ad",
+   "0x1024b1ae",
+   "0x1024b1af",
+   "0x1024b1b0",
+   "0x1024b1b1",
+   "0x1024b1b2",
+   "0x1024b1b3",
+   "0x103543c8",
+   "0x103543c9",
+   "0x1038449a",
+   "0x1038449b",
+   "0x1038449c",
+   "0x1038449d",
+   "0x1038449e",
+   "0x1038449f",
+   "0x103844a0",
+   "0x103844a1",
+   "0x103844a2",
+   "0x103844a3",
+   "0x1067cb30",
+   "0x1067cb31",
+   "0x1067cb32",
+   "0x1067cb33",
+   "0x1067d878",
+   "0x1067d879",
+   "0x1067d87a",
+   "0x1067d87b",
+   "0x1067d8b4",
+   "0x1067d8b5",
+   "0x1067db70",
+   "0x1067db71",
+   "0x1067db72",
+   "0x1067db73",
+   "0x1067e818",
+   "0x1067e819",
+   "0x1067e81a",
+   "0x1067e81b",
+   "0x11117238",
+   "0x11117239",
+   "0x1111723a",
+   "0x1111723b",
+   "0x11d3f1c8",
+   "0x11d3f1c9",
+   "0x11d3f1ca",
+   "0x11d3f1cb",
+   "0x11e17978",
+   "0x11e17979",
+   "0x11e1797a",
+   "0x11e1797b",
+   "0x11e1797c",
+   "0x11e1797d",
+   "0x11e1797e",
+   "0x11e1797f",
+   "0x11e179c8",
+   "0x11e179c9",
+   "0x11e179ca",
+   "0x11e179cb",
+   "0x11e17d40",
+   "0x11e17d41",
+   "0x11e17d42",
+   "0x11e17d43",
+   "0x11e17d44",
+   "0x11e17d45",
+   "0x11e17d46",
+   "0x11e17d47",
+   "0x11e17d48",
+   "0x11e17d49",
+   "0x11e17d4a",
+   "0x11e17d4b",
+   "0x11e17d4c",
+   "0x11e17d4d",
+   "0x11e17d4e"
+  ],
+  "undeclared": [],
+  "photo_columns_touched": [],
+  "appended_bytes": 21108,
+  "gate_before_logger": true,
+  "changed_outside_wrapper": []
+ },
+ "directory": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\wp-boot",
+ "provenance": {
+  "firmware": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\open+lut\\sd-menu-wo\\out\\EG1630WP.BIN",
+   "bytes": 31450786,
+   "sha256": "c3c1d812002f393b64ae4bb330c3fdeb4ef589f03d55d7a5dc9afe9826ffbb2d"
+  },
+  "qemu": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\qemu-system-arm.exe",
+   "bytes": 10904106,
+   "sha256": "29d3e5851e1d016d9cd80515bca93a61d83809805b5e226f96b567db2c5de8c0"
+  },
+  "generator": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\prepare_z50.py",
+   "bytes": 206690,
+   "sha256": "28c3adeb58ca4620a91aeaf0ea8d2c4f10edb62a7b579d8fc28c212b5442c688"
+  },
+  "overlay": {
+   "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+   "bytes": 325387,
+   "sha256": "b746dd4b6439466d9e2109e1fe010bf1e93c17f3eec97f321be614bd30f2fc68"
+  },
+  "python": "3.12.10",
+  "scope": "Source hashes identify files present at run time; binary hash identifies executed QEMU.",
+  "overlays": [
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-bus-wait.h",
+    "bytes": 11928,
+    "sha256": "30dfaade3f28eac0ae44e780d445d30f82179b0fe8ad3af305ccbd691d4fe9f7"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-display.c",
+    "bytes": 325387,
+    "sha256": "b746dd4b6439466d9e2109e1fe010bf1e93c17f3eec97f321be614bd30f2fc68"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-frame-device.h",
+    "bytes": 19073,
+    "sha256": "6d49a50a76d09fe449bfd053029310183d20cc669a2f7e9f536062986976e2f2"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-gpu.h",
+    "bytes": 28417,
+    "sha256": "81ce5d875364e1822e561f30f63118298c6711d2b30a32b6310fbfa460852aa9"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-h264.h",
+    "bytes": 42688,
+    "sha256": "29b8f34b487f0393f087ce1a96cbb3b9f56a9c55bd9fa93c5c6fcd74b72b89c9"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-iip-video.h",
+    "bytes": 37720,
+    "sha256": "b136bd2e114f22aa95a1730d6471d0a37661fafc1d4124ec931826cd59606b1a"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-pixels.h",
+    "bytes": 4723,
+    "sha256": "f6fed66f7fca56adfe5a133d347371c73020e56424cd195d89ecdb8f38e9376f"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp-stats.h",
+    "bytes": 2519,
+    "sha256": "a54ea01e75fb35cc2be4cef39da80f8194fe0811b5ebafdc6ff4a5515fc1db4b"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-isp.h",
+    "bytes": 9295,
+    "sha256": "c35288829453e627b7a460e1fd6768ef909b203fdee2be8bc618da40e24d5bdd"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-jdsdisp.h",
+    "bytes": 5658,
+    "sha256": "076f8016eb6fc80eaa66a1ea1aab8bc2c9502b47e41e98f741fff66fab9b87c7"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-jpeg.h",
+    "bytes": 18476,
+    "sha256": "7811318003bc24557c04690f365e239630cb5a688dd9b8c197ecc6f327a8dd07"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-lens-dma.h",
+    "bytes": 4720,
+    "sha256": "59076684f4dbd39a0ae0317fbada41eee7667977572b78d8f6f37a1746380237"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-lens.h",
+    "bytes": 13918,
+    "sha256": "18d527a84e775472887fcab0f6cfacf0b019d14bf885a8441715804f763dd587"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-m3-ipcu.h",
+    "bytes": 4009,
+    "sha256": "8ea7711582ae6f2dcc2c1202c00b79a16b5b8ff4fd5255ec39c2af5af7b0a362"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-mipu-lut.h",
+    "bytes": 16060,
+    "sha256": "77995a690610d79e6a2fcbbfb1fd0856d5fe640db70e532c58e17c2eea781620"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-orientation.h",
+    "bytes": 4798,
+    "sha256": "dd080a3dbd1b4e4b19848102656207cd1fe6578c516121b358a72c8cea30576f"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-readout.h",
+    "bytes": 5257,
+    "sha256": "49f703efef8e401530840457a579d75ce494712737569d8aacba47baaeaa34d2"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-usb-idle.h",
+    "bytes": 4248,
+    "sha256": "1f95cc0435f3c6f0b513148fedf7655cf6625f6ac32fcc21e57802891f83fed5"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\nikon-z50-v6-models.h",
+    "bytes": 97971,
+    "sha256": "4347136f404f7222334fcc4dade54f8bb42f3672e7f4bb9bcbd20d2013ae77d7"
+   },
+   {
+    "path": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\qemu\\z50-display-map.h",
+    "bytes": 1708,
+    "sha256": "dcd4a45d6413ac1f2b3e0d32960ddbdfaa9fcc728a0fe5ef87571b45853bcb10"
+   }
+  ],
+  "build_manifest": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.build\\build\\z50-build.json",
+  "binary_matches_build_manifest": true,
+  "source_matches_build_manifest": true,
+  "command": [
+   "%USERPROFILE%\\AppData\\Local\\Temp\\z50-runtime-86qcopmc\\qemu-system-arm.exe",
+   "-M",
+   "nikon-z50-display",
+   "-smp",
+   "2",
+   "-accel",
+   "tcg,thread=single",
+   "-display",
+   "none",
+   "-serial",
+   "none",
+   "-monitor",
+   "none",
+   "-chardev",
+   "file,id=z50uart,path=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\wp-boot\\uart.log",
+   "-bios",
+   "\\\\vmware-host\\Shared Folders\\proshivka\\open+lut\\sd-menu-wo\\out\\EG1630WP.BIN",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=0",
+   "-device",
+   "loader,addr=0x10020000,cpu-num=1",
+   "-gdb",
+   "tcp:127.0.0.1:62756",
+   "-S",
+   "-icount",
+   "shift=6,align=off,sleep=off",
+   "-d",
+   "guest_errors",
+   "-drive",
+   "file=\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\sd-lab.img,if=sd,format=raw,snapshot=on"
+  ],
+  "device_options": {
+   "Z50_MMIO_QUIET": "1",
+   "Z50_FRAME_DIR": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\wp-boot\\graphics",
+   "Z50_RESEARCH_SHA256": "c3c1d812002f393b64ae4bb330c3fdeb4ef589f03d55d7a5dc9afe9826ffbb2d",
+   "Z50_RESEARCH_LENGTH": "31450786"
+  }
+ },
+ "scope": "Static declared edits and QEMU boot observation only; no photo exposure, photo LV or physical rollback",
+ "camera_photo_verified": false,
+ "boot_checkpoint_reached": true,
+ "outcome": "completed",
+ "guest_faults": {
+  "source": "\\\\vmware-host\\Shared Folders\\proshivka\\emulator\\emulator\\.local\\wp-boot\\uart.log",
+  "exceptions": [],
+  "scope": "native UART exception markers only; absence is not proof of successful execution"
+ },
+ "hits": [],
+ "wrapper_hits": 0,
+ "logger_hits": 0,
+ "photo_safe": true
+}

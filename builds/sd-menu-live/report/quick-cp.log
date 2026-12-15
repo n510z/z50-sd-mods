@@ -1,0 +1,77 @@
+boot 0a74cf6ff047c9e3e002798ca71e15ff8c9310b5ccd4bccf5948cb31135e642c
+0 2 2 0x0 0 0 0
+1 6 1 0x1e002d0 1 1 0
+2 6 1 0x1e002d0 1 1 0
+3 8 1 0x1e002d0 1 1 0
+4 8 2 0x1e002d0 1 1 1
+5 8 2 0x1e002d0 1 1 1
+6 8 2 0x1e002d0 1 1 1
+7 9 2 0x1e002d0 1 1 1
+8 9 2 0x19402d0 1 3 1
+9 9 2 0x19402d0 1 3 1
+10 9 2 0x19402d0 1 3 1
+11 9 2 0x19402d0 1 3 1
+12 9 2 0x19402d0 1 3 1
+13 9 2 0x19402d0 1 3 1
+14 9 2 0x19402d0 1 3 0
+quick-lv 3 0 {'live_on': '0x1', 'live_format': '0x300004', 'live_size': '0x19402d0', 'live_position': '0x260000', 'osd_on': '0x1', 'osd_format': '0x30006', 'osd_size': '0x1e002d0', 'osd_color': '0xed127000', 'osd_alpha': '0xed1cfc00'}
+['0xef194000', '0xef2c1400', '0x300', '0x300', '0x0']
+ready 0 0xc182c57c 0x102ffc1f 247 0354000000000000000000000000000000000000000900000109000000000000 000000000000000000000000000000000000000000000000
+sha256 0a74cf6ff047c9e3e002798ca71e15ff8c9310b5ccd4bccf5948cb31135e642c
+{'key': 'i', 'queued_pair': 0, 'transport': 'EXMCU'}
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-live\quick_path.py", line 58, in run
+    stop(0x10396536,'opened')
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-live\quick_path.py", line 52, in stop
+    s.run_to(a & ~1,seconds=135)
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\session_z50.py", line 250, in run_to
+    return super().run_to(address, seconds, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\display_session.py", line 88, in run_to
+    if int(regs['r15'],16)!=address: raise RuntimeError('Checkpoint not reached: '+regs['r15'])
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Checkpoint not reached: 0x10035048
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 633, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: '%USERPROFILE%\\AppData\\Local\\Temp\\tmp57764g27\\logs\\devices.log'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-live\quick_path.py", line 94, in <module>
+    run(p.parse_args().checkpoint)
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-live\quick_path.py", line 6, in run
+    with tempfile.TemporaryDirectory() as d:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: '%USERPROFILE%\\AppData\\Local\\Temp\\tmp57764g27\\logs\\devices.log'
+Exception ignored in atexit callback: <bound method TemporaryDirectory.cleanup of <TemporaryDirectory '%USERPROFILE%\\AppData\\Local\\Temp\\z50-runtime-mot1ia9f'>>
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+PermissionError: [WinError 5] Отказано в доступе: '%USERPROFILE%\\AppData\\Local\\Temp\\z50-runtime-mot1ia9f\\libglib-2.0-0.dll'

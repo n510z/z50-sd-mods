@@ -1,0 +1,155 @@
+{
+  "DSC_0094.MOV": {
+    "codec": "h264",
+    "frame": [
+      3840,
+      2560
+    ],
+    "pix_fmt": "yuvj420p",
+    "component_bits": [
+      8,
+      8,
+      8
+    ],
+    "chroma": [
+      1920,
+      1280
+    ]
+  },
+  "DSC_0095.MOV": {
+    "codec": "h264",
+    "frame": [
+      3216,
+      2160
+    ],
+    "pix_fmt": "yuvj420p",
+    "component_bits": [
+      8,
+      8,
+      8
+    ],
+    "chroma": [
+      1608,
+      1080
+    ]
+  },
+  "DSC_0096.MOV": {
+    "codec": "h264",
+    "frame": [
+      4096,
+      2304
+    ],
+    "pix_fmt": "yuvj420p",
+    "component_bits": [
+      8,
+      8,
+      8
+    ],
+    "chroma": [
+      2048,
+      1152
+    ]
+  },
+  "DSC_0098.MOV": {
+    "codec": "h264",
+    "frame": [
+      3840,
+      2160
+    ],
+    "pix_fmt": "yuvj420p",
+    "component_bits": [
+      8,
+      8,
+      8
+    ],
+    "chroma": [
+      1920,
+      1080
+    ]
+  },
+  "DSC_0099.MOV": {
+    "codec": "h264",
+    "frame": [
+      3216,
+      2160
+    ],
+    "pix_fmt": "yuvj420p",
+    "component_bits": [
+      8,
+      8,
+      8
+    ],
+    "chroma": [
+      1608,
+      1080
+    ]
+  },
+  "DSC_0100.MOV": {
+    "codec": "h264",
+    "frame": [
+      3216,
+      2160
+    ],
+    "pix_fmt": "yuvj420p",
+    "component_bits": [
+      8,
+      8,
+      8
+    ],
+    "chroma": [
+      1608,
+      1080
+    ]
+  },
+  "DSC_0101.MOV": {
+    "codec": "h264",
+    "frame": [
+      3840,
+      2560
+    ],
+    "pix_fmt": "yuvj420p",
+    "component_bits": [
+      8,
+      8,
+      8
+    ],
+    "chroma": [
+      1920,
+      1280
+    ]
+  },
+  "DSC_0102.MOV": {
+    "codec": "h264",
+    "frame": [
+      3216,
+      2160
+    ],
+    "pix_fmt": "yuvj420p",
+    "component_bits": [
+      8,
+      8,
+      8
+    ],
+    "chroma": [
+      1608,
+      1080
+    ]
+  },
+  "DSC_0103.MOV": {
+    "codec": "h264",
+    "frame": [
+      4096,
+      2304
+    ],
+    "pix_fmt": "yuvj420p",
+    "component_bits": [
+      8,
+      8,
+      8
+    ],
+    "chroma": [
+      2048,
+      1152
+    ]
+  }
+}

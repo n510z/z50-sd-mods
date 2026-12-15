@@ -1,0 +1,141 @@
+{
+  "mode": "movie",
+  "case": "saved",
+  "sha256": "18cdd15777b234658cb9f701f669fa769e6feebfe3b5a8e26af060cd3fb5b495",
+  "files": 48,
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 2
+  },
+  "initial": {
+    "ptr": "0xc2b7f630",
+    "work": 2,
+    "effect": 24,
+    "name": "IRVIBES.Z3D",
+    "attempt": 1,
+    "gen": 16,
+    "scan": 0
+  },
+  "before_injection": {
+    "ptr": "0xc2b7f630",
+    "work": 2,
+    "effect": 24,
+    "name": "IRVIBES.Z3D",
+    "attempt": 1,
+    "gen": 16,
+    "scan": 0
+  },
+  "root": [
+    "VIDEO PROFILES",
+    "SD PICTURE CONTROL",
+    "LOG VIEW ASSIST",
+    "MY LUTS"
+  ],
+  "frame": [
+    "OG 3840x2560 25p",
+    "OG 3216x2160 30p",
+    "WIDE 4096x2304 25p"
+  ],
+  "after": {
+    "ptr": "0xc2b7f630",
+    "work": 2,
+    "effect": 24,
+    "name": "IRVIBES.Z3D",
+    "attempt": 1,
+    "gen": 16,
+    "scan": 0
+  },
+  "setup": [
+    "SD ADD-ONS",
+    "APPS",
+    "GAMES",
+    "PLAY DEBUG",
+    "MY TOOLS",
+    "LIVE GUIDES"
+  ],
+  "default_off": true,
+  "native_header": {
+    "size": [
+      3840,
+      2560
+    ],
+    "decoder_class": 0,
+    "movie": "f63df33912e678d302a6620d97ee0ff8513e5b49195a225a59670dbf59cda73b",
+    "mode": "explicit ARM calls, not a Play button event"
+  },
+  "bridge": {
+    "usb_controller": false,
+    "transport": "S110 virtual SEND_RESP",
+    "stub": "00207047",
+    "commands": [
+      {
+        "op": "0x94fd",
+        "params": [
+          65261,
+          14,
+          826366042,
+          0,
+          0
+        ],
+        "result": [
+          "0x2001",
+          "0x0",
+          "0x0",
+          "0x1359000",
+          "0x220b000"
+        ],
+        "ret": 0
+      },
+      {
+        "op": "0x94ff",
+        "params": [
+          65259,
+          827021392,
+          1,
+          0,
+          0
+        ],
+        "result": [
+          "0xa001",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0"
+        ],
+        "ret": 0
+      }
+    ],
+    "data_fixtures": "PTP RX buffer API, send data / response completion, ON state and playback payload from ARM test. Firmware controls dispatch and copies.",
+    "frames": [
+      {
+        "seq": 4,
+        "bytes": 17664,
+        "hash": "061ffe24eef51fabdb92da8a08789f140d2d728a32ad2541ed4a8af687ca332f",
+        "params": [
+          "0x2001",
+          "0x4500",
+          "0x4",
+          "0x7",
+          "0x314b5850"
+        ]
+      },
+      {
+        "seq": 12,
+        "bytes": 17664,
+        "hash": "f0805db83cb578b39a4682ddef67d5f1b2a13518398d9666300d6f93d3b3c07e",
+        "params": [
+          "0x2001",
+          "0x4500",
+          "0xc",
+          "0x7",
+          "0x314b5850"
+        ]
+      }
+    ],
+    "passed": true
+  },
+  "menu_passed": true
+}

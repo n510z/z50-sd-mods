@@ -1,0 +1,28 @@
+{
+  "files": {
+    "LUT02.D4P": "d57871e024224a691c03a0994e34de58a436a92555123d0b19c229905567bac9",
+    "LUT02.Z3D": "2982979e3f7121c46bc6ef6ef27e92744da76bfddd57e862653ea8b0d5d85dc7",
+    "LUT03.D4P": "042f25dea12a52b90ad0fbf249dff0e77aad3050cd8144047c38b640ef12894c",
+    "LUT03.Z3D": "296981df6e9134c65e3dcb39ac182a452be243d828401cc18ff5e6fe3444e098",
+    "LUT04.D4P": "454145a7dfdc9f055c7234c4d663357ddc7123ccd350882a92be81e62a4c7715",
+    "LUT04.Z3D": "2f1f9cfa540cf62821cc0feeb2b13f8b2ffc05e4175a8929d638aa83fef3f809",
+    "LUT05.D4P": "fb3cb5915df35c7ac49e66e5af65f5c508f8bc2c80c99d8b5dd3d6de55672835",
+    "LUT05.Z3D": "e53a06a3caa37a80eb624faacf52056ae96623bbcb4b751b04d51e7437a97fb9",
+    "LUT06.D4P": "63ab1deddc6537abc094326349c1d58a6a5dadd12df4c188c01835b13fdbc27c",
+    "LUT06.Z3D": "bda35bb480d7203e7035776181b08891c7a74b5f82e9298f010e7018945efe6d",
+    "LUT07.D4P": "d8266da5cf355e68390974fe875d0915e734384defe51050a05a97c96135ff3f",
+    "LUT07.Z3D": "66abdce8eeb6464d23988659a1154145c43d8cbcf660d1ef167712eed3a422b9",
+    "MOD10.Z50": "26eb5f73a1df4695f840ccf7091898090d5587b168f6317a8944083ba4b39a84"
+  },
+  "card": "E:/",
+  "verified": true,
+  "backup": "\\\\vmware-host\\Shared Folders\\proshivka\\open+lut\\lut-xv\\report\\sd-20261216-143819\\MOD10.Z50",
+  "unchanged_root": 49,
+  "media_unchanged": 136,
+  "firmware": "21ed5c0da109b8f96146d16ab36eb1ff5f60cabb2d42b1a45ae682f724034372",
+  "neutral_2383": [
+    233,
+    233,
+    233
+  ]
+}

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-live\pc_path.py", line 69, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-live\pc_path.py", line 28, in run
+    s.run_to(0x100531bc,seconds=45)
+  File "\\vmware-host\Shared Folders\proshivka\emulator\emulator\session_z50.py", line 250, in run_to
+    return super().run_to(address, seconds, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\upstream\z30-qemu\tools\display_session.py", line 88, in run_to
+    if int(regs['r15'],16)!=address: raise RuntimeError('Checkpoint not reached: '+regs['r15'])
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Checkpoint not reached: 0x100385b0

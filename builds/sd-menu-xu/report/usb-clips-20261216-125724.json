@@ -1,0 +1,46 @@
+{
+  "after": "DSC_0078.MOV",
+  "clips": [
+    {
+      "name": "DSC_0079.MOV",
+      "bytes": 30807622,
+      "width": 3216,
+      "height": 2160,
+      "frames": 54,
+      "seconds": 1.802,
+      "profile": "OG 3216x2160 30p",
+      "verdict": "SHORT"
+    },
+    {
+      "name": "DSC_0080.MOV",
+      "bytes": 67423218,
+      "width": 3216,
+      "height": 2160,
+      "frames": 126,
+      "seconds": 4.204,
+      "profile": "OG 3216x2160 30p",
+      "verdict": "SHORT"
+    },
+    {
+      "name": "DSC_0081.MOV",
+      "bytes": 483843384,
+      "width": 3840,
+      "height": 2160,
+      "frames": 789,
+      "seconds": 31.56,
+      "profile": "not Open Gate",
+      "verdict": "FAIL"
+    },
+    {
+      "name": "DSC_0082.MOV",
+      "bytes": 197940658,
+      "width": 3840,
+      "height": 2160,
+      "frames": 315,
+      "seconds": 12.6,
+      "profile": "not Open Gate",
+      "verdict": "FAIL"
+    }
+  ],
+  "physical": true
+}

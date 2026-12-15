@@ -1,0 +1,10 @@
+{
+  "sha256": "ad0ffd74a615094bdbf535e1e6acc0f887ef9f33ecd8433c7cbaa1cf08703d4c",
+  "wz_sha256": "09a518585368e8252f4bfbeb6ed5a0b40c52593243880d808052d016a0dc7481",
+  "length": 31455126,
+  "usb": "0x11e1f485",
+  "start": "0x11e1f410",
+  "slot": "0x11387ff0",
+  "camera_verified": false,
+  "crc16": 0
+}

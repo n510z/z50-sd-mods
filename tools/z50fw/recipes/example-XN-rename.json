@@ -1,0 +1,14 @@
+{
+  "name": "XN",
+  "base": "XM",
+  "base_sha256": "9da748669619739b16141a605440eafe347a97f2c7fe10807ffc58f145cb6373",
+  "description": "EXAMPLE ONLY. XM with the OG30 indicator text changed to 'XN 2160 30P' so the camera shows which image is installed. Nothing else changes.",
+  "edits": [
+    {
+      "addr": "0x11e1fb9c",
+      "old_ascii": "XM 2160 30P",
+      "ascii": "XN 2160 30P",
+      "note": "OG30 indicator text (same length; build_xm.py writes it at the same address)"
+    }
+  ]
+}

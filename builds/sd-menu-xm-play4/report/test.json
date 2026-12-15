@@ -1,0 +1,73 @@
+{
+  "physical": false,
+  "sha256": "32c10fb51f4af110723a8778981a6b8ededd71efda2b351cc275222f7616e549",
+  "scope": "XM and NKA Thumb instructions, synthetic RTOS timing, PTP callbacks without USB hardware. Real MOV luma with injected repeat in P frames only.",
+  "menu": true,
+  "disarm": true,
+  "timeout": 3000,
+  "rec_exits": true,
+  "lock_contention": true,
+  "off_clears": true,
+  "latest_preserved": true,
+  "signatures_survive_capture": true,
+  "clip_frames_unique": 51,
+  "results": [
+    {
+      "call": 1,
+      "slot": 1,
+      "frame": 1,
+      "kind": "I",
+      "top_sum": 0,
+      "runner_up": 19,
+      "normal_mae": 0.0,
+      "repeat_mae": 129.5,
+      "result": "clean"
+    },
+    {
+      "call": 4,
+      "slot": 1,
+      "frame": 4,
+      "kind": "P",
+      "top_sum": 0,
+      "runner_up": 19,
+      "normal_mae": 128.9,
+      "repeat_mae": 0.0,
+      "result": "repeat"
+    },
+    {
+      "call": 8,
+      "slot": 1,
+      "frame": 8,
+      "kind": "P",
+      "top_sum": 0,
+      "runner_up": 10,
+      "normal_mae": 129.8,
+      "repeat_mae": 0.0,
+      "result": "repeat"
+    },
+    {
+      "call": 12,
+      "slot": 1,
+      "frame": 12,
+      "kind": "P",
+      "top_sum": 0,
+      "runner_up": 15,
+      "normal_mae": 128.7,
+      "repeat_mae": 0.0,
+      "result": "repeat"
+    }
+  ],
+  "replayed_physical_input": {
+    "call": 52,
+    "slot": 0,
+    "frame": 51,
+    "kind": "P",
+    "top_sum": 0,
+    "runner_up": 16,
+    "normal_mae": 130.9,
+    "repeat_mae": 2.3,
+    "result": "repeat"
+  },
+  "partial": true,
+  "wrong_scene_rejected": true
+}

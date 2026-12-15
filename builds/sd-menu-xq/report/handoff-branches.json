@@ -1,0 +1,60 @@
+{
+  "firmware_sha256": "71ff05cf18459d3938a94c103f08f6501049e927261e49c2a0ea11deaab87f72",
+  "physical": false,
+  "scope": "XQ menu + direct worker ticks with FHD data supplied by test_q.feed. Synthetic branches only. No camera, movie capture, scheduler, or decoder.",
+  "results": [
+    {
+      "case": "positive_control",
+      "worker_calls": 129,
+      "requests": [
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "worker_counter": 257
+    },
+    {
+      "case": "layout_byte_not_2",
+      "worker_calls": 255,
+      "requests": [
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "worker_counter": 0
+    },
+    {
+      "case": "REC_before_commit",
+      "worker_calls": 6,
+      "requests": [
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "worker_counter": 0
+    },
+    {
+      "case": "worker_not_scheduled",
+      "worker_calls": 0,
+      "requests": [
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "worker_counter": 1
+    }
+  ]
+}

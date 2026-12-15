@@ -1,0 +1,26 @@
+{
+  "image": "fe97a93241487dc2e870b0e989714313b0f2547f15a54aff180fad95647f7e3d",
+  "mods": 61,
+  "folders": {
+    "APPS": 5,
+    "CONFIG": 4,
+    "GUIDES": 10,
+    "LOGS": 0,
+    "LUTS": 30,
+    "MENU": 10,
+    "NES": 1,
+    "TOOLS": 1
+  },
+  "media_unchanged": 45,
+  "root": [
+    "DCIM",
+    "EG1630XX.BIN",
+    "MODS",
+    "NIKON",
+    "NIKON001.DSC",
+    "System Volume Information",
+    "XPVIEW",
+    "Z50PLAY"
+  ],
+  "camera": false
+}

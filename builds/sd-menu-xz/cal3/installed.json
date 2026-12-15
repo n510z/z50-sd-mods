@@ -1,0 +1,24 @@
+{
+ "backup": "cal3/previous-20261216-190218",
+ "unchanged": 274,
+ "updated": [
+  "CALVID.NKA",
+  "ZC01.D4P",
+  "ZC02.D4P",
+  "ZC03.D4P",
+  "ZC04.D4P",
+  "ZC05.D4P",
+  "ZC06.D4P",
+  "ZC07.D4P",
+  "ZC09.D4P",
+  "ZC10.D4P",
+  "ZC11.D4P",
+  "ZC12.D4P",
+  "ZC13.D4P",
+  "ZC14.D4P",
+  "ZC15.D4P",
+  "ZC16.D4P",
+  "ZC17.D4P"
+ ],
+ "firmware": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55"
+}

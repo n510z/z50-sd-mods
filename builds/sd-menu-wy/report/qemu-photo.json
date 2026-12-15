@@ -1,0 +1,32 @@
+{
+  "mode": "photo",
+  "case": "photo",
+  "sha256": "c8818b6ad1ad420c6424dd29e05810547063c6b3c96e2eeb9640d5b31283d6cf",
+  "files": 47,
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 0,
+    "movie_switch": false,
+    "setting_158e": 0,
+    "capture_mode": 2
+  },
+  "initial": {},
+  "before_injection": {},
+  "root": [
+    "SD PICTURE CONTROL",
+    "LOG VIEW ASSIST",
+    "LIVE GUIDES",
+    "MY LUTS"
+  ],
+  "frame": [],
+  "after": {
+    "ptr": "0xc2b8c980",
+    "work": 0,
+    "effect": 0,
+    "name": "",
+    "attempt": 1,
+    "gen": 4,
+    "scan": 0
+  },
+  "menu_passed": true
+}

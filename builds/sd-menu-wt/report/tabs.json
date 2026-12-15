@@ -1,0 +1,18 @@
+{
+  "sha256": "966dd31db7cf4d93863477cdb3da2c784aa1e258298e9b797de8f08ed2a4d393",
+  "model": "Unicorn. Mock RTOS, LCD, menu object, SD, keys. ARM code for all rendering.",
+  "switches": 11,
+  "menu_returns": 2,
+  "grid_pixels": 3046,
+  "spiral_pixels": [
+    3364,
+    3364,
+    3364,
+    3364
+  ],
+  "mirror_exact": true,
+  "passed": true,
+  "unchanged_live_planes": true,
+  "retained_osd": true,
+  "bad_grid_rejected": true
+}

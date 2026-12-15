@@ -1,0 +1,38 @@
+{
+  "unique": 102,
+  "original_camera": [
+    {
+      "call": 1,
+      "slot": 0,
+      "source": "original",
+      "frame": 1,
+      "lower_exact": 10,
+      "lower_mae": 0.0
+    },
+    {
+      "call": 4,
+      "slot": 2,
+      "source": "original",
+      "frame": 3,
+      "lower_exact": 0,
+      "lower_mae": 128.1
+    },
+    {
+      "call": 8,
+      "slot": 6,
+      "source": "original",
+      "frame": 7,
+      "lower_exact": 0,
+      "lower_mae": 128.7
+    },
+    {
+      "call": 12,
+      "slot": 0,
+      "source": "original",
+      "frame": 11,
+      "lower_exact": 0,
+      "lower_mae": 129.8
+    }
+  ],
+  "companion_camera_tested": false
+}

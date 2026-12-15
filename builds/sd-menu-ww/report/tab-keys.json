@@ -1,0 +1,37 @@
+{
+  "sha256": "cff102e6b607ea5cd91c72b01c0b6c9a5c0230f113c7b9871e6f73772009f154",
+  "model": "Unicorn: real sd_menu_event, tabs_open and sd_menu on the WV image; mock RTOS, OSD, keys; Nikon tab handler 0x103844a4 stubbed as \"nikon\". Not physical navigation.",
+  "cases": [
+    {
+      "entry": "top",
+      "leave": "up",
+      "leaked_key": "0x247",
+      "verdict": "nikon",
+      "next_press": "sd"
+    },
+    {
+      "entry": "top",
+      "leave": "down",
+      "leaked_key": "0x248",
+      "verdict": "swallow",
+      "next_press": "nikon"
+    },
+    {
+      "entry": "bottom",
+      "leave": "up",
+      "leaked_key": "0x247",
+      "verdict": "swallow",
+      "next_press": "nikon"
+    },
+    {
+      "entry": "bottom",
+      "leave": "down",
+      "leaked_key": "0x248",
+      "verdict": "nikon",
+      "next_press": "sd"
+    }
+  ],
+  "stale_verdict_ignored": true,
+  "left_menu_no_verdict": true,
+  "passed": true
+}

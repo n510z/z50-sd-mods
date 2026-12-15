@@ -1,0 +1,14 @@
+{
+  "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+  "sun": "1a319d016f32ae1db63a8b9451e99fcc97c6571c00fee3b0068bb77c0a65184f",
+  "ice": "a7a91f99ae80da05f8e1cc4498f28781a66138eff55f972cf03e120025eef176",
+  "recovered": [
+    "lcd",
+    "scan",
+    "closing",
+    "stale handle",
+    "list fallback",
+    "switch",
+    "other tile"
+  ]
+}

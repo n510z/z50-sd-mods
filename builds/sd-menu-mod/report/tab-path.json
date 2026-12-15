@@ -1,0 +1,230 @@
+{
+  "sha256": "f67f3df7cca4dfe6f9b03d987b2a5011da8fa05d186e674fd372fb66c82d1d11",
+  "actions": [
+    {
+      "key": "menu",
+      "queued_pair": 0,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "left",
+      "queued_pair": 1,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "left",
+      "queued_pair": 2,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "up",
+      "queued_pair": 3,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "right",
+      "queued_pair": 4,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "ok",
+      "queued_pair": 5,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "ok",
+      "queued_pair": 6,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "down",
+      "queued_pair": 7,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "ok",
+      "queued_pair": 8,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "down",
+      "queued_pair": 9,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "ok",
+      "queued_pair": 10,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "down",
+      "queued_pair": 11,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "ok",
+      "queued_pair": 12,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "down",
+      "queued_pair": 13,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "ok",
+      "queued_pair": 14,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "left",
+      "queued_pair": 15,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "right",
+      "queued_pair": 16,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "menu",
+      "queued_pair": 17,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "left",
+      "queued_pair": 18,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "menu",
+      "queued_pair": 19,
+      "transport": "EXMCU",
+      "ack": true
+    },
+    {
+      "key": "menu",
+      "queued_pair": 20,
+      "transport": "EXMCU",
+      "ack": true
+    }
+  ],
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 24
+  },
+  "checks": [
+    [
+      "enabled",
+      "GOLD.GDE",
+      9,
+      0,
+      "0x314e5552",
+      "0x0"
+    ],
+    [
+      "repeat",
+      "GOLD.GDE",
+      9,
+      0,
+      "0x314e5552",
+      "0x0"
+    ],
+    [
+      "thirds",
+      "THIRDS.GDE",
+      9,
+      0,
+      "0x314e5552",
+      "0x0"
+    ],
+    [
+      "frame",
+      "FRAME.GDE",
+      9,
+      0,
+      "0x314e5552",
+      "0x0"
+    ],
+    [
+      "off",
+      "FRAME.GDE",
+      0,
+      0,
+      "0x314e5552",
+      "0x0"
+    ],
+    [
+      "gold-again",
+      "GOLD.GDE",
+      9,
+      0,
+      "0x314e5552",
+      "0x0"
+    ],
+    [
+      "back",
+      "GOLD.GDE",
+      9,
+      0,
+      "0x314e5552",
+      "0x0"
+    ],
+    [
+      "reenter",
+      "GOLD.GDE",
+      9,
+      0,
+      "0x314e5552",
+      "0x0"
+    ],
+    [
+      "close",
+      "GOLD.GDE",
+      9,
+      1,
+      "0x0",
+      "0x0"
+    ],
+    [
+      "second-open",
+      "GOLD.GDE",
+      9,
+      1,
+      "0x314e5552",
+      "0x0"
+    ],
+    [
+      "live",
+      "GOLD.GDE",
+      9,
+      1,
+      "0x0",
+      "0x0"
+    ]
+  ],
+  "guide_task": true,
+  "passed": true
+}

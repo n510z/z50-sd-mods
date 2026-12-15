@@ -1,0 +1,124 @@
+{
+  "source_sha256": "96947f380e678103cd72a81688df9f5f619a87ea8a877a97df17da63875ae7ac",
+  "sha256": "4eec7ea7328a8b99cad73df8a69792a52f211c5e129747ca86c9ff737a655946",
+  "bytes": 31445002,
+  "crc_residue": 0,
+  "camera_verified": false,
+  "symbols": {
+    "sd_menu": 300006413,
+    "sd_rate": 300004209,
+    "sd_tone": 300004301,
+    "sd_display": 300004653,
+    "sd_read_menu": 299997137,
+    "sd_apply": 300000777,
+    "sd_picture": 300004133,
+    "sd_rgb16": 299997077,
+    "sd_live": 300003733,
+    "sd_pc_i": 300003973,
+    "sd_live_keys": 299998701,
+    "sd_tile_ok": 300004021,
+    "sd_mount": 300004709,
+    "sd_invoke": 300004673,
+    "sd_video": 300005821,
+    "sd_photo": 300005877,
+    "sd_setup": 300005933,
+    "sd_pc_page": 300005989,
+    "sd_grid_tick": 300000269,
+    "sd_menu_event": 300006333,
+    "sd_frame_page": 300006045
+  },
+  "edits": [
+    {
+      "address": "0x11e179c8",
+      "before": "fff70eff",
+      "after": "04f020f9"
+    },
+    {
+      "address": "0x11e17d40",
+      "before": "417070733a20534e414b452e4e4b4100",
+      "after": "5344204d454e55000000000000000000"
+    },
+    {
+      "address": "0x1038449a",
+      "before": "2de9f041044699f0f8fd",
+      "after": "dff804f000bfbdbbe111"
+    },
+    {
+      "address": "0x103543c4",
+      "before": "dff800f0816ae111",
+      "after": "dff800f071b3e111"
+    },
+    {
+      "address": "0x100e271e",
+      "before": "70b50c00054638d02368",
+      "after": "dff804f000bfcdb3e111"
+    },
+    {
+      "address": "0x1024b1aa",
+      "before": "e06902f140031df0d7f8",
+      "after": "dff804f000bf2db5e111"
+    },
+    {
+      "address": "0x11d3f1c8",
+      "before": "152b3810",
+      "after": "85b2e111"
+    },
+    {
+      "address": "0x11117238",
+      "before": "25723910",
+      "after": "b5b2e111"
+    },
+    {
+      "address": "0x1067d8b4",
+      "before": "857de111",
+      "after": "9dbae111"
+    },
+    {
+      "address": "0x1067d878",
+      "before": "c9b64210",
+      "after": "bdb9e111"
+    },
+    {
+      "address": "0x1067cb30",
+      "before": "17e44310",
+      "after": "f5b9e111"
+    },
+    {
+      "address": "0x1067e818",
+      "before": "a7e34610",
+      "after": "2dbae111"
+    },
+    {
+      "address": "0x1067db70",
+      "before": "23d44210",
+      "after": "65bae111"
+    },
+    {
+      "address": "0x11e17978",
+      "before": "11485a465946b847",
+      "after": "384603f0e1fd00bf"
+    }
+  ],
+  "card": {
+    "ARCTIC.Z3D": "bde73f7fcc9839f5d36b8af53a4f84354baaec60190ad9948241ecdd4a219969",
+    "CINE.NKC": "18ed7d21317dd7030def9e5678a3d39fb01b1811c5a1c83730439dea1e648f26",
+    "DENDY.NKA": "7b4d714ff7bfe479215209410bbb896e0689e30aa882cfebce00b952d149d7c8",
+    "FRAME.GDE": "07ea5b505d0479be3d36cb736aa94428afaf3aada15ffa58835a7bf40f45193e",
+    "GOLD.GDE": "83b738073af4c178554cb94e06af74f73ac61664446ea85d950fba796b480033",
+    "LEVEL.NKA": "35f20f782769a77d0cfb05fa7e134676e1c6dfed3c0e9105ee61f1329967a50f",
+    "LOG10.NKC": "a48643181a2a068cd277cdc2c14c66d61ac5d6045924416b12163a6f97bdcb50",
+    "LOG12.NKC": "c0d6a1bff3454d92efd082cf0d4045dfdd2775c72a8a77ef56f4d68e8829e548",
+    "MOD01.Z50": "f08fd57ed7d7519ac9de2c0a4d8091da357824b9f45afd1803d22d3354563694",
+    "MOD02.Z50": "ca4c4489a291230306f1a728aee79efdf129959c7da4e33c92954c46c42843cf",
+    "MOD03.Z50": "4800046aa8501f1c92352c8e8c9244697fb7490f144737d93b57f1ea3be59eea",
+    "MOD04.Z50": "3885cccf171e71972345be9b67477222c6476408154bdb762b996c747b853b48",
+    "MOD05.Z50": "31dd3ce3e026e603bc4b5153dddf74893dc992c67ae0959f00d043756cc5971a",
+    "MOD06.Z50": "95844e2732b56833c1275d0ec41454e44987aad8af7efd61a2b87ae1f01e5e5d",
+    "MOD07.Z50": "af640bbb360a66d98ab22dba1e9950b12c22aa50c321a09e0b03ef1a433f7302",
+    "MOD09.Z50": "3acf600ba71718ed85c49ab4ff83ecdeade2d78dd78ab185e03fc150c761273c",
+    "SCROLL.NES": "3a7b4ae3bde43ef50a24875b7919f1806f5689190cc1c0b2e9338340a5348e57",
+    "SUNSET.Z3D": "f078c900d26633fc88042274d39176cf13ae385ddeae35f32c5d6bd1859152db",
+    "THIRDS.GDE": "c1e3cb0e2925d79e3ca6dc7341d5663d9f8c2d35abdd4ffa8fee862205ef51cd",
+    "WARM.NKC": "570010e8730b408653b382a4151929e45ec64189896f378556da364a551233e4"
+  }
+}

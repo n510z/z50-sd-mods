@@ -1,0 +1,51 @@
+{
+  "mode": "movie",
+  "case": "saved",
+  "sha256": "c8818b6ad1ad420c6424dd29e05810547063c6b3c96e2eeb9640d5b31283d6cf",
+  "files": 47,
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 2
+  },
+  "initial": {
+    "ptr": "0xc2b7bb30",
+    "work": 2,
+    "effect": 24,
+    "name": "EMBER.Z3D",
+    "attempt": 1,
+    "gen": 4,
+    "scan": 0
+  },
+  "before_injection": {
+    "ptr": "0xc2b7bb30",
+    "work": 2,
+    "effect": 24,
+    "name": "EMBER.Z3D",
+    "attempt": 1,
+    "gen": 4,
+    "scan": 0
+  },
+  "root": [
+    "VIDEO PROFILES",
+    "SD PICTURE CONTROL",
+    "LOG VIEW ASSIST",
+    "MY LUTS"
+  ],
+  "frame": [
+    "OG 3840x2560 25p",
+    "OG 3216x2160 30p"
+  ],
+  "after": {
+    "ptr": "0xc2b7bb30",
+    "work": 2,
+    "effect": 24,
+    "name": "EMBER.Z3D",
+    "attempt": 1,
+    "gen": 4,
+    "scan": 0
+  },
+  "menu_passed": true
+}

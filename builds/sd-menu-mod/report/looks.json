@@ -1,0 +1,35 @@
+{
+  "sha256": "dedcd892655e18783bef27857ca6c46e13f5735b913794867a3d0c5ad1dd56c0",
+  "model": "ARM Unicorn, mocked OS and SD, 16-bit RGB input",
+  "look": {
+    "IRVIBES": {
+      "points": 2305,
+      "max_error": 1,
+      "mean_error": 0.13506869125090384,
+      "neutral_ramp_monotonic": true,
+      "same_in_both_modes": true
+    },
+    "NORDIC": {
+      "points": 2305,
+      "max_error": 1,
+      "mean_error": 0.16630513376717282,
+      "neutral_ramp_monotonic": true,
+      "same_in_both_modes": true
+    },
+    "EMBER": {
+      "points": 2305,
+      "max_error": 1,
+      "mean_error": 0.14822848879248013,
+      "neutral_ramp_monotonic": true,
+      "same_in_both_modes": true
+    },
+    "SILVER": {
+      "points": 2305,
+      "max_error": 1,
+      "mean_error": 0.1596529284164859,
+      "neutral_ramp_monotonic": true,
+      "same_in_both_modes": true
+    }
+  },
+  "passed": true
+}

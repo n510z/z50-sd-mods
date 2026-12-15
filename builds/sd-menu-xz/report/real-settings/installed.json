@@ -1,0 +1,122 @@
+{
+  "app": "12a79da01cc2cf7447362a416bc0f448353fa150182e3fc073c7b004ce947e97",
+  "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+  "start": {
+    "name": "LUT07.Z3D",
+    "slot": 3,
+    "direct": 1,
+    "epoch": 2,
+    "effect": 88,
+    "blocked": 0,
+    "generation": 24,
+    "attempt": 1
+  },
+  "end": {
+    "name": "LUT07.Z3D",
+    "slot": 4,
+    "direct": 1,
+    "epoch": 21,
+    "effect": 96,
+    "blocked": 0,
+    "generation": 24,
+    "attempt": 1
+  },
+  "display": [
+    "18 SHOTS / JPEG",
+    "DONE 18"
+  ],
+  "log": "XZ / DIAG 2 / PHOTO / 100NZ_50 / MENU = STOP\r\nSTART LUT07.Z3D\r\nDSC_0126.JPG  OFF  DISABLE 3D LUT\r\nDSC_0127.JPG  SUNSET.Z3D  SUNSET\r\nDSC_0128.JPG  ARCTIC.Z3D  ARCTIC\r\nDSC_0129.JPG  LOG10.NKC  LOG 10\r\nDSC_0130.JPG  LOG12.NKC  LOG 12\r\nDSC_0131.JPG  CINE.NKC  CINE\r\nDSC_0132.JPG  WARM.NKC  WARM\r\nDSC_0133.JPG  IRVIBES.Z3D  INFRARED VIBES\r\nDSC_0134.JPG  NORDIC.Z3D  NORDIC PORTRAIT\r\nDSC_0135.JPG  EMBER.Z3D  AMBER DUSK\r\nDSC_0136.JPG  SILVER.Z3D  SILVER MONO\r\nDSC_0137.JPG  LUT01.Z3D  SEA GLASS\r\nDSC_0138.JPG  LUT02.Z3D  AEROCHROME\r\nDSC_0139.JPG  LUT03.Z3D  LOMO PURPLE\r\nDSC_0140.JPG  LUT04.Z3D  CINESTILL 800T\r\nDSC_0141.JPG  LUT05.Z3D  PORTRA 400\r\nDSC_0142.JPG  LUT06.Z3D  KODAK 2383\r\nDSC_0143.JPG  LUT07.Z3D  ALEXA 709\r\nSTEP ALEXA 709\r\nDONE 18\r\nRESTORED LUT07.Z3D\r\n",
+  "shots": [
+    [
+      "OFF",
+      64,
+      "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491"
+    ],
+    [
+      "SUNSET.Z3D",
+      88,
+      "eb25dfef4c86eb4cf0a6994bb0d07162e28dbff3a7193eba3d97a666e68a8e81"
+    ],
+    [
+      "ARCTIC.Z3D",
+      96,
+      "a04f4b07ec73721a1b9928bb5acb8f0f920d69cf6e6652ecb06673399a4d552e"
+    ],
+    [
+      "OFF",
+      69,
+      "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491"
+    ],
+    [
+      "OFF",
+      70,
+      "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491"
+    ],
+    [
+      "OFF",
+      65,
+      "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491"
+    ],
+    [
+      "OFF",
+      66,
+      "7ce0e3714b46fa6166eed8245735e63baacfd10c24d79e717e629950befa9491"
+    ],
+    [
+      "IRVIBES.Z3D",
+      88,
+      "54377e19766e5e29abb6e22d59ca3517d2e21a564a64bba034648005231dcabc"
+    ],
+    [
+      "NORDIC.Z3D",
+      96,
+      "3e1b173ad60bb155f61b92e88600c03c7ad7d79220ed8f6684409c5e9fa8990d"
+    ],
+    [
+      "EMBER.Z3D",
+      88,
+      "f9e97d907df55910d785e3e2c54d950793aefa7561e20943ce0ffef96dbd3c17"
+    ],
+    [
+      "SILVER.Z3D",
+      96,
+      "07cc95f48bb5cb30ec9fe0c3e9ede2f9d9eb07eddbaa235c72d4632413b92fdf"
+    ],
+    [
+      "LUT01.Z3D",
+      88,
+      "4806c1238c534f9a8234f1e7bb788f4bb4ef44d7d28f247c4aceeac4b7896eed"
+    ],
+    [
+      "LUT02.Z3D",
+      96,
+      "bc2afd3947e060ab398fb699e14154f430aa63399b487379dba972ec2fe7ef26"
+    ],
+    [
+      "LUT03.Z3D",
+      88,
+      "4cc5e7a28f63bbc7ea105f39206ae9d50f68e0834105cafe38b5614751afadeb"
+    ],
+    [
+      "LUT04.Z3D",
+      96,
+      "ad5c1428197f129935901b2b05ffcbf6129245273a307de81107ac1b8d139187"
+    ],
+    [
+      "LUT05.Z3D",
+      88,
+      "9e01c367e9980088b5a42c0977619ca56c85310a1df3e38a7922bb29e827b408"
+    ],
+    [
+      "LUT06.Z3D",
+      96,
+      "42eaf994d9e74b18297ce3c65e5a05baa24688e0b5c25b3540a078995a4bfff2"
+    ],
+    [
+      "LUT07.Z3D",
+      88,
+      "fdeefb0819b7ddc65fd1ec20b2404211d114cb21eabeccc06203a6eeafd958ff"
+    ]
+  ],
+  "physical_capture": false
+}

@@ -1,0 +1,314 @@
+{
+  "before": {
+    "0xd1f0": 0,
+    "0xd1a2": 0,
+    "0xd1a6": 1,
+    "0xd0a0": 1,
+    "0xd0a7": 0,
+    "0x5001": 100
+  },
+  "initial": {
+    "version": "XA",
+    "movie": true,
+    "pages": {
+      "0": [
+        8193,
+        826366042,
+        1,
+        1,
+        161814616
+      ],
+      "1": [
+        8193,
+        0,
+        13,
+        0,
+        105
+      ],
+      "2": [
+        8193,
+        4605519,
+        1512981321,
+        17459,
+        8
+      ],
+      "3": [
+        8193,
+        2097130,
+        13,
+        0,
+        2
+      ],
+      "4": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5": [
+        8193,
+        2952960155,
+        1498932903,
+        2952960155,
+        1498932903
+      ],
+      "6": [
+        8193,
+        187,
+        58,
+        190,
+        189
+      ],
+      "7": [
+        8193,
+        188,
+        54,
+        189,
+        187
+      ]
+    },
+    "effect": 0,
+    "epoch": 13,
+    "last_live_effect": 0,
+    "trial": false,
+    "direct": true,
+    "blocked": false,
+    "scan": false,
+    "lcd": true,
+    "rec": false,
+    "saved_name": "OFF",
+    "generation": 8,
+    "imp0": {
+      "seen": "0x1fffea",
+      "epoch": 13,
+      "mask": "0x0",
+      "busy": false,
+      "handle": true,
+      "applied": 0
+    },
+    "bank0": {
+      "computed_vs_stock": 187,
+      "readback_vs_stock": 58,
+      "readback_vs_computed": 190,
+      "nonzero": 189
+    },
+    "imp1": {
+      "seen": "0x0",
+      "epoch": 0,
+      "mask": "0x0",
+      "busy": false,
+      "handle": false,
+      "applied": 0
+    },
+    "bank1": {
+      "computed_vs_stock": 188,
+      "readback_vs_stock": 54,
+      "readback_vs_computed": 189,
+      "nonzero": 187
+    }
+  },
+  "live0": {
+    "version": "XA",
+    "movie": true,
+    "pages": {
+      "0": [
+        8193,
+        826366042,
+        1,
+        1,
+        161814616
+      ],
+      "1": [
+        8193,
+        0,
+        13,
+        0,
+        105
+      ],
+      "2": [
+        8193,
+        4605519,
+        1512981321,
+        17459,
+        8
+      ],
+      "3": [
+        8193,
+        2097130,
+        13,
+        0,
+        2
+      ],
+      "4": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5": [
+        8193,
+        2952960155,
+        1498932903,
+        2952960155,
+        1498932903
+      ],
+      "6": [
+        8193,
+        187,
+        58,
+        190,
+        189
+      ],
+      "7": [
+        8193,
+        188,
+        54,
+        189,
+        187
+      ]
+    },
+    "effect": 0,
+    "epoch": 13,
+    "last_live_effect": 0,
+    "trial": false,
+    "direct": true,
+    "blocked": false,
+    "scan": false,
+    "lcd": true,
+    "rec": false,
+    "saved_name": "OFF",
+    "generation": 8,
+    "imp0": {
+      "seen": "0x1fffea",
+      "epoch": 13,
+      "mask": "0x0",
+      "busy": false,
+      "handle": true,
+      "applied": 0
+    },
+    "bank0": {
+      "computed_vs_stock": 187,
+      "readback_vs_stock": 58,
+      "readback_vs_computed": 190,
+      "nonzero": 189
+    },
+    "imp1": {
+      "seen": "0x0",
+      "epoch": 0,
+      "mask": "0x0",
+      "busy": false,
+      "handle": false,
+      "applied": 0
+    },
+    "bank1": {
+      "computed_vs_stock": 188,
+      "readback_vs_stock": 54,
+      "readback_vs_computed": 189,
+      "nonzero": 187
+    }
+  },
+  "live1": {
+    "version": "XA",
+    "movie": true,
+    "pages": {
+      "0": [
+        8193,
+        826366042,
+        1,
+        1,
+        161814616
+      ],
+      "1": [
+        8193,
+        0,
+        13,
+        0,
+        105
+      ],
+      "2": [
+        8193,
+        4605519,
+        1512981321,
+        17459,
+        8
+      ],
+      "3": [
+        8193,
+        2097130,
+        13,
+        0,
+        2
+      ],
+      "4": [
+        8193,
+        0,
+        0,
+        0,
+        0
+      ],
+      "5": [
+        8193,
+        2952960155,
+        1498932903,
+        2952960155,
+        1498932903
+      ],
+      "6": [
+        8193,
+        187,
+        58,
+        190,
+        189
+      ],
+      "7": [
+        8193,
+        188,
+        54,
+        189,
+        187
+      ]
+    },
+    "effect": 0,
+    "epoch": 13,
+    "last_live_effect": 0,
+    "trial": false,
+    "direct": true,
+    "blocked": false,
+    "scan": false,
+    "lcd": true,
+    "rec": false,
+    "saved_name": "OFF",
+    "generation": 8,
+    "imp0": {
+      "seen": "0x1fffea",
+      "epoch": 13,
+      "mask": "0x0",
+      "busy": false,
+      "handle": true,
+      "applied": 0
+    },
+    "bank0": {
+      "computed_vs_stock": 187,
+      "readback_vs_stock": 58,
+      "readback_vs_computed": 190,
+      "nonzero": 189
+    },
+    "imp1": {
+      "seen": "0x0",
+      "epoch": 0,
+      "mask": "0x0",
+      "busy": false,
+      "handle": false,
+      "applied": 0
+    },
+    "bank1": {
+      "computed_vs_stock": 188,
+      "readback_vs_stock": 54,
+      "readback_vs_computed": 189,
+      "nonzero": 187
+    }
+  },
+  "end": "0x2001"
+}

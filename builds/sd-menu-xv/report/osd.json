@@ -1,0 +1,97 @@
+{
+  "sha256": "21ed5c0da109b8f96146d16ab36eb1ff5f60cabb2d42b1a45ae682f724034372",
+  "physical": false,
+  "pairs": [
+    "0xecca7000",
+    "0xecee7000",
+    "0xed127000"
+  ],
+  "cleared_before_submit": true,
+  "without_periodic_redraw": {
+    "XV": {
+      "XV 2160 30P": {
+        "matches": 12,
+        "submissions": 12,
+        "hash": "74077888f793579abe153935364356709d984a0bcd915e646ac7c3ee4071c9cb"
+      },
+      "OG 2560 25P": {
+        "matches": 12,
+        "submissions": 12,
+        "hash": "d1a7f6cf55595a9afdfee5a80751081d8fd1305f20b473c4c04d42dc3dea21db"
+      },
+      "4K 4096 25P": {
+        "matches": 12,
+        "submissions": 12,
+        "hash": "3cd8f2aa39e76d268513cc6636aeee031a6d4b5d7cb006568caaf4ba2ca14098"
+      }
+    },
+    "post_submit_clear": {
+      "XV 2160 30P32": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "XV 2160 30P70": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      "OG 2560 25P32": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "OG 2560 25P70": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      "4K 4096 25P32": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        2
+      ],
+      "4K 4096 25P70": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        4
+      ]
+    }
+  }
+}

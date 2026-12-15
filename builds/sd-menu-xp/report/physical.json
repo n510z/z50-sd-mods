@@ -1,0 +1,74 @@
+{
+  "samples": [
+    {
+      "call": 1,
+      "slot": 0,
+      "source": "original",
+      "frame": 1,
+      "lower_exact": 10,
+      "lower_mae": 0.0
+    },
+    {
+      "call": 4,
+      "slot": 2,
+      "source": "original",
+      "frame": 3,
+      "lower_exact": 0,
+      "lower_mae": 128.1
+    },
+    {
+      "call": 8,
+      "slot": 6,
+      "source": "original",
+      "frame": 7,
+      "lower_exact": 0,
+      "lower_mae": 128.7
+    },
+    {
+      "call": 12,
+      "slot": 0,
+      "source": "original",
+      "frame": 11,
+      "lower_exact": 0,
+      "lower_mae": 129.8
+    }
+  ],
+  "clips": {
+    "DSC_0068": {
+      "frames": 51,
+      "duration": 2.04,
+      "fps": "25/1",
+      "bytes": 35861743,
+      "geometry": [
+        3840,
+        2560
+      ],
+      "avcc": "01640033ffe1001b67640033ad00d200f00141a6e0202028000003000800000301942001000468ce1f2c",
+      "alt": "E:\\Z50PLAY\\3CAF8C06.MOV",
+      "header_matches": true,
+      "alt_same_as_reference": true
+    },
+    "DSC_0071": {
+      "frames": 1950,
+      "duration": 65.065,
+      "fps": "30000/1001",
+      "bytes": 995684635,
+      "geometry": [
+        3216,
+        2160
+      ],
+      "avcc": "01640033ffe1001967640033ad00d200c9010fa6e020202800001f48000753042001000468ce1f2c"
+    },
+    "DSC_0072": {
+      "frames": 30,
+      "duration": 1.001,
+      "fps": "30000/1001",
+      "bytes": 19008353,
+      "geometry": [
+        3216,
+        2160
+      ],
+      "avcc": "01640033ffe1001967640033ad00d200c9010fa6e020202800001f48000753042001000468ce1f2c"
+    }
+  }
+}

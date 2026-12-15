@@ -1,0 +1,29 @@
+{
+  "sha256": "73a948df96f7577aed18de37d8c53d53bfe6cd6c17c55e181c86d8d30ee5bea6",
+  "pairs": [
+    [
+      "0xf1c5ac00",
+      "0xf1d88000"
+    ],
+    [
+      "0xf1e1ec00",
+      "0xf1f4c000"
+    ],
+    [
+      "0xf1fe2c00",
+      "0xf2110000"
+    ],
+    [
+      "0xf21a6c00",
+      "0xf22d4000"
+    ]
+  ],
+  "fixture": "ARM Unicorn, real LCD register values, synthetic gradient, stubbed OS and Nikon tasks",
+  "route": "SD Live",
+  "bad_frames_rejected": true,
+  "preview": "ARCTIC",
+  "compare": "ORIGINAL",
+  "confirmed": true,
+  "source_unchanged": true,
+  "passed": true
+}

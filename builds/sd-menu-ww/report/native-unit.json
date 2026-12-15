@@ -1,0 +1,42 @@
+{
+  "sha256": "cff102e6b607ea5cd91c72b01c0b6c9a5c0230f113c7b9871e6f73772009f154",
+  "method": "Unicorn with mocked original initializers, label setter, RTOS and NKA task scheduling",
+  "roots": {
+    "0x1067d878": [
+      "SD ADD-ONS",
+      "VIDEO PROFILES",
+      "SD PICTURE CONTROL",
+      "APPS",
+      "GAMES",
+      "THEMES",
+      "RGB TEST",
+      "LIVE GUIDES"
+    ],
+    "0x1067cb30": [
+      "SD ADD-ONS",
+      "SD PICTURE CONTROL",
+      "APPS",
+      "GAMES",
+      "THEMES",
+      "PHOTO TOOLS",
+      "RGB TEST",
+      "LIVE GUIDES"
+    ],
+    "0x1067e818": [
+      "SD ADD-ONS",
+      "APPS",
+      "GAMES",
+      "LIVE GUIDES"
+    ],
+    "0x1067db70": [
+      "SD PICTURE CONTROL"
+    ],
+    "0x1067d8b4": [
+      "OG 25P - 144 / 120",
+      "OG 30P - 150 / 126",
+      "UHD 25P",
+      "UHD 30P"
+    ]
+  },
+  "passed": true
+}

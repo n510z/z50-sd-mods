@@ -1,0 +1,71 @@
+[
+  {
+    "label": "normal",
+    "jobs": 1,
+    "boot": true,
+    "tile": 0,
+    "after_tile": true,
+    "menu": [
+      "VIDEO PROFILES",
+      "SD PICTURE CONTROL",
+      "LOG VIEW ASSIST",
+      "MY LUTS"
+    ],
+    "after_menu": true
+  },
+  {
+    "label": "cold_WU",
+    "jobs": 1,
+    "boot": true,
+    "tile": 0,
+    "after_tile": true,
+    "menu": [
+      "VIDEO PROFILES",
+      "SD PICTURE CONTROL",
+      "LOG VIEW ASSIST",
+      "MY LUTS"
+    ],
+    "after_menu": true
+  },
+  {
+    "label": "delayed_movie",
+    "jobs": 0,
+    "boot": false,
+    "tile": 0,
+    "after_tile": true,
+    "menu": [
+      "VIDEO PROFILES",
+      "SD PICTURE CONTROL",
+      "LOG VIEW ASSIST",
+      "MY LUTS"
+    ],
+    "after_menu": true
+  },
+  {
+    "label": "stale_tag",
+    "jobs": 0,
+    "boot": false,
+    "tile": 77,
+    "after_tile": false,
+    "menu": [],
+    "after_menu": false
+  },
+  {
+    "label": "ambiguous_L",
+    "jobs": 0,
+    "boot": false,
+    "tile": 77,
+    "after_tile": false,
+    "menu": [],
+    "after_menu": false
+  },
+  {
+    "label": "loader_run",
+    "jobs": 0,
+    "boot": false,
+    "tile": 77,
+    "after_tile": false,
+    "menu": [],
+    "after_menu": false
+  }
+]

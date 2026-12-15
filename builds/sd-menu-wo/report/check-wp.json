@@ -1,0 +1,23 @@
+{
+  "sha256": "c3c1d812002f393b64ae4bb330c3fdeb4ef589f03d55d7a5dc9afe9826ffbb2d",
+  "source": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+  "archive_sha256": "13c1a4ab46de3b1f38cf6eec83fb210a2cd7cc19c3ec7674a35de1b41022858f",
+  "reports": [
+    "native-photo",
+    "native-movie",
+    "native-unit",
+    "modules",
+    "tabs",
+    "live-tests",
+    "assist",
+    "cube-tests",
+    "looks",
+    "looks/tests"
+  ],
+  "entries": 31,
+  "unchanged_s156_windows": 18,
+  "boot_checkpoint": true,
+  "unknown_after_start_gate": 20,
+  "physical_camera_tested": false,
+  "full_3d_lut_in_encoder": false
+}

@@ -1,0 +1,9 @@
+import capstone,sys,struct
+from pathlib import Path
+b=Path('wx/EG1630WX.BIN' if sys.argv[1]=='x' else '../../mv10/apps/out/usbw/EG1630WO.BIN').read_bytes()
+cs=capstone.Cs(capstone.CS_ARCH_ARM,capstone.CS_MODE_THUMB)
+cs.skipdata=True
+for a in sys.argv[2:]:
+ s,n=map(lambda x:int(x,16),a.split(':'))
+ for i in cs.disasm(b[s-0x10020000:s-0x10020000+n],s):
+  print('%08x %s %s'%(i.address,i.mnemonic,i.op_str),(' -> %08x'%struct.unpack_from('<I',b,((i.address+4)&~3)-0x10020000+int(i.op_str.split('#')[-1][:-1],0))[0]) if '[pc, #' in i.op_str else '')

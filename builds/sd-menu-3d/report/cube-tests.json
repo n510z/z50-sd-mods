@@ -1,0 +1,19 @@
+{
+  "sha256": "0e074a2aae9823aacdd635e9b26b249242340c01f1cfadcb2b768087566da1c2",
+  "model": "Unicorn, mocked OS/SD/LCD services",
+  "arm_block_bytes_per_pixel": 845.640625,
+  "blue_to_red_exact": true,
+  "identity65_max": 1,
+  "SUNSET": {
+    "points": 12014,
+    "max": 1,
+    "mean": 0.13367737639420676
+  },
+  "ARCTIC": {
+    "points": 12014,
+    "max": 1,
+    "mean": 0.1511292381110926
+  },
+  "groups": 7,
+  "passed": true
+}

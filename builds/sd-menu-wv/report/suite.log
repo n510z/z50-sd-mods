@@ -1,0 +1,37 @@
+=== pack_hue.py: exit 0 1s
+SILVER.Z3D 6.56 [156, 156, 156] [156, 156, 156]
+SUNSET.Z3D 6.43 [0, 255, 0] [0, 255, 0]
+LUT01.Z3D 2.93 [22, 252, 22] [17, 255, 23]
+=== direct4.py: exit 0 5s
+SILVER.Z3D 6.521 3.11
+SUNSET.Z3D 6.469 2.135
+LUT01.Z3D 2.901 1.878
+=== native_probe.py movie: exit 0 26s
+pages 1
+0 [{'label': 'SD ADD-ONS', 'callback': '0x11e1afed'}]
+pages 9
+=== native_probe.py photo: exit 0 24s
+1 [{'label': 'SD ADD-ONS', 'callback': '0x11e1afed'}]
+pages 9
+Z50_EXMCU_SELECTOR scheduled=1 relative_ms=1300 selector=photo key_word8=3 hypothesis=1
+=== test_native.py: exit 0 3s
+2 ['SD ADD-ONS', 'APPS', 'GAMES', 'LIVE GUIDES']
+3 ['SD PICTURE CONTROL']
+4 ['OG 25P - 144 / 120', 'OG 30P - 150 / 126', 'UHD 25P', 'UHD 30P']
+=== test_real_tile.py: exit 0 9s
+{'sha256': 'a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8', 'pairs': [['0xf1c5ac00', '0xf1d88000'], ['0xf1e1ec00', '0xf1f4c000'], ['0xf1fe2c00', '0xf2110000'], ['0xf21a6c00', '0xf22d4000']], 'fixture': 'ARM Unicorn, real LCD register values, synthetic gradient, stubbed OS and Niko
+=== test_hue.py: exit 0 14s
+{'sha256': 'a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8', 'model': 'WU ARM wrapper and Nikon upload function in Unicorn with modelled memory and services, BT.709 estimate. No physical video.', 'instances': [0, 1], 'rows_per_bank': 6, 'stock_restored': True, 'wrong_profile_reject
+=== test_library.py: exit 0 44s
+profiles {'movie': ['OG 25P - 144 / 120', 'OG 30P - 150 / 126', 'UHD 25P', 'UHD 30P', 'OG 25P - 132 / 104'], 'photo': [], 'rates_bps': (132000000, 104000000), 'disabled_persisted': True, 'rejected': ['SQUARE', 'stale OK']}
+movie {'native': ['SD PICTURE CONTROL', 'MY LUTS'], 'picker': ['< SEA GLASS                  >', '< SILVER MONO                >', '< SEA GLASS                  >'], 'entry': 'APPLV movie tile OK callback', 'cfg': 'A off, B on, torn B falls back to A', 'all_off_and_back': True, 'active_lut_released'
+photo {'native': ['SD PICTURE CONTROL', 'MY LUTS'], 'picker': ['< SEA GLASS                  >', '< SILVER MONO                >', '< SEA GLASS                  >'], 'entry': 'direct LIVE request', 'cfg': 'A off, B on, torn B falls back to A', 'all_off_and_back': True, 'active_lut_released': True, '
+=== test_live.py: exit 0 35s
+{'log10': True, 'log12': True, 'display_toggle': True, 'log_to_lut': True, 'torn_row_retried': True, 'off_cleared': True, 'sha256': 'a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8', 'model': 'Unicorn, C2.60 EG with OS, card and LCD fixtures', 'height': 404, 'stride': 768, 'width': 
+=== test_combined.py: exit 0 38s
+{'sha256': 'a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8', 'passed': True, 'method': 'WU ARM Unicorn. Simulated services, NV12, ISP upload. No camera recording.', 'late_mount': True, 'legacy_monitor_ignored': True, 'settings_shortcuts': True, 'source_unchanged': True, 'cancel_pre
+=== test_direct.py: exit 0 30s
+{'passed': True, 'sha256': 'a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8', 'profiles': {'IRVIBES': [9, 387, 380, 512], 'ARCTIC': [9, 390, 374, 506], 'NORDIC': [7, 377, 366, 486], 'EMBER': [9, 382, 376, 500], 'SUNSET': [9, 387, 368, 506], 'SILVER': [8, 383, 254, 0], 'LUT01': [9, 3
+=== test_direct.py --cost: exit 0 4s
+{'sha256': 'a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8', 'passed': True, 'order': ['full', 'empty', 'full'], 'instructions': {'DISABLE 3D LUT': [1354, 118, 1350], 'INFRARED VIBES': [44660, 118, 44662], 'ARCTIC': [44660, 118, 44662]}, 'method': 'Estimated Thumb instructions in e
+FAILED []

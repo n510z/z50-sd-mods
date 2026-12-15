@@ -1,0 +1,45 @@
+{
+  "sha256": "dedcd892655e18783bef27857ca6c46e13f5735b913794867a3d0c5ad1dd56c0",
+  "events": [
+    {
+      "key": "menu",
+      "queued_pair": 2,
+      "transport": "EXMCU"
+    },
+    {
+      "key": "left",
+      "queued_pair": 3,
+      "transport": "EXMCU"
+    },
+    {
+      "key": "left",
+      "queued_pair": 4,
+      "transport": "EXMCU"
+    },
+    {
+      "key": "left",
+      "queued_pair": 5,
+      "transport": "EXMCU"
+    },
+    {
+      "key": "up",
+      "queued_pair": 6,
+      "transport": "EXMCU"
+    },
+    {
+      "key": "ok",
+      "queued_pair": 7,
+      "transport": "EXMCU"
+    },
+    {
+      "key": "left",
+      "queued_pair": 8,
+      "transport": "EXMCU"
+    }
+  ],
+  "visible": true,
+  "guides": true,
+  "back": true,
+  "error_mask": 0,
+  "passed": true
+}

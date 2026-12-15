@@ -1,0 +1,19 @@
+{
+  "sha256": "cff102e6b607ea5cd91c72b01c0b6c9a5c0230f113c7b9871e6f73772009f154",
+  "model": "WU ARM wrapper and Nikon upload function in Unicorn with modelled memory and services, BT.709 estimate. No physical video.",
+  "instances": [
+    0,
+    1
+  ],
+  "rows_per_bank": 6,
+  "stock_restored": true,
+  "wrong_profile_rejected": true,
+  "other_slots_unchanged": true,
+  "missing_bank_skipped": true,
+  "model_green": [
+    255,
+    0,
+    55
+  ],
+  "passed": true
+}

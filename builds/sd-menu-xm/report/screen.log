@@ -1,0 +1,31 @@
+heap off
+denied (2, 0)
+NKA toggled True
+denied (7, 8)
+denied (10, 0)
+denied (3, 20)
+denied (5, 40)
+denied (2, 0)
+denied (7, 5)
+denied (9, 0)
+denied (3, 0)
+Traceback (most recent call last):
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-xm\test_screen.py", line 56, in <module>
+    t.toggle(False);deny(2)
+    ^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-xm\test_pixels.py", line 75, in toggle
+    assert c.call(entry,(0x11e17aac,0,0),limit=5000000)==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\tools\z50_native.py", line 55, in call
+    u.emu_start(address|1,STOP,timeout=3000000,count=limit)
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\site-packages\unicorn\unicorn_py3\unicorn.py", line 769, in emu_start
+    raise self._hook_exception
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\site-packages\unicorn\unicorn_py3\unicorn.py", line 363, in wrapper
+    return func(uc, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "%USERPROFILE%\AppData\Local\Programs\Python\Python312\Lib\site-packages\unicorn\unicorn_py3\unicorn.py", line 1063, in __hook_code_cb
+    callback(uc, address, size, user_data)
+  File "\\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-xm\test_pixels.py", line 56, in service
+    if pc==0x10172348:ret={0x16a0:SD,0x5000:DBG,1036800:TEMP}[a]
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+KeyError: 1075200

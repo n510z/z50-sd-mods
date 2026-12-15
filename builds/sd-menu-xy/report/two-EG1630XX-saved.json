@@ -1,0 +1,59 @@
+{
+  "mode": "movie",
+  "case": "saved",
+  "sha256": "fe97a93241487dc2e870b0e989714313b0f2547f15a54aff180fad95647f7e3d",
+  "files": 62,
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 2
+  },
+  "initial": {
+    "ptr": "0xc2b5be90",
+    "work": 1,
+    "effect": 0,
+    "name": "",
+    "attempt": 1,
+    "gen": 19,
+    "scan": 1
+  },
+  "before_injection": {
+    "ptr": "0xc2b5be90",
+    "work": 2,
+    "effect": 24,
+    "name": "IRVIBES.Z3D",
+    "attempt": 1,
+    "gen": 19,
+    "scan": 0
+  },
+  "root": [
+    "VIDEO PROFILES",
+    "SD PICTURE CONTROL",
+    "LOG VIEW ASSIST",
+    "MY LUTS"
+  ],
+  "frame": [
+    "OG 3840x2560 25p",
+    "OG 3216x2160 30p"
+  ],
+  "after": {
+    "ptr": "0xc2b5be90",
+    "work": 2,
+    "effect": 24,
+    "name": "IRVIBES.Z3D",
+    "attempt": 1,
+    "gen": 19,
+    "scan": 0
+  },
+  "setup": [
+    "SD ADD-ONS",
+    "APPS",
+    "GAMES",
+    "PLAY DEBUG",
+    "MY TOOLS",
+    "LIVE GUIDES"
+  ],
+  "menu_passed": true
+}

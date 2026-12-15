@@ -1,0 +1,61 @@
+{
+  "source_sha256": "96947f380e678103cd72a81688df9f5f619a87ea8a877a97df17da63875ae7ac",
+  "sha256": "d1b453e00644eaf33b36e53945090411b2ad2f57d0fbbcc62e847b14da44b2ae",
+  "bytes": 31433790,
+  "crc_residue": 0,
+  "camera_verified": false,
+  "symbols": {
+    "sd_menu": 299994721,
+    "sd_rate": 299994257,
+    "sd_tone": 299994349,
+    "sd_display": 299994701,
+    "sd_read_menu": 299992561,
+    "sd_apply": 299993429,
+    "sd_picture": 299994181
+  },
+  "edits": [
+    {
+      "address": "0x11e179c8",
+      "before": "fff70eff",
+      "after": "01f04afa"
+    },
+    {
+      "address": "0x11e17d40",
+      "before": "417070733a20534e414b452e4e4b4100",
+      "after": "5344204d454e55000000000000000000"
+    },
+    {
+      "address": "0x103543c4",
+      "before": "dff800f0816ae111",
+      "after": "dff800f0918ce111"
+    },
+    {
+      "address": "0x100e271e",
+      "before": "70b50c00054638d02368",
+      "after": "dff804f000bfed8ce111"
+    },
+    {
+      "address": "0x1024b1aa",
+      "before": "e06902f140031df0d7f8",
+      "after": "dff804f000bf4d8ee111"
+    },
+    {
+      "address": "0x11d89318",
+      "before": "c8731811e48e1a111c000800",
+      "after": "7c9ae111a89de1111d000800"
+    },
+    {
+      "address": "0x11d89660",
+      "before": "e8871811c4911a1128000700",
+      "after": "1c9fe11198a3e11129000700"
+    }
+  ],
+  "card": {
+    "CINE.NKC": "18ed7d21317dd7030def9e5678a3d39fb01b1811c5a1c83730439dea1e648f26",
+    "LEVEL.NKA": "35f20f782769a77d0cfb05fa7e134676e1c6dfed3c0e9105ee61f1329967a50f",
+    "LOG10.NKC": "a48643181a2a068cd277cdc2c14c66d61ac5d6045924416b12163a6f97bdcb50",
+    "LOG12.NKC": "c0d6a1bff3454d92efd082cf0d4045dfdd2775c72a8a77ef56f4d68e8829e548",
+    "WARM.NKC": "570010e8730b408653b382a4151929e45ec64189896f378556da364a551233e4",
+    "Z50MENU.TXT": "27cf2adb4de22d51f1f3539cd6f286d3cac5065016e8f4908c2839937d1f21ae"
+  }
+}

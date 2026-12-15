@@ -1,0 +1,49 @@
+{
+ "method": "Approximate RGB MAE, 128 chart patches. DSC_0118 reference, not verified OFF. No camera calibration.",
+ "samples": {
+  "118": {
+   "to118": 0.0,
+   "to119": 15.71,
+   "grey": [
+    150.0,
+    149.3,
+    149.6
+   ],
+   "SUNSET": 8.17,
+   "ARCTIC": 10.01
+  },
+  "119": {
+   "to118": 15.71,
+   "to119": 0.0,
+   "grey": [
+    139.2,
+    154.2,
+    176.8
+   ],
+   "SUNSET": 22.36,
+   "ARCTIC": 7.94
+  },
+  "120": {
+   "to118": 18.99,
+   "to119": 4.06,
+   "grey": [
+    140.2,
+    154.8,
+    177.7
+   ],
+   "SUNSET": 25.34,
+   "ARCTIC": 11.2
+  },
+  "121": {
+   "to118": 15.48,
+   "to119": 3.77,
+   "grey": [
+    133.8,
+    148.8,
+    171.8
+   ],
+   "SUNSET": 22.42,
+   "ARCTIC": 7.7
+  }
+ }
+}

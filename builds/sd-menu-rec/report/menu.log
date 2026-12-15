@@ -1,0 +1,13 @@
+test_app (__main__.Test.test_app) ... ok
+test_bitrate (__main__.Test.test_bitrate) ... ok
+test_buttons (__main__.Test.test_buttons) ... ok
+test_custom_and_reload (__main__.Test.test_custom_and_reload) ... ok
+test_log (__main__.Test.test_log) ... ok
+test_modes (__main__.Test.test_modes) ... ok
+test_native_links (__main__.Test.test_native_links) ... ok
+test_parse (__main__.Test.test_parse) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 7.671s
+
+OK

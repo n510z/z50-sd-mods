@@ -1,0 +1,223 @@
+{
+  "sha256": "18cdd15777b234658cb9f701f669fa769e6feebfe3b5a8e26af060cd3fb5b495",
+  "passed": true,
+  "connections": 1,
+  "physical": false,
+  "transport": "localhost TCP with XL Unicorn ARM PTP handlers and two QEMU snapshots. Synthetic battery and recording states.",
+  "states": [
+    0,
+    1,
+    1,
+    2,
+    0,
+    0,
+    0
+  ],
+  "new_frames": 2,
+  "log": [
+    {
+      "op": "0x1015",
+      "stage": -1,
+      "bytes": 1,
+      "response": [
+        8193,
+        []
+      ]
+    },
+    {
+      "op": "0x94fd",
+      "stage": 0,
+      "bytes": 0,
+      "response": [
+        8193,
+        [
+          8193,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "op": "0x94ff",
+      "stage": 0,
+      "bytes": 17664,
+      "response": [
+        8193,
+        [
+          8193,
+          17664,
+          0,
+          14,
+          827021392
+        ]
+      ]
+    },
+    {
+      "op": "0x94fd",
+      "stage": 1,
+      "bytes": 0,
+      "response": [
+        8193,
+        [
+          8193,
+          1,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "op": "0x94fd",
+      "stage": 2,
+      "bytes": 0,
+      "response": [
+        8193,
+        [
+          8193,
+          1,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "op": "0x94fd",
+      "stage": 3,
+      "bytes": 0,
+      "response": [
+        8193,
+        [
+          8193,
+          2,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "op": "0x94fd",
+      "stage": 4,
+      "bytes": 0,
+      "response": [
+        8193,
+        [
+          8193,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "op": "0x94ff",
+      "stage": 4,
+      "bytes": 17664,
+      "response": [
+        8193,
+        [
+          8193,
+          17664,
+          4,
+          14,
+          827021392
+        ]
+      ]
+    },
+    {
+      "op": "0x94ff",
+      "stage": 4,
+      "bytes": 17664,
+      "response": [
+        8193,
+        [
+          8193,
+          17664,
+          4,
+          7,
+          827021392
+        ]
+      ]
+    },
+    {
+      "op": "0x94fd",
+      "stage": 5,
+      "bytes": 0,
+      "response": [
+        8193,
+        [
+          8193,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "op": "0x94ff",
+      "stage": 5,
+      "bytes": 17664,
+      "response": [
+        8193,
+        [
+          8193,
+          17664,
+          4,
+          14,
+          827021392
+        ]
+      ]
+    },
+    {
+      "op": "0x94fd",
+      "stage": 6,
+      "bytes": 0,
+      "response": [
+        8193,
+        [
+          8193,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "op": "0x94ff",
+      "stage": 6,
+      "bytes": 17664,
+      "response": [
+        8193,
+        [
+          8193,
+          17664,
+          12,
+          14,
+          827021392
+        ]
+      ]
+    },
+    {
+      "op": "0x94ff",
+      "stage": 6,
+      "bytes": 17664,
+      "response": [
+        8193,
+        [
+          8193,
+          17664,
+          12,
+          7,
+          827021392
+        ]
+      ]
+    }
+  ]
+}

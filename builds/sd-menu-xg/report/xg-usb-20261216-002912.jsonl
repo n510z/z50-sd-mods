@@ -1,0 +1,13 @@
+{"battery": 100, "model": "Z 50", "version": "V2.60"}
+{"time_s": {"8": 0.015, "9": 0.015, "10": 0.015, "11": 0.015}, "battery": 100, "request": 827606863, "active": 827606863, "tall": 0, "map": 0, "imp": 2956345344, "ring": 2330984448, "preview": 3095531520, "capacity": 625360896, "rec": 0, "error": 0, "pending": 5, "depth": 5, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "wv_layout": false, "events": [{"code": "0x4008", "params": []}]}
+{"time_s": {"10": 0.187, "11": 0.187}, "rec": 0, "error": 0, "pending": 5, "depth": 5, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "events": []}
+{"time_s": {"10": 0.343, "11": 0.343}, "rec": 0, "error": 0, "pending": 5, "depth": 5, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "events": []}
+{"time_s": {"10": 0.515, "11": 0.515}, "rec": 0, "error": 0, "pending": 6, "depth": 6, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "events": []}
+{"time_s": {"10": 0.672, "11": 0.687}, "rec": 0, "error": 0, "pending": 6, "depth": 6, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "events": []}
+{"time_s": {"8": 0.859, "9": 0.859, "10": 0.859, "11": 0.859}, "request": 827606863, "active": 827606863, "tall": 0, "map": 0, "imp": 2956345344, "ring": 2330984448, "preview": 3095531520, "capacity": 625360896, "rec": 0, "error": 0, "pending": 5, "depth": 5, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "wv_layout": false, "events": []}
+{"time_s": {"10": 1.015, "11": 1.015}, "rec": 0, "error": 0, "pending": 5, "depth": 5, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "events": []}
+{"time_s": {"10": 1.187, "11": 1.187}, "rec": 0, "error": 0, "pending": 5, "depth": 5, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "events": []}
+{"time_s": {"10": 1.343, "11": 1.343}, "rec": 0, "error": 0, "pending": 6, "depth": 6, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "events": []}
+{"time_s": {"10": 1.515, "11": 1.515}, "rec": 0, "error": 0, "pending": 5, "depth": 5, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "events": []}
+{"time_s": {"8": 1.687, "9": 1.687, "10": 1.687, "11": 1.687}, "battery": 100, "request": 827606863, "active": 827606863, "tall": 0, "map": 0, "imp": 2956345344, "ring": 2330984448, "preview": 3095531520, "capacity": 625360896, "rec": 0, "error": 0, "pending": 5, "depth": 5, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "wv_layout": false, "events": []}
+{"time_s": {"10": 1.843, "11": 1.843}, "rec": 0, "error": 0, "pending": 5, "depth": 5, "encoded": 0, "avc1": 0, "sensor_word": 16777221, "guard": 1431655765, "events": []}

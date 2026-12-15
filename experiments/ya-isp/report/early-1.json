@@ -1,0 +1,82 @@
+{
+  "fw": "9f2e6e8975db9da71ddf1c17e400897c24821709c1e769c7a0ee1841126ba139",
+  "mode": 1,
+  "results": [
+    {
+      "case": "cancel",
+      "ticks": 12,
+      "labels": [
+        [
+          1,
+          " OK OFF     MENU CANCEL"
+        ],
+        [
+          3,
+          " YA LOADING ISP  MENU CANCEL"
+        ]
+      ],
+      "after": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 4,
+        "effect": 0,
+        "blocked": 0,
+        "generation": 0,
+        "attempt": 1
+      }
+    },
+    {
+      "case": "timeout",
+      "ticks": 401,
+      "labels": [
+        [
+          1,
+          " OK OFF     MENU CANCEL"
+        ],
+        [
+          3,
+          " YA LOADING ISP  MENU CANCEL"
+        ]
+      ],
+      "after": {
+        "name": "",
+        "slot": 0,
+        "direct": 1,
+        "epoch": 7,
+        "effect": 0,
+        "blocked": 0,
+        "generation": 0,
+        "attempt": 1
+      }
+    },
+    {
+      "case": "late",
+      "ticks": 370,
+      "labels": [
+        [
+          1,
+          " OK OFF     MENU CANCEL"
+        ],
+        [
+          3,
+          " YA LOADING ISP  MENU CANCEL"
+        ],
+        [
+          354,
+          " YA ISP READY  UP AB OK SET"
+        ]
+      ],
+      "after": {
+        "name": "ZC03.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 10,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 1,
+        "attempt": 1
+      }
+    }
+  ]
+}

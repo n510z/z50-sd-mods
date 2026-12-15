@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "Z:\proshivka\open+lut\sd-menu-wo\build.py", line 143, in <module>
+    build()
+  File "Z:\proshivka\open+lut\sd-menu-wo\build.py", line 40, in build
+    elf = gcc.link([HERE/'menu.c'], gcc.LOADER_LD, {'BASE':hex(start)}, names[0],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "\\vmware-host\Shared Folders\proshivka\emulator\tools\build_nka.py", line 122, in link
+    run([tool('gcc'), *CFLAGS, *flags, *[f'-D{d}' for d in defines], '-mword-relocations',
+  File "\\vmware-host\Shared Folders\proshivka\emulator\tools\build_nka.py", line 72, in run
+    raise RuntimeError(f"{' '.join(map(str, command))}\n{r.stdout}{r.stderr}")
+RuntimeError: \\vmware-host\Shared Folders\proshivka\firewere\.toolchain\xpack-arm-none-eabi-gcc-15.2.1-1.1\bin\arm-none-eabi-gcc.exe -mcpu=cortex-a7 -mthumb -mfloat-abi=soft -Os -ffreestanding -fno-builtin -nostdlib -fno-pic -fno-common -ffunction-sections -fdata-sections -Wall -Wextra -Werror -Wno-unused-function -I\\vmware-host\Shared Folders\proshivka\firewere\firmware\include -I\\vmware-host\Shared Folders\proshivka\emulator\tools\nka -mno-unaligned-access -I%USERPROFILE%\AppData\Local\Temp\tmpxv_8oqjq -Wl,-u,sd_menu -Wl,-u,sd_rate -Wl,-u,sd_tone -Wl,-u,sd_display -Wl,-u,sd_read_menu -Wl,-u,sd_apply -Wl,-u,sd_picture -Wl,-u,sd_rgb16 -Wl,-u,sd_live -Wl,-u,sd_pc_i -Wl,-u,sd_live_keys -Wl,-u,sd_tile_ok -Wl,-u,sd_mount -Wl,-u,sd_invoke -Wl,-u,sd_video -Wl,-u,sd_photo -Wl,-u,sd_setup -Wl,-u,sd_pc_page -Wl,-u,sd_grid_tick -Wl,-u,sd_menu_event -Wl,-u,sd_frame_page -mword-relocations -T %USERPROFILE%\AppData\Local\Temp\tmpxv_8oqjq\menu.ld -Wl,-q -Wl,--gc-sections -Wl,-e,sd_menu -Wl,--defsym=BASE=0x11e1942c -o %USERPROFILE%\AppData\Local\Temp\tmpxv_8oqjq\menu.elf \\vmware-host\Shared Folders\proshivka\open+lut\sd-menu-wo\menu.c
+

@@ -1,0 +1,102 @@
+{
+ "sha256": "3afa14da5ef0549a291166531ad76f8277d3613b302da93d04c57850c60ca6a5",
+ "tkhd_width": {
+  "mode5_4096": 3456,
+  "mode6_4096": 4096,
+  "wide_lost_target": 3456,
+  "uhd": 3840,
+  "og25": 3840,
+  "og30": 3216,
+  "fhd": 1920
+ },
+ "mod01": {
+  "OG25": {
+   "next": "0x11e13fce",
+   "mode": 0,
+   "label": null
+  },
+  "OG25:72/60": {
+   "next": "0x11e13fd0",
+   "mode": 5,
+   "label": "OG 4096x2304 TAG"
+  },
+  "OG25:72/61": {
+   "next": "0x11e13fd0",
+   "mode": 6,
+   "label": "16x9 4096x2304 25p"
+  },
+  "OG25:72/62": {
+   "next": "0x11e1412c",
+   "mode": 0,
+   "label": null
+  }
+ },
+ "mode_sites": {
+  "0": {
+   "sd_apply": "0x11e14b68",
+   "route_r5": 0,
+   "frame": "0x11e153be",
+   "commit": "0x0"
+  },
+  "1": {
+   "sd_apply": "0x11e14b68",
+   "route_r5": 1,
+   "frame": "0x11e153be",
+   "commit": "0x0"
+  },
+  "2": {
+   "sd_apply": "0x11e14b68",
+   "route_r5": 2,
+   "frame": "0x11e153b2",
+   "commit": "0x0"
+  },
+  "3": {
+   "sd_apply": "0x11e14b68",
+   "route_r5": 3,
+   "frame": "0x11e153b2",
+   "commit": "0x0"
+  },
+  "4": {
+   "sd_apply": "0x11e14b62",
+   "route_r5": 4,
+   "frame": "0x11e153be",
+   "commit": "0x0"
+  },
+  "5": {
+   "sd_apply": "0x11e14b68",
+   "route_r5": 3,
+   "frame": "0x11e153b2",
+   "commit": "0x39303457"
+  },
+  "6": {
+   "sd_apply": "0x11e14b68",
+   "route_r5": 3,
+   "frame": "0x11e153b2",
+   "commit": "0x39303457"
+  },
+  "7": {
+   "sd_apply": "0x11e14b62",
+   "route_r5": 7,
+   "frame": "0x11e153be",
+   "commit": "0x0"
+  }
+ },
+ "badge": {
+  "og25": {
+   "p25": "OG 2560 25P",
+   "p30": "XY 2160 30P"
+  },
+  "mode5": {
+   "p25": "OG 4096 TAG",
+   "p30": "XY 2160 30P"
+  },
+  "mode6": {
+   "p25": "4K 16x9 25P",
+   "p30": "XY 2160 30P"
+  },
+  "wide_lost_target": {
+   "p25": "OG 4096 TAG",
+   "p30": "XY 2160 30P"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "sha256": "18cdd15777b234658cb9f701f669fa769e6feebfe3b5a8e26af060cd3fb5b495",
+  "pages": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "photo_refused": true,
+  "unknown_refused": true,
+  "unchanged": true,
+  "physical": false,
+  "passed": true
+}

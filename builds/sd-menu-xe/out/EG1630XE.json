@@ -1,0 +1,68 @@
+{
+  "sha256": "5ee448be6426ab95902d66a89965d217975bd47501a059bf9aa67173d2830891",
+  "xd_sha256": "e5048aff32fdf07475e72eec2419104a216f2692ee05dc6aec286412333dbc29",
+  "length": 31456666,
+  "edits": [
+    {
+      "site": "0x1136a0f8",
+      "old": "004036b0",
+      "new": "0050a8b5",
+      "name": "0x1b pool to gap top"
+    },
+    {
+      "site": "0x1136a950",
+      "old": "00404625",
+      "new": "0050b82a",
+      "name": "4K ring capacity"
+    },
+    {
+      "site": "0x11e18486",
+      "old": "07f093bb",
+      "new": "07f067bc",
+      "name": "4K ring 55 slots for 2160 rows"
+    },
+    {
+      "site": "0x11e14578",
+      "old": "0bf0c4bb",
+      "new": "054bebe7",
+      "name": "OG30 stock rate pairs (XB bytes)"
+    },
+    {
+      "site": "0x11e15f5a",
+      "old": "09f073be00bf00bf",
+      "new": "40f20000c0f20000",
+      "name": "LV 3:2 rectangle without sensor check (XB bytes)"
+    }
+  ],
+  "ring_slots_2160": 55,
+  "pool_1b": "0xb5a85000",
+  "ring_capacity": "0x2ab85000",
+  "camera_verified": false,
+  "crc16": 0,
+  "symbols": {
+    "sd_menu": 300010217,
+    "sd_mount": 299979129,
+    "sd_read_menu": 299973529,
+    "sd_tile_ok": 299986597,
+    "sd_pc_i": 299986533,
+    "sd_direct": 300006585,
+    "wy_lv": 300019597,
+    "wy_ready": 300019633,
+    "wy_start": 300019421,
+    "wy_scan": 300018661,
+    "wy_picker": 300019265,
+    "wy_restore": 300019393,
+    "wy_present": 300018517,
+    "wz_publish": 300019237,
+    "wz_route": 300018973,
+    "wz_crc": 300018933,
+    "wz_release": 300018741,
+    "wz_alloc": 300018789,
+    "wz_consume": 300018885,
+    "sd_apply": 299977157,
+    "badge": 300022241,
+    "row30": 300022157,
+    "resume_photo": 300022005,
+    "xe_ring": 300023128
+  }
+}

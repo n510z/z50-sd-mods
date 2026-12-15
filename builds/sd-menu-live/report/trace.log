@@ -1,0 +1,43 @@
+0 6 1 0x1e002d0 1 1 0
+1 8 2 0x1e002d0 1 1 1
+2 8 2 0x1e002d0 1 1 1
+3 9 2 0x1e002d0 1 1 1
+4 9 2 0x19402d0 1 3 1
+5 9 2 0x19402d0 1 3 0
+trace-lv 3 0 {'live_on': '0x1', 'live_format': '0x300004', 'live_size': '0x19402d0', 'live_position': '0x260000', 'osd_on': '0x1', 'osd_format': '0x30006', 'osd_size': '0x1e002d0', 'osd_color': '0xecca7000', 'osd_alpha': '0xecd4fc00'}
+['0xef194000', '0xef2c1400', '0x300', '0x300', '0x0']
+{'key': 'i', 'queued_pair': 0, 'transport': 'EXMCU'}
+active 0 0 3 0xc182c3e0 0x10396697 241 0000000001000000
+active 0 1 3 0xc182c3e0 0x10396697 264 0000000001000000
+active 0 2 3 0xc182c3e0 0x10396697 291 0000000001000000
+active 0 3 3 0xc182c3e0 0x10396697 320 0000000001000000
+trace0i 3 0 {'live_on': '0x1', 'live_format': '0x300004', 'live_size': '0x19402d0', 'live_position': '0x260000', 'osd_on': '0x1', 'osd_format': '0x30006', 'osd_size': '0x1e002d0', 'osd_color': '0xecca7000', 'osd_alpha': '0xecd4fc00'}
+{'key': 'ok', 'queued_pair': 1, 'transport': 'EXMCU'}
+active 1 0 3 0xc182c3e0 0x10396697 351 0000000001000000
+active 1 1 3 0xc182c3e0 0x10396697 378 0000000001000000
+active 1 2 3 0xc182c3e0 0x10396697 414 0000000001000000
+active 1 3 3 0xc182c3e0 0x10396697 447 0000000001000000
+active 1 4 3 0xc182c3e0 0x10396697 459 0000000001000000
+active 1 5 3 0xc182c3e0 0x10396697 475 0000000001000000
+active 1 6 3 0xc182c3e0 0x10396697 485 0000000001000000
+active 1 7 3 0xc182c3e0 0x10396697 498 0000000001000000
+active 1 8 3 0xc182c3e0 0x10396697 516 0000000001000000
+trace1ok 3 0 {'live_on': '0x1', 'live_format': '0x300004', 'live_size': '0x19402d0', 'live_position': '0x260000', 'osd_on': '0x1', 'osd_format': '0x30006', 'osd_size': '0x1e002d0', 'osd_color': '0xecca7000', 'osd_alpha': '0xecd4fc00'}
+{'key': 'right', 'queued_pair': 2, 'transport': 'EXMCU'}
+active 2 0 3 0xc182c3e0 0x10396697 525 0000000001000000
+active 2 1 3 0xc182c3e0 0x10396697 532 0000000000000000
+active 2 2 3 0xc182c3e0 0x10396697 533 0000000000000000
+active 2 3 3 0xc182c3e0 0x10396697 533 0000000000000000
+trace2right 3 0 {'live_on': '0x1', 'live_format': '0x300004', 'live_size': '0x19402d0', 'live_position': '0x260000', 'osd_on': '0x1', 'osd_format': '0x30006', 'osd_size': '0x1e002d0', 'osd_color': '0xecca7000', 'osd_alpha': '0xecd4fc00'}
+{'key': 'left', 'queued_pair': 3, 'transport': 'EXMCU'}
+active 3 0 3 0xc182c3e0 0x10396697 533 0000000000000000
+active 3 1 3 0xc182c3e0 0x10396697 533 0000000000000000
+active 3 2 3 0xc182c3e0 0x10396697 533 0000000000000000
+active 3 3 3 0xc182c3e0 0x10396697 533 0000000000000000
+trace3left 3 0 {'live_on': '0x1', 'live_format': '0x300004', 'live_size': '0x19402d0', 'live_position': '0x260000', 'osd_on': '0x1', 'osd_format': '0x30006', 'osd_size': '0x1e002d0', 'osd_color': '0xecca7000', 'osd_alpha': '0xecd4fc00'}
+{'key': 'up', 'queued_pair': 4, 'transport': 'EXMCU'}
+active 4 0 3 0xc182c3e0 0x10396697 533 0000000000000000
+active 4 1 3 0xc182c3e0 0x10396697 533 0000000000000000
+active 4 2 3 0xc182c3e0 0x10396697 533 0000000000000000
+active 4 3 3 0xc182c3e0 0x10396697 533 0000000000000000
+trace4up 3 0 {'live_on': '0x1', 'live_format': '0x300004', 'live_size': '0x19402d0', 'live_position': '0x260000', 'osd_on': '0x1', 'osd_format': '0x30006', 'osd_size': '0x1e002d0', 'osd_color': '0xecca7000', 'osd_alpha': '0xecd4fc00'}

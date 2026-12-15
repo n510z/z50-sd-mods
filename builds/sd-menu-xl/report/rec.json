@@ -1,0 +1,509 @@
+{
+  "wide": {
+    "ring": {
+      "og": 25,
+      "guard": true,
+      "state": 2,
+      "request": 60,
+      "count": 36,
+      "slot": "0xe18c00",
+      "total": "0x1fb7b000",
+      "capacity": "0x25464000",
+      "end": "0xb0364000"
+    },
+    "pitch_plane": [
+      4240,
+      2320
+    ],
+    "rows": [
+      [
+        "4k25",
+        0,
+        4096,
+        2304,
+        [
+          72.0,
+          60.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k25",
+        1,
+        4096,
+        2304,
+        [
+          72.0,
+          60.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k25",
+        2,
+        4096,
+        2304,
+        [
+          72.0,
+          60.0
+        ],
+        "unknown_after_start_gate"
+      ]
+    ]
+  },
+  "25": {
+    "ring": {
+      "og": 25,
+      "guard": true,
+      "state": 2,
+      "request": 60,
+      "count": 40,
+      "slot": "0xeb4400",
+      "total": "0x24c2a000",
+      "capacity": "0x25464000",
+      "end": "0xb0364000"
+    },
+    "pitch_plane": [
+      3984,
+      2576
+    ],
+    "rows": [
+      [
+        "4k25",
+        0,
+        3840,
+        2560,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k25",
+        1,
+        3840,
+        2560,
+        [
+          180.0,
+          150.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k25",
+        2,
+        3840,
+        2560,
+        [
+          72.0,
+          60.0
+        ],
+        "unknown_after_start_gate"
+      ]
+    ]
+  },
+  "30": {
+    "ring": {
+      "og": 30,
+      "guard": false,
+      "state": 2,
+      "request": 60,
+      "count": 48,
+      "slot": "0xc6cc00",
+      "total": "0x25464000",
+      "capacity": "0x25464000",
+      "end": "0xb0364000"
+    },
+    "pitch_plane": [
+      3984,
+      2176
+    ],
+    "rows": [
+      [
+        "4k30",
+        0,
+        3216,
+        2160,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k30",
+        1,
+        3216,
+        2160,
+        [
+          180.0,
+          150.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k30",
+        2,
+        3216,
+        2160,
+        [
+          72.0,
+          60.0
+        ],
+        "unknown_after_start_gate"
+      ]
+    ]
+  },
+  "0": {
+    "ring": {
+      "og": 0,
+      "guard": false,
+      "state": 2,
+      "request": 60,
+      "count": 40,
+      "slot": "0xc6cc00",
+      "total": "0x1f0fe000",
+      "capacity": "0x25464000",
+      "end": "0xb0364000"
+    },
+    "pitch_plane": [
+      3984,
+      2176
+    ],
+    "rows": [
+      [
+        "4k30",
+        0,
+        3840,
+        2160,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k30",
+        1,
+        3840,
+        2160,
+        [
+          180.0,
+          150.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k30",
+        2,
+        3840,
+        2160,
+        [
+          72.0,
+          60.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k25",
+        0,
+        3840,
+        2160,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k25",
+        1,
+        3840,
+        2160,
+        [
+          180.0,
+          150.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k25",
+        2,
+        3840,
+        2160,
+        [
+          72.0,
+          60.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k24",
+        0,
+        3840,
+        2160,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k24",
+        1,
+        3840,
+        2160,
+        [
+          180.0,
+          150.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "4k24",
+        2,
+        3840,
+        2160,
+        [
+          72.0,
+          60.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p60",
+        0,
+        1920,
+        1080,
+        [
+          28.0,
+          24.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p60",
+        1,
+        1920,
+        1080,
+        [
+          84.0,
+          70.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p60",
+        2,
+        1920,
+        1080,
+        [
+          20.0,
+          16.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p50",
+        0,
+        1920,
+        1080,
+        [
+          28.0,
+          24.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p50",
+        1,
+        1920,
+        1080,
+        [
+          84.0,
+          70.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p50",
+        2,
+        1920,
+        1080,
+        [
+          20.0,
+          16.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p30",
+        0,
+        1920,
+        1080,
+        [
+          14.0,
+          12.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p30",
+        1,
+        1920,
+        1080,
+        [
+          48.0,
+          40.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p30",
+        2,
+        1920,
+        1080,
+        [
+          10.0,
+          8.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p25",
+        0,
+        1920,
+        1080,
+        [
+          14.0,
+          12.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p25",
+        1,
+        1920,
+        1080,
+        [
+          48.0,
+          40.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p25",
+        2,
+        1920,
+        1080,
+        [
+          10.0,
+          8.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p24",
+        0,
+        1920,
+        1080,
+        [
+          14.0,
+          12.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p24",
+        1,
+        1920,
+        1080,
+        [
+          48.0,
+          40.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p24",
+        2,
+        1920,
+        1080,
+        [
+          10.0,
+          8.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p120",
+        0,
+        1920,
+        1080,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p120",
+        1,
+        1920,
+        1080,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p120",
+        2,
+        1920,
+        1080,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p100",
+        0,
+        1920,
+        1080,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p100",
+        1,
+        1920,
+        1080,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ],
+      [
+        "1080p100",
+        2,
+        1920,
+        1080,
+        [
+          144.0,
+          120.0
+        ],
+        "unknown_after_start_gate"
+      ]
+    ]
+  },
+  "sha256": "18cdd15777b234658cb9f701f669fa769e6feebfe3b5a8e26af060cd3fb5b495",
+  "physical": false
+}

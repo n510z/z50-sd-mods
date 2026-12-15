@@ -1,0 +1,49 @@
+{
+  "sha256": "ff2b4c1e2aeefc7f525a184e12cffb573de751e8f63305cf2c8b99eab6873161",
+  "passed": true,
+  "nearest_sample_only": true,
+  "results": {
+    "DSC_0035.MOV": {
+      "frames": 108,
+      "last_row": 2554,
+      "last_pixel": 3834,
+      "source_height": 2560
+    },
+    "DSC_0034.MOV": {
+      "frames": 66,
+      "last_row": 2154,
+      "last_pixel": 3834,
+      "source_height": 2160
+    },
+    "DSC_0033.MOV": {
+      "frames": 33,
+      "last_row": 1077,
+      "last_pixel": 1917,
+      "source_height": 1080
+    },
+    "DSC_0027.MOV": {
+      "frames": 45,
+      "last_row": 2554,
+      "last_pixel": 3834,
+      "source_height": 2560
+    },
+    "DSC_0026.MOV": {
+      "frames": 30,
+      "last_row": 2155,
+      "last_pixel": 3211,
+      "source_height": 2160
+    },
+    "DSC_0025.MOV": {
+      "frames": 90,
+      "last_row": 2554,
+      "last_pixel": 3834,
+      "source_height": 2560
+    },
+    "DSC_0024.MOV": {
+      "frames": 102,
+      "last_row": 2554,
+      "last_pixel": 3834,
+      "source_height": 2560
+    }
+  }
+}

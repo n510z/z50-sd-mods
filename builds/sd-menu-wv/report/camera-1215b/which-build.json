@@ -1,0 +1,147 @@
+{
+ "builds": [
+  "EG1630WP",
+  "EG1630WQ",
+  "EG1630WR",
+  "EG1630WS",
+  "EG1630WT",
+  "EG1630WU",
+  "EG1630WV"
+ ],
+ "sites": [
+  {
+   "addr": "0x100e19f2",
+   "cur": "dff804f000bf95b3e111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x100e1c98",
+   "cur": "dff800f099bae111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x100e1ce4",
+   "cur": "dff800f0a9cce111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x100e271e",
+   "cur": "dff804f000bff5d8e111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x1024b1aa",
+   "cur": "dff804f000bf55dae111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x103543c4",
+   "cur": "dff800f099d8e111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x1038449a",
+   "cur": "dff804f000bf5de1e111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x1067cb30",
+   "cur": "35dfe111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x1067d878",
+   "cur": "fddee111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x1067d8b4",
+   "cur": "dddfe111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x1067db70",
+   "cur": "a5dfe111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x1067e818",
+   "cur": "6ddfe111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x11117238",
+   "cur": "ddd7e111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x11d3f1c8",
+   "cur": "add7e111",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x11e17978",
+   "cur": "384606f075f800bf",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x11e179c8",
+   "cur": "06f0f0fb",
+   "match": [
+    "EG1630WV"
+   ]
+  },
+  {
+   "addr": "0x11e17d40",
+   "cur": "5344204d454e55000000000000000000",
+   "match": [
+    "EG1630WP",
+    "EG1630WQ",
+    "EG1630WR",
+    "EG1630WS",
+    "EG1630WT",
+    "EG1630WU",
+    "EG1630WV"
+   ]
+  }
+ ],
+ "score": {
+  "EG1630WP": "1/14",
+  "EG1630WQ": "1/14",
+  "EG1630WR": "1/14",
+  "EG1630WS": "1/15",
+  "EG1630WT": "1/15",
+  "EG1630WU": "1/17",
+  "EG1630WV": "17/17"
+ }
+}

@@ -1,0 +1,421 @@
+{
+ "sha256": "21ed5c0da109b8f96146d16ab36eb1ff5f60cabb2d42b1a45ae682f724034372",
+ "physical": false,
+ "states": [
+  {
+   "event": "select",
+   "target": 2,
+   "phase": "0x10100",
+   "reason": 0,
+   "generation": 1,
+   "last": [
+    1,
+    4,
+    0
+   ]
+  },
+  {
+   "event": "second command",
+   "target": 2,
+   "phase": "0x10204",
+   "reason": 4,
+   "generation": 1,
+   "last": [
+    2,
+    4,
+    0
+   ]
+  },
+  {
+   "event": "ready",
+   "target": 2,
+   "phase": "0x0",
+   "reason": 0,
+   "generation": 1,
+   "last": [
+    2,
+    4,
+    0
+   ]
+  },
+  {
+   "event": "select",
+   "target": 3,
+   "phase": "0x20100",
+   "reason": 0,
+   "generation": 2,
+   "last": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "mixed-camera-log",
+   "target": 3,
+   "phase": "0x2112d",
+   "reason": 4,
+   "generation": 2,
+   "last": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "second command",
+   "target": 3,
+   "phase": "0x20204",
+   "reason": 4,
+   "generation": 2,
+   "last": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "ready",
+   "target": 3,
+   "phase": "0x0",
+   "reason": 0,
+   "generation": 2,
+   "last": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "select",
+   "target": 5,
+   "phase": "0x30100",
+   "reason": 0,
+   "generation": 3,
+   "last": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "mixed-camera-log",
+   "target": 5,
+   "phase": "0x3112d",
+   "reason": 4,
+   "generation": 3,
+   "last": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "second command",
+   "target": 5,
+   "phase": "0x30204",
+   "reason": 4,
+   "generation": 3,
+   "last": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "ready",
+   "target": 5,
+   "phase": "0x0",
+   "reason": 0,
+   "generation": 3,
+   "last": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "select",
+   "target": 3,
+   "phase": "0x40100",
+   "reason": 0,
+   "generation": 4,
+   "last": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "mixed-camera-log",
+   "target": 3,
+   "phase": "0x4112d",
+   "reason": 4,
+   "generation": 4,
+   "last": [
+    1,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "second command",
+   "target": 3,
+   "phase": "0x40204",
+   "reason": 4,
+   "generation": 4,
+   "last": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "ready",
+   "target": 3,
+   "phase": "0x0",
+   "reason": 0,
+   "generation": 4,
+   "last": [
+    2,
+    5,
+    0
+   ]
+  },
+  {
+   "event": "select",
+   "target": 2,
+   "phase": "0x50100",
+   "reason": 0,
+   "generation": 5,
+   "last": [
+    1,
+    4,
+    0
+   ]
+  },
+  {
+   "event": "second command",
+   "target": 2,
+   "phase": "0x50204",
+   "reason": 4,
+   "generation": 5,
+   "last": [
+    2,
+    4,
+    0
+   ]
+  },
+  {
+   "event": "ready",
+   "target": 2,
+   "phase": "0x0",
+   "reason": 0,
+   "generation": 5,
+   "last": [
+    2,
+    4,
+    0
+   ]
+  },
+  {
+   "event": "incorrect final layout",
+   "target": 3,
+   "phase": "0x270300",
+   "reason": 6,
+   "generation": 39,
+   "last": [
+    2,
+    5,
+    0
+   ]
+  }
+ ],
+ "bad": {
+  "event": "incorrect final layout",
+  "target": 3,
+  "phase": "0x270300",
+  "reason": 6,
+  "generation": 39,
+  "last": [
+   2,
+   5,
+   0
+  ]
+ },
+ "rejected": {
+  "imp": 8,
+  "ring": 9,
+  "preview": 10,
+  "capacity": 11,
+  "pool1c": 12,
+  "pool1d": 13,
+  "capacity1d": 14,
+  "capacity1b": 15,
+  "map": 6,
+  "deferred": 48,
+  "rec": 40,
+  "error": 41,
+  "active": 3,
+  "request": 2,
+  "sensor_word": 5,
+  "tall": 2,
+  "busy1b": 49,
+  "busy1c": 56,
+  "busy1d": 57,
+  "busy2d": 54,
+  "busy2e": 55,
+  "wait1c": 50,
+  "wait1d": 51,
+  "guard": 1,
+  "prm": 1,
+  "prep": 1,
+  "layout": 5,
+  "fps": 4,
+  "resolution": 4,
+  "wide": 2,
+  "movie": 2
+ },
+ "timing": [
+  {
+   "mode": "OG 3216x2160 30p",
+   "requested_ms_phase_commands": [
+    [
+     6,
+     2621697,
+     0
+    ],
+    [
+     6,
+     2654466,
+     0
+    ],
+    [
+     6,
+     2621952,
+     1
+    ],
+    [
+     6,
+     2654721,
+     1
+    ],
+    [
+     6,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "mode": "OG 3840x2560 25p",
+   "requested_ms_phase_commands": [
+    [
+     6,
+     2687233,
+     0
+    ],
+    [
+     6,
+     2720002,
+     0
+    ],
+    [
+     6,
+     2687488,
+     1
+    ],
+    [
+     6,
+     2720257,
+     1
+    ],
+    [
+     6,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "mode": "WIDE 4096x2304 25p",
+   "requested_ms_phase_commands": [
+    [
+     6,
+     2752769,
+     0
+    ],
+    [
+     6,
+     2785538,
+     0
+    ],
+    [
+     6,
+     2753024,
+     1
+    ],
+    [
+     6,
+     2785793,
+     1
+    ],
+    [
+     6,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "mode": "OG 3216x2160 30p",
+   "requested_ms_phase_commands": [
+    [
+     6,
+     2818305,
+     0
+    ],
+    [
+     6,
+     2851074,
+     0
+    ],
+    [
+     6,
+     2818560,
+     1
+    ],
+    [
+     6,
+     2851329,
+     1
+    ],
+    [
+     6,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     1
+    ]
+   ]
+  }
+ ]
+}

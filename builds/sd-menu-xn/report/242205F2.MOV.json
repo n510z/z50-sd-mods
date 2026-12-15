@@ -1,0 +1,33 @@
+{
+  "frames": 51,
+  "avcc": "01641033ffe1001a67641033acb8020002434dc0404050000003001000000303204001000568ee023cb0",
+  "max_packet": 548992,
+  "bytes": 20820231,
+  "source_sha256": "31b3c2d341c8090b698edb3bf215779668cc18d97b8cbd6a14f0f684f54ecddd",
+  "verified_frames": 51,
+  "video": [
+    51,
+    51000,
+    "1/25000",
+    "25/1",
+    4096,
+    2304
+  ],
+  "audio": [
+    "pcm_s16le",
+    97920,
+    "1/48000",
+    "736fd1db01714f8808c9a07da2de06f71bde4dfbb7908626709b8e14747ecb7e"
+  ],
+  "all_idr": true,
+  "mean_sampled_error": [
+    0.5446976627026741,
+    0.46561151693792985
+  ],
+  "worst_frame_mean_error": [
+    0.5880662609871535,
+    0.5359477124183006
+  ],
+  "file": "242205F2.MOV",
+  "sha256": "62af4dcc34aaea771e1581046665f457143ddeebf155801200e67c00bab8b52a"
+}

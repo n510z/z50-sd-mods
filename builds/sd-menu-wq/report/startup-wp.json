@@ -1,0 +1,63 @@
+{
+  "sha256": "c3c1d812002f393b64ae4bb330c3fdeb4ef589f03d55d7a5dc9afe9826ffbb2d",
+  "model": "Unicorn ARM with mock SD, RTOS and Nikon services",
+  "cases": [
+    {
+      "name": "camera",
+      "rc": -32,
+      "initial": [
+        "0x55554555",
+        "0x55555555"
+      ]
+    },
+    {
+      "name": "empty",
+      "rc": 7,
+      "initial": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "name": "fill",
+      "rc": -32,
+      "initial": [
+        "0x55555555",
+        "0x55555555"
+      ]
+    },
+    {
+      "name": "foreign",
+      "rc": -32,
+      "initial": [
+        "0x12345678",
+        "0x87654321"
+      ]
+    },
+    {
+      "name": "lut1",
+      "rc": -32,
+      "initial": [
+        "0x3154554c",
+        "0xc2040000"
+      ]
+    },
+    {
+      "name": "lut2",
+      "rc": -32,
+      "initial": [
+        "0x3254554c",
+        "0xc2040000"
+      ]
+    },
+    {
+      "name": "busy",
+      "rc": -32,
+      "initial": [
+        "0x55555555",
+        "0xd5555554"
+      ]
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8",
+  "passed": true,
+  "method": "WU ARM Unicorn. Simulated services, NV12, ISP upload. No camera recording.",
+  "late_mount": true,
+  "legacy_monitor_ignored": true,
+  "settings_shortcuts": true,
+  "source_unchanged": true,
+  "cancel_preserved": true,
+  "wrong_profile_preserved": true,
+  "photo_movie_gate": true,
+  "profiles": 7,
+  "off": true
+}

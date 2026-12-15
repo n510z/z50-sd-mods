@@ -1,0 +1,307 @@
+{
+ "ZCLRA.CFG": {
+  "old": "ab637f38a463d7a61f58853cd6d8735251c2d81df3c7216f469907408529f74d",
+  "new": "ab637f38a463d7a61f58853cd6d8735251c2d81df3c7216f469907408529f74d",
+  "dest": "MODS/CONFIG/ZCLRA.CFG"
+ },
+ "ZCLRB.CFG": {
+  "old": "44fafadb91da30262f9e18f39d7a04fb0c521243717d46c047b14fbb0f0b3625",
+  "new": "44fafadb91da30262f9e18f39d7a04fb0c521243717d46c047b14fbb0f0b3625",
+  "dest": "MODS/CONFIG/ZCLRB.CFG"
+ },
+ "APP01.NKA": {
+  "old": "5312000e5ce50a624fbdb42d18de9dd07eb4b8f4bf86f108380d07583a00666b",
+  "new": "5312000e5ce50a624fbdb42d18de9dd07eb4b8f4bf86f108380d07583a00666b",
+  "dest": "MODS/APPS/APP01.NKA"
+ },
+ "ARCTIC.D4P": {
+  "old": "873f4e3c158131872005c02593c6893bdc1f67115ae31093749f39d7b81a2234",
+  "new": "873f4e3c158131872005c02593c6893bdc1f67115ae31093749f39d7b81a2234",
+  "dest": "MODS/LUTS/ARCTIC.D4P"
+ },
+ "ARCTIC.Z3D": {
+  "old": "bde73f7fcc9839f5d36b8af53a4f84354baaec60190ad9948241ecdd4a219969",
+  "new": "bde73f7fcc9839f5d36b8af53a4f84354baaec60190ad9948241ecdd4a219969",
+  "dest": "MODS/LUTS/ARCTIC.Z3D"
+ },
+ "CINE.NKC": {
+  "old": "18ed7d21317dd7030def9e5678a3d39fb01b1811c5a1c83730439dea1e648f26",
+  "new": "18ed7d21317dd7030def9e5678a3d39fb01b1811c5a1c83730439dea1e648f26",
+  "dest": "MODS/LUTS/CINE.NKC"
+ },
+ "DENDY.NKA": {
+  "old": "7b4d714ff7bfe479215209410bbb896e0689e30aa882cfebce00b952d149d7c8",
+  "new": "81e17bb3fd654681a4d459ef5ea808b1e8eadf6cca7fe87bb63bb832f5f93047",
+  "dest": "MODS/APPS/DENDY.NKA"
+ },
+ "DIAG.GDE": {
+  "old": "5a2eea43a4a4bf78ffcfc33fa6192df6b44b2e0a10622853f585159dfb70e3ac",
+  "new": "5a2eea43a4a4bf78ffcfc33fa6192df6b44b2e0a10622853f585159dfb70e3ac",
+  "dest": "MODS/GUIDES/DIAG.GDE"
+ },
+ "DIRECT4.ON": {
+  "old": "43b7c239d8bfd2f3c62d5bac183d1a1d1c1e665c5c4caf301e51e9f674ca186a",
+  "new": "43b7c239d8bfd2f3c62d5bac183d1a1d1c1e665c5c4caf301e51e9f674ca186a",
+  "dest": "MODS/CONFIG/DIRECT4.ON"
+ },
+ "EMBER.D4P": {
+  "old": "47feeccb5a948a959e96d58a3a7a5018f93d626028e45518fe224ec29be137ef",
+  "new": "47feeccb5a948a959e96d58a3a7a5018f93d626028e45518fe224ec29be137ef",
+  "dest": "MODS/LUTS/EMBER.D4P"
+ },
+ "EMBER.Z3D": {
+  "old": "8e759f9fd956d9d117d2bdca43e57cbd1d5fa8752cbe6e1c2408d615136c0835",
+  "new": "8e759f9fd956d9d117d2bdca43e57cbd1d5fa8752cbe6e1c2408d615136c0835",
+  "dest": "MODS/LUTS/EMBER.Z3D"
+ },
+ "FRAME.GDE": {
+  "old": "07ea5b505d0479be3d36cb736aa94428afaf3aada15ffa58835a7bf40f45193e",
+  "new": "07ea5b505d0479be3d36cb736aa94428afaf3aada15ffa58835a7bf40f45193e",
+  "dest": "MODS/GUIDES/FRAME.GDE"
+ },
+ "GOLD.GDE": {
+  "old": "83b738073af4c178554cb94e06af74f73ac61664446ea85d950fba796b480033",
+  "new": "83b738073af4c178554cb94e06af74f73ac61664446ea85d950fba796b480033",
+  "dest": "MODS/GUIDES/GOLD.GDE"
+ },
+ "GRID01.GDE": {
+  "old": "acc1d93c6f9f93f87cdda02e15614679b76ed03b14a6b0d8497705d9ee3d550a",
+  "new": "acc1d93c6f9f93f87cdda02e15614679b76ed03b14a6b0d8497705d9ee3d550a",
+  "dest": "MODS/GUIDES/GRID01.GDE"
+ },
+ "IRVIBES.D4P": {
+  "old": "bed77900759c09eec05984ab0b3eda2e353648854b004bedbb80d50a671ede94",
+  "new": "bed77900759c09eec05984ab0b3eda2e353648854b004bedbb80d50a671ede94",
+  "dest": "MODS/LUTS/IRVIBES.D4P"
+ },
+ "IRVIBES.Z3D": {
+  "old": "3dae09a7adb654e20d2afacf2b6e89438b2697d3dabaff5ab38a40bc689df43b",
+  "new": "3dae09a7adb654e20d2afacf2b6e89438b2697d3dabaff5ab38a40bc689df43b",
+  "dest": "MODS/LUTS/IRVIBES.Z3D"
+ },
+ "LEVEL.NKA": {
+  "old": "35f20f782769a77d0cfb05fa7e134676e1c6dfed3c0e9105ee61f1329967a50f",
+  "new": "35f20f782769a77d0cfb05fa7e134676e1c6dfed3c0e9105ee61f1329967a50f",
+  "dest": "MODS/APPS/LEVEL.NKA"
+ },
+ "LOG10.NKC": {
+  "old": "a48643181a2a068cd277cdc2c14c66d61ac5d6045924416b12163a6f97bdcb50",
+  "new": "a48643181a2a068cd277cdc2c14c66d61ac5d6045924416b12163a6f97bdcb50",
+  "dest": "MODS/LUTS/LOG10.NKC"
+ },
+ "LOG12.NKC": {
+  "old": "c0d6a1bff3454d92efd082cf0d4045dfdd2775c72a8a77ef56f4d68e8829e548",
+  "new": "c0d6a1bff3454d92efd082cf0d4045dfdd2775c72a8a77ef56f4d68e8829e548",
+  "dest": "MODS/LUTS/LOG12.NKC"
+ },
+ "LUT01.D4P": {
+  "old": "9a8191fe4d1ad1e8bebbca074a0e2136af91e66a1e3f57325789996e1e121810",
+  "new": "9a8191fe4d1ad1e8bebbca074a0e2136af91e66a1e3f57325789996e1e121810",
+  "dest": "MODS/LUTS/LUT01.D4P"
+ },
+ "LUT01.Z3D": {
+  "old": "de846e605ac52556cbfa609d5b648b6e7a8c89fc57c1eddd141b6f1dd40f3d12",
+  "new": "de846e605ac52556cbfa609d5b648b6e7a8c89fc57c1eddd141b6f1dd40f3d12",
+  "dest": "MODS/LUTS/LUT01.Z3D"
+ },
+ "MOD02.Z50": {
+  "old": "abc7628eb55123ea76f7d6bb0513891073ec33ee6fce80cea3ac1818296ba11f",
+  "new": "abc7628eb55123ea76f7d6bb0513891073ec33ee6fce80cea3ac1818296ba11f",
+  "dest": "MODS/MENU/MOD02.Z50"
+ },
+ "MOD03.Z50": {
+  "old": "353747c279b12dfd712df09bed53bc678938d2c8248ec50c55c38fd42a5a7fd7",
+  "new": "353747c279b12dfd712df09bed53bc678938d2c8248ec50c55c38fd42a5a7fd7",
+  "dest": "MODS/MENU/MOD03.Z50"
+ },
+ "MOD04.Z50": {
+  "old": "7ca981a143f780d5c1d0a833d9efd92c0c53f146bedf301bccbda9e37066c1d6",
+  "new": "7ca981a143f780d5c1d0a833d9efd92c0c53f146bedf301bccbda9e37066c1d6",
+  "dest": "MODS/MENU/MOD04.Z50"
+ },
+ "MOD05.Z50": {
+  "old": "31dd3ce3e026e603bc4b5153dddf74893dc992c67ae0959f00d043756cc5971a",
+  "new": "31dd3ce3e026e603bc4b5153dddf74893dc992c67ae0959f00d043756cc5971a",
+  "dest": "MODS/MENU/MOD05.Z50"
+ },
+ "MOD07.Z50": {
+  "old": "b06e6227222d51a5c0f2db4369f267e654f2ffc5abad451bc252cb57dc5f5c13",
+  "new": "b06e6227222d51a5c0f2db4369f267e654f2ffc5abad451bc252cb57dc5f5c13",
+  "dest": "MODS/MENU/MOD07.Z50"
+ },
+ "MOD08.Z50": {
+  "old": "b312c2c82bc385937bfd6379d8da892d059b3a5da075f885e07010a2fbff4bba",
+  "new": "b312c2c82bc385937bfd6379d8da892d059b3a5da075f885e07010a2fbff4bba",
+  "dest": "MODS/MENU/MOD08.Z50"
+ },
+ "MOD09.Z50": {
+  "old": "59624e2ef1a3bee1f7f49661e430305e3e203524f2b289b7b5e2fc40cdc4cb99",
+  "new": "59624e2ef1a3bee1f7f49661e430305e3e203524f2b289b7b5e2fc40cdc4cb99",
+  "dest": "MODS/MENU/MOD09.Z50"
+ },
+ "NORDIC.D4P": {
+  "old": "280b02c9c4c771fe475f181c4888dc3e04a898f215f66e2e606ea773452cf17b",
+  "new": "280b02c9c4c771fe475f181c4888dc3e04a898f215f66e2e606ea773452cf17b",
+  "dest": "MODS/LUTS/NORDIC.D4P"
+ },
+ "NORDIC.Z3D": {
+  "old": "5960ebca70708d017d9cce105d17ac5270c88362bf93221f6d9a2bec97d21a09",
+  "new": "5960ebca70708d017d9cce105d17ac5270c88362bf93221f6d9a2bec97d21a09",
+  "dest": "MODS/LUTS/NORDIC.Z3D"
+ },
+ "SCROLL.NES": {
+  "old": "3a7b4ae3bde43ef50a24875b7919f1806f5689190cc1c0b2e9338340a5348e57",
+  "new": "3a7b4ae3bde43ef50a24875b7919f1806f5689190cc1c0b2e9338340a5348e57",
+  "dest": "MODS/NES/SCROLL.NES"
+ },
+ "SILVER.D4P": {
+  "old": "19a9b21c912388cf4b7b0de9c106e4a48b3be488415aa9076a918e732e0cc9ee",
+  "new": "19a9b21c912388cf4b7b0de9c106e4a48b3be488415aa9076a918e732e0cc9ee",
+  "dest": "MODS/LUTS/SILVER.D4P"
+ },
+ "SILVER.Z3D": {
+  "old": "3ca14eecfced4e5057d8a1e4ef12d87451f09a9605345629c0ab52d0ca8da377",
+  "new": "3ca14eecfced4e5057d8a1e4ef12d87451f09a9605345629c0ab52d0ca8da377",
+  "dest": "MODS/LUTS/SILVER.Z3D"
+ },
+ "SPIRAL.GDE": {
+  "old": "5eaff0056c87bbc5ea5e3a12bd7d6188f0ee5d22e7c203d0052bf314e2d1cab2",
+  "new": "5eaff0056c87bbc5ea5e3a12bd7d6188f0ee5d22e7c203d0052bf314e2d1cab2",
+  "dest": "MODS/GUIDES/SPIRAL.GDE"
+ },
+ "SPIRALX.GDE": {
+  "old": "428a54f8ec3bce90ddb83013b7ed96abc4ea820f74f26fd321ee07bd62cb58e8",
+  "new": "428a54f8ec3bce90ddb83013b7ed96abc4ea820f74f26fd321ee07bd62cb58e8",
+  "dest": "MODS/GUIDES/SPIRALX.GDE"
+ },
+ "SPIRALXY.GDE": {
+  "old": "b31cf95a509a3bf5e0c1d7c8687c0e9f3104ada473170ec1bd71740ca9dbb144",
+  "new": "b31cf95a509a3bf5e0c1d7c8687c0e9f3104ada473170ec1bd71740ca9dbb144",
+  "dest": "MODS/GUIDES/SPIRALXY.GDE"
+ },
+ "SPIRALY.GDE": {
+  "old": "b1b4208272cf85f8c1c261a6cfd148781d98c225ac3cba3ebf8d7cd41d02ccdc",
+  "new": "b1b4208272cf85f8c1c261a6cfd148781d98c225ac3cba3ebf8d7cd41d02ccdc",
+  "dest": "MODS/GUIDES/SPIRALY.GDE"
+ },
+ "SUNSET.D4P": {
+  "old": "4ad973bb3b107ab4cc1c219174fdeb06732c3386546f2a5484c95803fc9f0efc",
+  "new": "4ad973bb3b107ab4cc1c219174fdeb06732c3386546f2a5484c95803fc9f0efc",
+  "dest": "MODS/LUTS/SUNSET.D4P"
+ },
+ "SUNSET.Z3D": {
+  "old": "f078c900d26633fc88042274d39176cf13ae385ddeae35f32c5d6bd1859152db",
+  "new": "f078c900d26633fc88042274d39176cf13ae385ddeae35f32c5d6bd1859152db",
+  "dest": "MODS/LUTS/SUNSET.Z3D"
+ },
+ "THIRDS.GDE": {
+  "old": "c1e3cb0e2925d79e3ca6dc7341d5663d9f8c2d35abdd4ffa8fee862205ef51cd",
+  "new": "c1e3cb0e2925d79e3ca6dc7341d5663d9f8c2d35abdd4ffa8fee862205ef51cd",
+  "dest": "MODS/GUIDES/THIRDS.GDE"
+ },
+ "TRIANGLE.GDE": {
+  "old": "4a705eb2124c4b2b48fc0c71e94901e49097e7604dd85b7e0eeac91e76b9c0e2",
+  "new": "4a705eb2124c4b2b48fc0c71e94901e49097e7604dd85b7e0eeac91e76b9c0e2",
+  "dest": "MODS/GUIDES/TRIANGLE.GDE"
+ },
+ "WARM.NKC": {
+  "old": "570010e8730b408653b382a4151929e45ec64189896f378556da364a551233e4",
+  "new": "570010e8730b408653b382a4151929e45ec64189896f378556da364a551233e4",
+  "dest": "MODS/LUTS/WARM.NKC"
+ },
+ "SNAKE.NKA": {
+  "old": "659d65c14d683ce7fe37ea70b1540b79e379406fd1b92adf0b23fa5472da9670",
+  "new": "659d65c14d683ce7fe37ea70b1540b79e379406fd1b92adf0b23fa5472da9670",
+  "dest": "MODS/APPS/SNAKE.NKA"
+ },
+ "OG30.LAB": {
+  "old": "8df123a9f767bc2907f8da2c949427d32cb77f8b135fd0f85d06f2172138ef38",
+  "new": "8df123a9f767bc2907f8da2c949427d32cb77f8b135fd0f85d06f2172138ef38",
+  "dest": "MODS/CONFIG/OG30.LAB"
+ },
+ "MOD06.Z50": {
+  "old": "871b772aa5c19c26a68e8e91ff8decea52e98d00551fc8d70604cd8f8a90096b",
+  "new": "871b772aa5c19c26a68e8e91ff8decea52e98d00551fc8d70604cd8f8a90096b",
+  "dest": "MODS/MENU/MOD06.Z50"
+ },
+ "PLAYDBG.NKA": {
+  "old": "d8ed5a5ddbd45c6e5529b0bda840ba8eede89e4f720ad4989bf0bca578b3e9dd",
+  "new": "d8ed5a5ddbd45c6e5529b0bda840ba8eede89e4f720ad4989bf0bca578b3e9dd",
+  "dest": "MODS/APPS/PLAYDBG.NKA"
+ },
+ "LUT02.D4P": {
+  "old": "d57871e024224a691c03a0994e34de58a436a92555123d0b19c229905567bac9",
+  "new": "d57871e024224a691c03a0994e34de58a436a92555123d0b19c229905567bac9",
+  "dest": "MODS/LUTS/LUT02.D4P"
+ },
+ "LUT02.Z3D": {
+  "old": "2982979e3f7121c46bc6ef6ef27e92744da76bfddd57e862653ea8b0d5d85dc7",
+  "new": "2982979e3f7121c46bc6ef6ef27e92744da76bfddd57e862653ea8b0d5d85dc7",
+  "dest": "MODS/LUTS/LUT02.Z3D"
+ },
+ "LUT03.D4P": {
+  "old": "042f25dea12a52b90ad0fbf249dff0e77aad3050cd8144047c38b640ef12894c",
+  "new": "042f25dea12a52b90ad0fbf249dff0e77aad3050cd8144047c38b640ef12894c",
+  "dest": "MODS/LUTS/LUT03.D4P"
+ },
+ "LUT03.Z3D": {
+  "old": "296981df6e9134c65e3dcb39ac182a452be243d828401cc18ff5e6fe3444e098",
+  "new": "296981df6e9134c65e3dcb39ac182a452be243d828401cc18ff5e6fe3444e098",
+  "dest": "MODS/LUTS/LUT03.Z3D"
+ },
+ "LUT04.D4P": {
+  "old": "454145a7dfdc9f055c7234c4d663357ddc7123ccd350882a92be81e62a4c7715",
+  "new": "454145a7dfdc9f055c7234c4d663357ddc7123ccd350882a92be81e62a4c7715",
+  "dest": "MODS/LUTS/LUT04.D4P"
+ },
+ "LUT04.Z3D": {
+  "old": "2f1f9cfa540cf62821cc0feeb2b13f8b2ffc05e4175a8929d638aa83fef3f809",
+  "new": "2f1f9cfa540cf62821cc0feeb2b13f8b2ffc05e4175a8929d638aa83fef3f809",
+  "dest": "MODS/LUTS/LUT04.Z3D"
+ },
+ "LUT05.D4P": {
+  "old": "fb3cb5915df35c7ac49e66e5af65f5c508f8bc2c80c99d8b5dd3d6de55672835",
+  "new": "fb3cb5915df35c7ac49e66e5af65f5c508f8bc2c80c99d8b5dd3d6de55672835",
+  "dest": "MODS/LUTS/LUT05.D4P"
+ },
+ "LUT05.Z3D": {
+  "old": "e53a06a3caa37a80eb624faacf52056ae96623bbcb4b751b04d51e7437a97fb9",
+  "new": "e53a06a3caa37a80eb624faacf52056ae96623bbcb4b751b04d51e7437a97fb9",
+  "dest": "MODS/LUTS/LUT05.Z3D"
+ },
+ "LUT07.D4P": {
+  "old": "d8266da5cf355e68390974fe875d0915e734384defe51050a05a97c96135ff3f",
+  "new": "d8266da5cf355e68390974fe875d0915e734384defe51050a05a97c96135ff3f",
+  "dest": "MODS/LUTS/LUT07.D4P"
+ },
+ "LUT07.Z3D": {
+  "old": "66abdce8eeb6464d23988659a1154145c43d8cbcf660d1ef167712eed3a422b9",
+  "new": "66abdce8eeb6464d23988659a1154145c43d8cbcf660d1ef167712eed3a422b9",
+  "dest": "MODS/LUTS/LUT07.Z3D"
+ },
+ "MOD10.Z50": {
+  "old": "26eb5f73a1df4695f840ccf7091898090d5587b168f6317a8944083ba4b39a84",
+  "new": "26eb5f73a1df4695f840ccf7091898090d5587b168f6317a8944083ba4b39a84",
+  "dest": "MODS/MENU/MOD10.Z50"
+ },
+ "LUT06.D4P": {
+  "old": "63ab1deddc6537abc094326349c1d58a6a5dadd12df4c188c01835b13fdbc27c",
+  "new": "63ab1deddc6537abc094326349c1d58a6a5dadd12df4c188c01835b13fdbc27c",
+  "dest": "MODS/LUTS/LUT06.D4P"
+ },
+ "LUT06.Z3D": {
+  "old": "bda35bb480d7203e7035776181b08891c7a74b5f82e9298f010e7018945efe6d",
+  "new": "bda35bb480d7203e7035776181b08891c7a74b5f82e9298f010e7018945efe6d",
+  "dest": "MODS/LUTS/LUT06.Z3D"
+ },
+ "Z50COLOR.HTM": {
+  "old": "8afc19d8f3aec4b6cd6b05e2de36efa35bf69c37057c292965e1b73b8c4f2d2c",
+  "new": "8afc19d8f3aec4b6cd6b05e2de36efa35bf69c37057c292965e1b73b8c4f2d2c",
+  "dest": "MODS/TOOLS/Z50COLOR.HTM"
+ },
+ "MOD01.Z50": {
+  "old": "6349d84345c5093c12fcbefd298ddc07dfb55df1e1f26dc0c5be46b15ed6877c",
+  "new": "6349d84345c5093c12fcbefd298ddc07dfb55df1e1f26dc0c5be46b15ed6877c",
+  "dest": "MODS/MENU/MOD01.Z50"
+ }
+}

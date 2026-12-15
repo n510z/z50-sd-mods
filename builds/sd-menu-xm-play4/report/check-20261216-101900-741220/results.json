@@ -1,0 +1,46 @@
+[
+  {
+    "call": 1,
+    "slot": 0,
+    "frame": 1,
+    "kind": "I",
+    "top_sum": 0,
+    "runner_up": 19,
+    "normal_mae": 0.0,
+    "repeat_mae": 129.5,
+    "result": "clean"
+  },
+  {
+    "call": 4,
+    "slot": 2,
+    "frame": 3,
+    "kind": "P",
+    "top_sum": 0,
+    "runner_up": 15,
+    "normal_mae": 128.1,
+    "repeat_mae": 2.5,
+    "result": "repeat"
+  },
+  {
+    "call": 8,
+    "slot": 6,
+    "frame": 7,
+    "kind": "P",
+    "top_sum": 0,
+    "runner_up": 11,
+    "normal_mae": 128.7,
+    "repeat_mae": 1.6,
+    "result": "repeat"
+  },
+  {
+    "call": 12,
+    "slot": 0,
+    "frame": 11,
+    "kind": "P",
+    "top_sum": 0,
+    "runner_up": 10,
+    "normal_mae": 129.8,
+    "repeat_mae": 2.3,
+    "result": "repeat"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "sha256": "37e173b8482ff0fb7288405c3d0fd58225d0d135895f4b02e8ae7c188e62789f",
+  "fixture": "WU Unicorn, mock SD, keys, LCD, OS, Nikon settings, label slots and UI services. Not physical camera navigation or recording.",
+  "files": {
+    "APP01.NKA": "5312000e5ce50a624fbdb42d18de9dd07eb4b8f4bf86f108380d07583a00666b",
+    "GRID01.GDE": "acc1d93c6f9f93f87cdda02e15614679b76ed03b14a6b0d8497705d9ee3d550a",
+    "LUT01.Z3D": "de846e605ac52556cbfa609d5b648b6e7a8c89fc57c1eddd141b6f1dd40f3d12",
+    "MOD08.Z50": "b312c2c82bc385937bfd6379d8da892d059b3a5da075f885e07010a2fbff4bba",
+    "MOD10.Z50": "454a43da49e6c278355fad788e515233065cea823dba40b5ad638dee0344f7c3"
+  },
+  "alternate": "a3aac4d985ebbb8107161bde1f39963892b96c7208b83e5331189324be34dff0",
+  "availability": {
+    "drop_in_and_remove": [
+      "Z3D",
+      "GDE",
+      "NKA",
+      "NES"
+    ],
+    "busy_label": "suppressed, restored on next mount with empty label"
+  },
+  "profiles": {
+    "movie": [
+      "OG 25P - 144 / 120",
+      "OG 30P - 150 / 126",
+      "UHD 25P",
+      "UHD 30P",
+      "OG 25P - 132 / 104"
+    ],
+    "photo": [],
+    "rates_bps": [
+      132000000,
+      104000000
+    ],
+    "disabled_persisted": true,
+    "rejected": [
+      "SQUARE",
+      "stale OK"
+    ]
+  },
+  "movie": {
+    "native": [
+      "SD PICTURE CONTROL",
+      "MY LUTS"
+    ],
+    "picker": [
+      "< SEA GLASS                  >",
+      "< SILVER MONO                >",
+      "< SEA GLASS                  >"
+    ],
+    "entry": "APPLV movie tile OK callback",
+    "cfg": "A off, B on, torn B falls back to A",
+    "all_off_and_back": true,
+    "active_lut_released": true,
+    "source_unchanged": true
+  },
+  "photo": {
+    "native": [
+      "SD PICTURE CONTROL",
+      "MY LUTS"
+    ],
+    "picker": [
+      "< SEA GLASS                  >",
+      "< SILVER MONO                >",
+      "< SEA GLASS                  >"
+    ],
+    "entry": "direct LIVE request",
+    "cfg": "A off, B on, torn B falls back to A",
+    "all_off_and_back": true,
+    "active_lut_released": true,
+    "source_unchanged": true
+  },
+  "passed": true
+}

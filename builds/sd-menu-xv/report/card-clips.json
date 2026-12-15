@@ -1,0 +1,240 @@
+[
+ {
+  "name": "DSC_0080.MOV",
+  "checked_frames": 126,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "width": 3216,
+  "height": 2160,
+  "frames": 126,
+  "seconds": 4.204,
+  "decoded": [
+   3216,
+   2160
+  ],
+  "fps": "30000/1001"
+ },
+ {
+  "name": "DSC_0081.MOV",
+  "checked_frames": 789,
+  "avc1": [
+   3840,
+   2160
+  ],
+  "width": 3840,
+  "height": 2160,
+  "frames": 789,
+  "seconds": 31.56,
+  "decoded": [
+   3216,
+   2160
+  ],
+  "fps": "25/1"
+ },
+ {
+  "name": "DSC_0082.MOV",
+  "checked_frames": 315,
+  "avc1": [
+   3840,
+   2160
+  ],
+  "width": 3840,
+  "height": 2160,
+  "frames": 315,
+  "seconds": 12.6,
+  "decoded": [
+   3216,
+   2160
+  ],
+  "fps": "25/1"
+ },
+ {
+  "name": "DSC_0083.MOV",
+  "checked_frames": 75,
+  "avc1": [
+   1920,
+   1080
+  ],
+  "width": 1920,
+  "height": 1080,
+  "frames": 75,
+  "seconds": 2.502,
+  "decoded": [
+   1920,
+   1080
+  ],
+  "fps": "30000/1001"
+ },
+ {
+  "name": "DSC_0084.MOV",
+  "checked_frames": 150,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "width": 3216,
+  "height": 2160,
+  "frames": 150,
+  "seconds": 5.005,
+  "decoded": [
+   3216,
+   2160
+  ],
+  "fps": "30000/1001"
+ },
+ {
+  "name": "DSC_0085.MOV",
+  "checked_frames": 84,
+  "avc1": [
+   3840,
+   2160
+  ],
+  "width": 3840,
+  "height": 2160,
+  "frames": 84,
+  "seconds": 3.36,
+  "decoded": [
+   3216,
+   2160
+  ],
+  "fps": "25/1"
+ },
+ {
+  "name": "DSC_0086.MOV",
+  "checked_frames": 78,
+  "avc1": [
+   3840,
+   2160
+  ],
+  "width": 3840,
+  "height": 2160,
+  "frames": 78,
+  "seconds": 3.12,
+  "decoded": [
+   3216,
+   2160
+  ],
+  "fps": "25/1"
+ },
+ {
+  "name": "DSC_0087.MOV",
+  "checked_frames": 72,
+  "avc1": [
+   3840,
+   2160
+  ],
+  "width": 3840,
+  "height": 2160,
+  "frames": 72,
+  "seconds": 2.88,
+  "decoded": [
+   3216,
+   2160
+  ],
+  "fps": "25/1"
+ },
+ {
+  "name": "DSC_0088.MOV",
+  "checked_frames": 114,
+  "avc1": [
+   4096,
+   2304
+  ],
+  "width": 4096,
+  "height": 2304,
+  "frames": 114,
+  "seconds": 4.56,
+  "decoded": [
+   4096,
+   2304
+  ],
+  "fps": "25/1"
+ },
+ {
+  "name": "DSC_0089.MOV",
+  "checked_frames": 99,
+  "avc1": [
+   3840,
+   2560
+  ],
+  "width": 3840,
+  "height": 2560,
+  "frames": 99,
+  "seconds": 3.96,
+  "decoded": [
+   3840,
+   2560
+  ],
+  "fps": "25/1"
+ },
+ {
+  "name": "DSC_0094.MOV",
+  "checked_frames": 72,
+  "avc1": [
+   3840,
+   2560
+  ],
+  "width": 3840,
+  "height": 2560,
+  "frames": 72,
+  "seconds": 2.88,
+  "decoded": [
+   3840,
+   2560
+  ],
+  "fps": "25/1"
+ },
+ {
+  "name": "DSC_0095.MOV",
+  "checked_frames": 126,
+  "avc1": [
+   3216,
+   2160
+  ],
+  "width": 3216,
+  "height": 2160,
+  "frames": 126,
+  "seconds": 4.204,
+  "decoded": [
+   3216,
+   2160
+  ],
+  "fps": "30000/1001"
+ },
+ {
+  "name": "DSC_0096.MOV",
+  "checked_frames": 150,
+  "avc1": [
+   4096,
+   2304
+  ],
+  "width": 4096,
+  "height": 2304,
+  "frames": 150,
+  "seconds": 6.0,
+  "decoded": [
+   4096,
+   2304
+  ],
+  "fps": "25/1"
+ },
+ {
+  "name": "DSC_0098.MOV",
+  "checked_frames": 63,
+  "avc1": [
+   3840,
+   2160
+  ],
+  "width": 3840,
+  "height": 2160,
+  "frames": 63,
+  "seconds": 2.52,
+  "decoded": [
+   3840,
+   2160
+  ],
+  "fps": "25/1"
+ }
+]

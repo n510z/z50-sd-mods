@@ -1,0 +1,109 @@
+{
+  "sha256": "c8818b6ad1ad420c6424dd29e05810547063c6b3c96e2eeb9640d5b31283d6cf",
+  "backend": "Unicorn with WX services and RTOS stubs",
+  "tests": {
+    "automatic PC 0": {
+      "name": "EMBER.Z3D",
+      "slot": 3,
+      "direct": 1,
+      "epoch": 2,
+      "effect": 24,
+      "blocked": 0,
+      "generation": 4,
+      "attempt": 1
+    },
+    "automatic PC 1": {
+      "name": "EMBER.Z3D",
+      "slot": 3,
+      "direct": 1,
+      "epoch": 2,
+      "effect": 24,
+      "blocked": 0,
+      "generation": 4,
+      "attempt": 1
+    },
+    "automatic PC 2": {
+      "name": "EMBER.Z3D",
+      "slot": 3,
+      "direct": 1,
+      "epoch": 2,
+      "effect": 24,
+      "blocked": 0,
+      "generation": 4,
+      "attempt": 1
+    },
+    "IR WS coefficients both IMP and green model": [
+      [
+        255,
+        0,
+        55
+      ],
+      [
+        163,
+        114,
+        127
+      ]
+    ],
+    "cancel keeps saved IR": true,
+    "first click selection": [
+      "< INFRARED VIBES             >",
+      {
+        "name": "IRVIBES.Z3D",
+        "slot": 3,
+        "direct": 1,
+        "epoch": 8,
+        "effect": 24,
+        "blocked": 0,
+        "generation": 1,
+        "attempt": 1
+      }
+    ],
+    "OK saves and reboots": true,
+    "movie pages": [
+      "VIDEO PROFILES",
+      "SD PICTURE CONTROL",
+      "LOG VIEW ASSIST",
+      "MY LUTS"
+    ],
+    "frame actions": [
+      [
+        1,
+        5,
+        0
+      ],
+      [
+        2,
+        5,
+        0
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        2,
+        4,
+        0
+      ]
+    ],
+    "VIDEO PROFILES drawn": [
+      "  OG 3840X2560 25P",
+      "  OG 3216X2160 30P"
+    ],
+    "delayed SD": [
+      80,
+      240,
+      240
+    ],
+    "OFF survives reboot": true,
+    "Nikon empty": true,
+    "Nikon no cubes": true,
+    "Nikon no pairs": true,
+    "Nikon missing marker": true,
+    "Nikon disabled": true,
+    "task unavailable: manual fallback": true,
+    "corrupt sidecar rejected, successful retry": true
+  },
+  "passed": true
+}

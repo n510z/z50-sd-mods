@@ -1,0 +1,43 @@
+{
+  "mode": "movie",
+  "case": "new",
+  "sha256": "09a518585368e8252f4bfbeb6ed5a0b40c52593243880d808052d016a0dc7481",
+  "files": 45,
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 2
+  },
+  "initial": {},
+  "before_injection": {
+    "ptr": "0xc2b5c1c8",
+    "work": 2,
+    "effect": 0,
+    "name": "",
+    "attempt": 1,
+    "gen": 0,
+    "scan": 0
+  },
+  "root": [
+    "VIDEO PROFILES",
+    "SD PICTURE CONTROL",
+    "LOG VIEW ASSIST",
+    "MY LUTS"
+  ],
+  "frame": [
+    "OG 3840x2560 25p",
+    "OG 3216x2160 30p"
+  ],
+  "after": {
+    "ptr": "0xc2b5c1c8",
+    "work": 2,
+    "effect": 0,
+    "name": "",
+    "attempt": 1,
+    "gen": 0,
+    "scan": 0
+  },
+  "menu_passed": true
+}

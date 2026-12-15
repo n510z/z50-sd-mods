@@ -1,0 +1,118 @@
+{
+  "selector": "movie",
+  "sha256": "cff102e6b607ea5cd91c72b01c0b6c9a5c0230f113c7b9871e6f73772009f154",
+  "pages": {
+    "root": [
+      {
+        "label": "SD ADD-ONS",
+        "callback": "0x11e1b155"
+      },
+      {
+        "label": "VIDEO PROFILES",
+        "callback": "0x11e1b149"
+      },
+      {
+        "label": "SD PICTURE CONTROL",
+        "callback": "0x11e1b13d"
+      },
+      {
+        "label": "APPS",
+        "callback": "0x11e1b131"
+      },
+      {
+        "label": "GAMES",
+        "callback": "0x11e1b125"
+      },
+      {
+        "label": "THEMES",
+        "callback": "0x11e1b119"
+      },
+      {
+        "label": "MY TOOLS",
+        "callback": "0x11e1b0f5"
+      },
+      {
+        "label": "LIVE GUIDES",
+        "callback": "0x11e1b0e9"
+      },
+      {
+        "label": "MY LUTS",
+        "callback": "0x11e1b0dd"
+      }
+    ],
+    "settings": [
+      {
+        "label": "SD ADD-ONS",
+        "callback": "0x11e1b155"
+      },
+      {
+        "label": "APPS",
+        "callback": "0x11e1b131"
+      },
+      {
+        "label": "GAMES",
+        "callback": "0x11e1b125"
+      },
+      {
+        "label": "MY TOOLS",
+        "callback": "0x11e1b0f5"
+      },
+      {
+        "label": "LIVE GUIDES",
+        "callback": "0x11e1b0e9"
+      }
+    ],
+    "pc": [
+      {
+        "label": "SD PICTURE CONTROL",
+        "callback": "0x11e1b13d"
+      },
+      {
+        "label": "MY LUTS",
+        "callback": "0x11e1b0dd"
+      }
+    ],
+    "frame": [
+      {
+        "label": "OG 25P - 144 / 120",
+        "callback": "0x11e1d8b9"
+      },
+      {
+        "label": "OG 30P - 150 / 126",
+        "callback": "0x11e1d8c5"
+      },
+      {
+        "label": "UHD 25P",
+        "callback": "0x11e1d8d1"
+      },
+      {
+        "label": "UHD 30P",
+        "callback": "0x11e1d8dd"
+      }
+    ]
+  },
+  "method": "GDB calls to sd_mount, sd_read_menu and sd_apply with real guest heap, settings and FAT32.",
+  "settings": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 2
+  },
+  "prior": "000000000000000000000000000000000000000000000000",
+  "injected": "555555555555555555d55555555554555555555555555555",
+  "first_call": "sd_mount",
+  "sd_files": 53,
+  "tabs": [
+    "SETTINGS",
+    "VIDEO PROFILES",
+    "SD PICTURE CONTROL",
+    "APPS",
+    "GAMES",
+    "THEMES",
+    "MY TOOLS",
+    "LIVE GUIDES",
+    "MY LUTS"
+  ],
+  "passed": true
+}

@@ -1,0 +1,32 @@
+{
+  "name": "XN",
+  "base": "XM",
+  "base_sha256": "9da748669619739b16141a605440eafe347a97f2c7fe10807ffc58f145cb6373",
+  "description": "EXAMPLE ONLY (needs keystone-engine). Shows every edit type: Thumb assembly, a 32-bit word, ASCII text and appended data. The asm edit re-encodes the XM allocation size instruction with the SAME value, so the image stays functionally identical to XM apart from the appended, unreferenced block.",
+  "edits": [
+    {
+      "addr": "0x11e1a4f4",
+      "old": "41f2a060",
+      "asm": "movw r0,#0x16a0",
+      "note": "Thumb-2 instruction: XM allocation size of the PLAY DEBUG state (build_xm.py 'allocate state')"
+    },
+    {
+      "addr": "0x11e147dc",
+      "old": "50584d31",
+      "u32": "0x314d5850",
+      "note": "XM ABI marker word 'PXM1' (unchanged value, shows the u32 form)"
+    },
+    {
+      "addr": "0x11e1fb9c",
+      "old_ascii": "XM 2160 30P",
+      "ascii": "XN 2160 30P",
+      "note": "visible indicator text"
+    },
+    {
+      "append": true,
+      "ascii": "Z50FW example block - not referenced by any code",
+      "pad": 64,
+      "note": "appended data: new code/data goes after the image end; jump to it from a hook"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "sha256": "dedcd892655e18783bef27857ca6c46e13f5735b913794867a3d0c5ad1dd56c0",
+  "fixture": "Unicorn C2.60, mocked SD, RTOS, key, screen and audio services",
+  "tabs": [
+    "SETTINGS",
+    "VIDEO PROFILES",
+    "SD PICTURE CONTROL",
+    "APPS",
+    "GAMES",
+    "THEMES",
+    "LIVE GUIDES"
+  ],
+  "photo": [
+    "SETTINGS",
+    "SD PICTURE CONTROL",
+    "APPS",
+    "GAMES",
+    "THEMES",
+    "PHOTO TOOLS",
+    "LIVE GUIDES"
+  ],
+  "toggles": true,
+  "reload": true,
+  "rate_and_mode": true,
+  "invalid_skipped": true,
+  "dendy_frames": [
+    43,
+    43
+  ]
+}

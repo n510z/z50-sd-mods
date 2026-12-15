@@ -1,0 +1,35 @@
+Z50_H264_MODEL base=0x24070000 irq=110 encode=1 all_intra=0 fps=10.00 hypothesis=1
+Z50_IIP_VIDEO input=1400x932 frames=3 linear=1 deferred=1
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=1 mask=2 y=80000000 delta=00848600
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=1 mask=2 y=80000080 delta=00848700
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=0 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=0 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=1 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=1 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=2 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=2 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_ROW seq=0 ch=0 row=3 mask=2 slots=0/80000000/0/0/0/0/0/0/0 sensor=308+3174 raw=00000000/00000000
+Z50_IIP_VIDEO_SLOT seq=0 row=4 slot=1 mask=2 y=80000000 delta=00848700
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_FINISH_CHAIN event=start coded_w=3840 coded_h=1080 state=recording
+Z50_H264_STREAM setup=0x00000003 period_ns=100000000 hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=0 slot=1 mask=2 y=80000000 delta=00848700
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_DMA n=1 seq=0 input=0 win=1 y=80000080 uv=80848780 size=3840x2160 pitch=3984 top=298 rows=3131 sensor=3174 raw=00000000/00000000 deferred=1 submitted=1 order=0 age=0 repeat=0 replaced_unread=0
+Z50_H264_TIMING coded=3840x2160 fps=25/1
+Z50_H264_NV12 frame=0 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=235/128/128 bytes=197318
+Z50_H264_ENCODE frame=0 size=3840x2160 mb=32400 mbs_sec=810000 au_bytes=197318 mode=X264_IDR silicon_budget=OK hypothesis=1
+Z50_IIP_VIDEO_SLOT seq=0 row=1 slot=1 mask=2 y=80000000 delta=00848700
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_DMA n=2 seq=0 input=1 win=1 y=80000080 uv=80848780 size=3840x2160 pitch=3984 top=298 rows=3131 sensor=3174 raw=00000000/00000000 deferred=1 submitted=1 order=1 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=1 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=235/128/128 bytes=151129
+Z50_IIP_VIDEO_SLOT seq=0 row=2 slot=1 mask=2 y=80000000 delta=00848700
+Z50_IIP_CROP sensor=308+3174 T2=7/5 in=3174 out=2268 ISP=4000/2268/8/2236 valid=1 T1=5600/4000 cycle=14 offX=6 width=3976
+Z50_IIP_VIDEO_DMA n=3 seq=0 input=2 win=1 y=80000080 uv=80848780 size=3840x2160 pitch=3984 top=298 rows=3131 sensor=3174 raw=00000000/00000000 deferred=1 submitted=1 order=2 age=0 repeat=0 replaced_unread=0
+Z50_H264_NV12 frame=2 y=80000080 uv=80848780 stride=3984 pitch480=40000f90 e08=00000000 sample=235/128/128 bytes=151650
+Z50_H264_STOP frames=3 bank=1 bank_off=0x7a161 hypothesis=1

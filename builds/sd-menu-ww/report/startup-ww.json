@@ -1,0 +1,103 @@
+{
+  "sha256": "cff102e6b607ea5cd91c72b01c0b6c9a5c0230f113c7b9871e6f73772009f154",
+  "model": "Unicorn ARM with mock SD, RTOS and Nikon services",
+  "cases": [
+    {
+      "name": "camera",
+      "rc": 7,
+      "initial": [
+        "0x55554555",
+        "0x55555555"
+      ]
+    },
+    {
+      "name": "empty",
+      "rc": 7,
+      "initial": [
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "name": "fill",
+      "rc": 7,
+      "initial": [
+        "0x55555555",
+        "0x55555555"
+      ]
+    },
+    {
+      "name": "camera-2026-12-15",
+      "rc": 7,
+      "initial": [
+        "0xd55d654c",
+        "0x5ddcdd7d"
+      ]
+    },
+    {
+      "name": "noise-ram-pointer",
+      "rc": 7,
+      "initial": [
+        "0x55555555",
+        "0xd5555554"
+      ]
+    },
+    {
+      "name": "noise-unknown",
+      "rc": 7,
+      "initial": [
+        "0x12345678",
+        "0x87654321"
+      ]
+    },
+    {
+      "name": "noise-L-unaligned",
+      "rc": 7,
+      "initial": [
+        "0x5555554c",
+        "0xc5555555"
+      ]
+    },
+    {
+      "name": "lut1",
+      "rc": -32,
+      "initial": [
+        "0x3154554c",
+        "0xc2040000"
+      ]
+    },
+    {
+      "name": "lut2",
+      "rc": -32,
+      "initial": [
+        "0x3254554c",
+        "0xc2040000"
+      ]
+    },
+    {
+      "name": "lut3",
+      "rc": -32,
+      "initial": [
+        "0x3354554c",
+        "0xc2b89030"
+      ]
+    },
+    {
+      "name": "l4t8",
+      "rc": -32,
+      "initial": [
+        "0x3854344c",
+        "0xc2b89030"
+      ]
+    },
+    {
+      "name": "sdm1-damaged",
+      "rc": -32,
+      "initial": [
+        "0x314d4453",
+        "0x5ddcdd7d"
+      ]
+    }
+  ],
+  "passed": true
+}

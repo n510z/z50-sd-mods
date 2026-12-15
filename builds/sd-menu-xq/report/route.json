@@ -1,0 +1,191 @@
+{
+  "sha": "71ff05cf18459d3938a94c103f08f6501049e927261e49c2a0ea11deaab87f72",
+  "physical": false,
+  "scope": "CPU emulation to mux open with simulated file service, SD, clock and transport; no real H264",
+  "cases": [
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "normal",
+      "attempts": [
+        "A:\\Z50PLAY\\3CAF8C06.MOV"
+      ],
+      "status": [
+        1,
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "normal",
+      "attempts": [
+        "A:\\Z50PLAY\\242205F2.MOV"
+      ],
+      "status": [
+        1,
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "normal",
+      "attempts": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ],
+      "status": [
+        1,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "missing",
+      "attempts": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ],
+      "status": [
+        1,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "duration",
+      "attempts": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ],
+      "status": [
+        1,
+        5,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "short",
+      "attempts": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ],
+      "status": [
+        1,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "wrong",
+      "attempts": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ],
+      "status": [
+        1,
+        5,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "heap",
+      "attempts": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ],
+      "status": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "offline",
+      "attempts": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ],
+      "status": [
+        1,
+        2,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "retry",
+      "attempts": [
+        "A:\\Z50PLAY\\3CAF8C06.MOV",
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ],
+      "status": [
+        1,
+        7,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "fail",
+      "attempts": [
+        "A:\\Z50PLAY\\3CAF8C06.MOV",
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ],
+      "status": [
+        1,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "a:/dcim/100NZ_50/DSC_0068.MOV",
+      "case": "normal",
+      "attempts": [
+        "A:\\Z50PLAY\\3CAF8C06.MOV"
+      ],
+      "status": [
+        1,
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "case": "normal",
+      "attempts": [
+        "A:\\Z50PLAY\\3CAF8C06.MOV"
+      ],
+      "status": [
+        1,
+        6,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "DCIM/100NZ_50/DSC_0068.MOV",
+      "case": "normal",
+      "attempts": [
+        "A:\\Z50PLAY\\3CAF8C06.MOV"
+      ],
+      "status": [
+        1,
+        6,
+        1,
+        0
+      ]
+    }
+  ]
+}

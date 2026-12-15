@@ -1,0 +1,724 @@
+{
+  "format": "z50chain/1",
+  "camera": "Nikon Z 50, firmware C 2.60",
+  "stock": {
+    "file": "eg1630_026000.bi",
+    "sha256": "57e834fac8f921c18c99abe0b1469edbaca71cb1957794bb9f138bd223d30fc1",
+    "size": 31404090,
+    "package": "Z_50_0260.bin",
+    "package_sha256": "69745c9e8f3156e936918e62a4a1fad18e7078e9ea3b95d8b8e08144b1542e49",
+    "package_block_sha256": [
+      "0f0ff8c955024415",
+      "2ffff73726b53fb5",
+      "a9112250fda551c1",
+      "112010841df4a9b9",
+      "222ce27aa96ffa75",
+      "a514663773fb3271",
+      "7d4cf1a4c70908c3",
+      "19f8c15a0f9213d0",
+      "033c4e05227cd49a",
+      "e3ab5ed3edb2f568",
+      "09e5725dbce10662",
+      "d6019ad4bd2b6e03",
+      "e1fba19bc23e77e7",
+      "1fd24b3b21111d50",
+      "246b24be2e4dfc69",
+      "1180ad4e9b234889",
+      "297e45a746d1314d",
+      "3de873f62c64a603",
+      "91ac3a1b9c811ad4",
+      "128c55208c05cd93",
+      "e7c8a2c5260f446f",
+      "2727d631fb48f05d",
+      "e6791d877c479e12",
+      "4ba425dc86bdaed6",
+      "2d7bf97cce51a096",
+      "ae650352e5211595",
+      "68843c9f54a10184",
+      "5bfb2b4a3187568a",
+      "5f2d5d22583ebfa9",
+      "3488f8fe9db6f914",
+      "94b0272f2dd82444",
+      "85b24d0e33e49290",
+      "b9d0dccf4c0c12e7",
+      "97ee89bec8731c30",
+      "bf0f6f7a9855f21a",
+      "35ec003d6f1579f6",
+      "d71055a8d7fa1ad1",
+      "596285f135d46550",
+      "d59e21418af0112b",
+      "e29fe8dadee3bac3",
+      "7033e2a8815b344f",
+      "ac334a59836adc85",
+      "36a2bd3e7736bca2",
+      "da78129751b014cd",
+      "e5819512ddbd6bcf",
+      "6739628ab5f74cdc",
+      "56bb316543070f88",
+      "5e0c68f923704ab8",
+      "36e9618a2080e58b",
+      "fb544fdcdd401da0",
+      "46d2c6193905b63f",
+      "30b8a6abb37ebadd",
+      "9faf243f23af69c8",
+      "749ccb18b0957a71",
+      "905fc0ddf0c0458a",
+      "59619715273c26e5",
+      "40bbf9704eba3bde",
+      "d3a6047e23a6c53f",
+      "e1b53a1ace16bcd7",
+      "4499b286feaf45e2",
+      "cc6212f39b16dd2c",
+      "2692c0e7eebf18fc",
+      "9c99f88ce6542d22",
+      "2729e5d1e8eaea2a",
+      "217f513df4a41035",
+      "9efceb5945bb932a",
+      "c7d05966968470d6",
+      "9ecbcb21dc20ad29",
+      "1dde5e1e3047dc80",
+      "c20241b9bd69a257",
+      "9dff3899d901a80b",
+      "1ffd0514899b9e21",
+      "038e1aa81c22c4c0",
+      "2ddc411103286757",
+      "b0391900a1293570",
+      "37173c15c9863772",
+      "a45d17787f143710",
+      "be8a66737134bc8d",
+      "d1f8e125ca33f7f4",
+      "8e39f1d2ebb85e5e",
+      "62372dec91e56e1e",
+      "c82712de5b7a0832",
+      "92c4717240982029",
+      "9655642590a959fd",
+      "a6d4cc0de3bb88ae",
+      "f21050415f75a32f",
+      "21f80a326bff0dbb",
+      "83753c879306926e",
+      "b0a9ff74a90746eb",
+      "bf6b00964ed18b10",
+      "c3a9d6ae601c1e3d",
+      "0d9ed43903f44e10",
+      "73facb8b2fa7d9a7",
+      "f53a109996210955",
+      "1d56a28c40a8bddf",
+      "52f2b42b9fd96c78",
+      "62859cbba9c697ba",
+      "0b64566dde25e841",
+      "cdf00badb2859a6a",
+      "d5c6b640360b03f4",
+      "9952f68e2f6c091c",
+      "0016460255e74760",
+      "90faba9f11d12212",
+      "ee109c9c0d0a1dcd",
+      "86c7e94715f2326f",
+      "6b0afbb67534f7b1",
+      "cf1d74f62c0487ed",
+      "2c3b49e77afaa8c5",
+      "994cffcbdff64026",
+      "489413eb3c21dc29",
+      "6f4697e6c4b3ac92",
+      "e3d7cdf19eced57b",
+      "3ae94083b527fb70",
+      "07b9586d8dbfb78b",
+      "572adb5092322e77",
+      "7b8f11218679bba3",
+      "99c2ba57cd2605ff",
+      "d2a22de87ee0851f",
+      "1c2f5b2e5207f815",
+      "1c04fe5f180912b6",
+      "427109f18957bbd0",
+      "ee958556200e7263",
+      "7d10d7c4a59bcf57",
+      "7264edab4417e60f",
+      "eac9b8a2bc11b35b",
+      "b14eacfbe120619e",
+      "9ebe47cbaf9149b1",
+      "56c0fe9f8117dbd9",
+      "7e8cf503c5ca6113",
+      "3fe9a9071e49918b",
+      "b2ba0cd3b052d3df",
+      "55f479ac9aa1393d",
+      "4e27f36e03c454db",
+      "b0c81ef9c353353d",
+      "4b755723f5116811",
+      "2197d8a563b6c3ad",
+      "ba035452333af0ec",
+      "b62d7811c123c633",
+      "25c285ce9fa817b6",
+      "77c632650a90dc38",
+      "5f0b2b327fcbfe6b",
+      "227ed42813c2c6e5",
+      "4a38bed081fdda88",
+      "6445b3c50c33ac9b",
+      "55b71e35daa31743",
+      "0f8b6ca7d11b0ab9",
+      "36c06ff31fac5f4f",
+      "2d873fa30750fb53",
+      "31ca1a74301da417",
+      "3ac64d8456d27ff9",
+      "f452e7aab9995d61",
+      "1194062a346a20ca",
+      "1adf30483085d7b6",
+      "1418419088987048",
+      "d49eaf9ebb6f6b4a",
+      "75fa1436de199350",
+      "d0b0c465ea84811f",
+      "4edb65501345b0c3",
+      "1c35ff25215e4737",
+      "cae9a9d466e1d3ee",
+      "a5c49e5bac6a69fd",
+      "0a9dd1da9874be30",
+      "7c5c56bbf42c23eb",
+      "d32688adf467a2de",
+      "7244dff5d3ea29f4",
+      "4822672ed65948ca",
+      "65c4452f109935f0",
+      "268ad63cf2203dcd",
+      "f7847fca7e7b4001",
+      "4a2ce77d1be8f412",
+      "ebe54e16f8fe36ca",
+      "7e648719703119c1",
+      "db07b43183b195b1",
+      "adb0a094791b33fd",
+      "7b5510b6bf2504eb",
+      "1baab94e643c9721",
+      "d99803fb46bb1d19",
+      "748459fb4e519786",
+      "cb7eba167a8dbb84",
+      "aebc6669e96e507c",
+      "53d5cffa90dfbd8e",
+      "f1dea179d78d9723",
+      "c51ff9df4da967c5",
+      "fbde7407867a1d8d",
+      "e7dbc1fc7c322b55",
+      "4a37296df8f9205e",
+      "c6f8f9ee507cd107",
+      "028950f058a5a8bf",
+      "59cf658947a37a16",
+      "25477bed4a76f0e1",
+      "7b80d95d989e5c6c",
+      "90b2a177045f192e",
+      "e40795330212bf01",
+      "da89bacec3652181",
+      "29092b07b57f792c",
+      "be3c095c95983a9b",
+      "4f3b03854d640f38",
+      "9ba6d99dcee414ef",
+      "d59271be9376422f",
+      "60fff754ba470e20",
+      "e733360536c314b7",
+      "a0bace4806b3e78d",
+      "7df3564c35a4bc6e",
+      "0213529b447b9363",
+      "2f0a3d7e9295981b",
+      "b18e0978f7177145",
+      "e6305476a10679d6",
+      "868641374db3b6ef",
+      "be214196f41b4a70",
+      "52f22656a9cf4e4f",
+      "d38e1a288ba9ac2e",
+      "0f23205fd189f49f",
+      "6a5a7a9bebb3f11b",
+      "fa43df3aeebd60bb",
+      "25247ad6ba3c4b88",
+      "5ebec3cfc9acf32e",
+      "c0ecb7a7ceb7331d",
+      "bbda80392c039696",
+      "ff9520897e386a03",
+      "ed55a238b83d84ef",
+      "f9d50b129efb25e0",
+      "82583f804d804927",
+      "8e070b146a67a4d6",
+      "5b230cd21e8223e7",
+      "b87e6125aaf06d6b",
+      "1d6e405a7b5acf8d",
+      "da1b10b2d55bdb31",
+      "59550f848d68b7fc",
+      "bd4d9a21d0150167",
+      "1dc89ad82b43f005",
+      "2e84da41fe0b45ab",
+      "55d83a6ec24f44b0",
+      "750815ed0351fb10",
+      "f2f120440633317f",
+      "58f9f4fc80b0f6f8",
+      "92cfe0e544d01e3d",
+      "393b3e275cd1fe78",
+      "2f90b4b3109b3fc1",
+      "e8c4820bbcf8a403",
+      "4eb5ec527e2fb612",
+      "6e8e1793bfaee69b",
+      "6881111c46491b89",
+      "1fef938344245809",
+      "35fb24c047e923bc",
+      "847a99c2b3b76e0b",
+      "ba7c83f27b0320f3",
+      "4f477387b8fe708e",
+      "6b24503f9ba23a08",
+      "ad1bb52cd7c1ae99",
+      "9c45c14c56dd0127",
+      "f29c062a8432c707",
+      "a7c58e81a155e35c",
+      "70a0dfbbc2830064",
+      "54806b0a84f64312",
+      "3fff23db4f4033f1",
+      "5df094119784c6b7"
+    ],
+    "package_block_sha256_note": "SHA-256 (first 8 bytes) of the decrypted body per 64 KiB key block; hashes only, used by recover_key"
+  },
+  "builds": {
+    "WE": {
+      "parent": "stock",
+      "patch": "WE.z50p.json",
+      "file": "EG1630WE.BIN",
+      "sha256": "96947f380e678103cd72a81688df9f5f619a87ea8a877a97df17da63875ae7ac",
+      "size": 31425306,
+      "note": "S144 Open Gate base used by the first SD-menu prototypes",
+      "workspace": [
+        "emulator/output/open-gate-s144/EG1630WE.BIN"
+      ]
+    },
+    "WI": {
+      "parent": "stock",
+      "patch": "WI.z50p.json",
+      "file": "EG1630WI.BIN",
+      "sha256": "11e4ec2479de6061ac94127063c8c6be94179c89a8d85e17549bec7c0fddd180",
+      "size": 31426274,
+      "note": "USB-write line, base image for the emulator",
+      "workspace": [
+        "mv10/apps/out/usbw/EG1630WI.BIN"
+      ]
+    },
+    "WO": {
+      "parent": "stock",
+      "patch": "WO.z50p.json",
+      "file": "EG1630WO.BIN",
+      "sha256": "39cbfe04bd0a0e62532451f4b7f46474e18b74784a306b267575ce4f44d511ac",
+      "size": 31429678,
+      "note": "USB remote + touch (S153); root of the SD add-on line",
+      "workspace": [
+        "mv10/apps/out/usbw/EG1630WO.BIN"
+      ]
+    },
+    "WP": {
+      "parent": "WO",
+      "patch": "WP.z50p.json",
+      "file": "EG1630WP.BIN",
+      "sha256": "c3c1d812002f393b64ae4bb330c3fdeb4ef589f03d55d7a5dc9afe9826ffbb2d",
+      "size": 31450786,
+      "note": "SD MENU, LUT library",
+      "workspace": [
+        "open+lut/sd-menu-wo/out/EG1630WP.BIN"
+      ],
+      "builder": "sd-menu-wo/build.py"
+    },
+    "WQ": {
+      "parent": "WO",
+      "patch": "WQ.z50p.json",
+      "file": "EG1630WQ.BIN",
+      "sha256": "73a948df96f7577aed18de37d8c53d53bfe6cd6c17c55e181c86d8d30ee5bea6",
+      "size": 31450974,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-wq/out/EG1630WQ.BIN"
+      ],
+      "builder": "sd-menu-wq/build.py"
+    },
+    "WR": {
+      "parent": "WO",
+      "patch": "WR.z50p.json",
+      "file": "EG1630WR.BIN",
+      "sha256": "f35afe3ca2cab95144a7f931f4bd2dafc777e3209153804f6bb58a7534a24956",
+      "size": 31451050,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-wr/out/EG1630WR.BIN"
+      ],
+      "builder": "sd-menu-wr/build.py"
+    },
+    "WS": {
+      "parent": "WO",
+      "patch": "WS.z50p.json",
+      "file": "EG1630WS.BIN",
+      "sha256": "1b5377a0062c9e80a827aa17187ba0ab2afdb8924930c56bd366d0b54a369405",
+      "size": 31453538,
+      "note": "first build where the LUT colour is in the recorded MOV [CAM]",
+      "workspace": [
+        "open+lut/sd-menu-ws/out/EG1630WS.BIN"
+      ],
+      "builder": "sd-menu-ws/build.py"
+    },
+    "WT": {
+      "parent": "WO",
+      "patch": "WT.z50p.json",
+      "file": "EG1630WT.BIN",
+      "sha256": "966dd31db7cf4d93863477cdb3da2c784aa1e258298e9b797de8f08ed2a4d393",
+      "size": 31452234,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-wt/out/EG1630WT.BIN"
+      ],
+      "builder": "sd-menu-wt/build.py"
+    },
+    "WU": {
+      "parent": "WO",
+      "patch": "WU.z50p.json",
+      "file": "EG1630WU.BIN",
+      "sha256": "37e173b8482ff0fb7288405c3d0fd58225d0d135895f4b02e8ae7c188e62789f",
+      "size": 31454990,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-wu/out/EG1630WU.BIN"
+      ],
+      "builder": "sd-menu-wu/build.py"
+    },
+    "WV": {
+      "parent": "WO",
+      "patch": "WV.z50p.json",
+      "file": "EG1630WV.BIN",
+      "sha256": "a32200d50bb4201f164da28fdd436c4cd9ce2098017b7c9982fec2cd2d4003e8",
+      "size": 31455142,
+      "note": "S238: 4096x2304 25p on camera",
+      "workspace": [
+        "open+lut/sd-menu-wv/out/EG1630WV.BIN"
+      ],
+      "builder": "sd-menu-wv/build.py"
+    },
+    "WW": {
+      "parent": "WO",
+      "patch": "WW.z50p.json",
+      "file": "EG1630WW.BIN",
+      "sha256": "cff102e6b607ea5cd91c72b01c0b6c9a5c0230f113c7b9871e6f73772009f154",
+      "size": 31455758,
+      "note": "LUT colour path fixes",
+      "workspace": [
+        "open+lut/sd-menu-ww/out/EG1630WW.BIN"
+      ],
+      "builder": "sd-menu-ww/build.py"
+    },
+    "WX": {
+      "parent": "WU",
+      "patch": "WX.z50p.json",
+      "file": "EG1630WX.BIN",
+      "sha256": "75a1395208dbe7fee99d964452801e35780405432c7f6452f440e92c4adc5198",
+      "size": 31450986,
+      "note": "kit base for WY/WZ",
+      "workspace": [
+        "open+lut/sd-menu-wy/wx/EG1630WX.BIN"
+      ]
+    },
+    "WY": {
+      "parent": "WX",
+      "patch": "WY.z50p.json",
+      "file": "EG1630WY.BIN",
+      "sha256": "c8818b6ad1ad420c6424dd29e05810547063c6b3c96e2eeb9640d5b31283d6cf",
+      "size": 31451870,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-wy/out/EG1630WY.BIN"
+      ],
+      "builder": "sd-menu-wy/build.py"
+    },
+    "WZ": {
+      "parent": "WX",
+      "patch": "WZ.z50p.json",
+      "file": "EG1630WZ.BIN",
+      "sha256": "09a518585368e8252f4bfbeb6ed5a0b40c52593243880d808052d016a0dc7481",
+      "size": 31454226,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-wz/out/EG1630WZ.BIN"
+      ],
+      "builder": "sd-menu-wz/build.py"
+    },
+    "XA": {
+      "parent": "WZ",
+      "patch": "XA.z50p.json",
+      "file": "EG1630XA.BIN",
+      "sha256": "ad0ffd74a615094bdbf535e1e6acc0f887ef9f33ecd8433c7cbaa1cf08703d4c",
+      "size": 31455126,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-xa/out/EG1630XA.BIN"
+      ],
+      "builder": "sd-menu-xa/build_xa.py"
+    },
+    "XB": {
+      "parent": "XA",
+      "patch": "XB.z50p.json",
+      "file": "EG1630XB.BIN",
+      "sha256": "1b2bdc2cb2ead4b8c956f18f5e6aeb47c71e2fddcfb2fc2c743d8f3ccaf89dfb",
+      "size": 31455478,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-xb/out/EG1630XB.BIN"
+      ],
+      "builder": "sd-menu-xb/build_xb.py"
+    },
+    "XC": {
+      "parent": "XB",
+      "patch": "XC.z50p.json",
+      "file": "EG1630XC.BIN",
+      "sha256": "ff2b4c1e2aeefc7f525a184e12cffb573de751e8f63305cf2c8b99eab6873161",
+      "size": 31456522,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-xc/out/EG1630XC.BIN"
+      ],
+      "builder": "sd-menu-xc/build_xc.py"
+    },
+    "XD": {
+      "parent": "XB",
+      "patch": "XD.z50p.json",
+      "file": "EG1630XD.BIN",
+      "sha256": "e5048aff32fdf07475e72eec2419104a216f2692ee05dc6aec286412333dbc29",
+      "size": 31456602,
+      "note": "OG30 ring 48",
+      "workspace": [
+        "open+lut/sd-menu-xd/out/EG1630XD.BIN"
+      ],
+      "builder": "sd-menu-xd/build_xd.py"
+    },
+    "XE": {
+      "parent": "XD",
+      "patch": "XE.z50p.json",
+      "file": "EG1630XE.BIN",
+      "sha256": "5ee448be6426ab95902d66a89965d217975bd47501a059bf9aa67173d2830891",
+      "size": 31456666,
+      "note": "OG30 ring 55",
+      "workspace": [
+        "open+lut/sd-menu-xe/out/EG1630XE.BIN"
+      ],
+      "builder": "sd-menu-xe/build_xe.py"
+    },
+    "XF": {
+      "parent": "XD",
+      "patch": "XF.z50p.json",
+      "file": "EG1630XF.BIN",
+      "sha256": "67701819b90c6fecc7f05d5cdfc81242562ac050b05141d4b329e1d152d38cbd",
+      "size": 31456602,
+      "note": "NOT recommended (OG30 cancel, Play band)",
+      "workspace": [
+        "open+lut/sd-menu-xf/out/EG1630XF.BIN"
+      ],
+      "builder": "sd-menu-xf/build_xf.py"
+    },
+    "XG": {
+      "parent": "XF",
+      "patch": "XG.z50p.json",
+      "file": "EG1630XG.BIN",
+      "sha256": "1b9661c3da31bd9631738b509590da6961ac92b9dd336811140062a598e4ab8e",
+      "size": 31457010,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-xg/out/EG1630XG.BIN"
+      ],
+      "builder": "sd-menu-xg/build_xg.py"
+    },
+    "XH": {
+      "parent": "XF",
+      "patch": "XH.z50p.json",
+      "file": "EG1630XH.BIN",
+      "sha256": "a00b2997c4892b00470d3915f218ed158cee8c0b4c4e524ff1da60cd11e841c1",
+      "size": 31457010,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-xh/out/EG1630XH.BIN"
+      ],
+      "builder": "sd-menu-xh/build_xh.py"
+    },
+    "XH-R2": {
+      "parent": "XF",
+      "patch": "XH-R2.z50p.json",
+      "file": "EG1630XH.BIN",
+      "sha256": "9a6511b5af8d5e24b83253a8cbca0112011c407119ccafae564e320390096a7b",
+      "size": 31457010,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-xh-r2/out/EG1630XH.BIN"
+      ],
+      "builder": "sd-menu-xh-r2/build_xh.py"
+    },
+    "XJ": {
+      "parent": "XF",
+      "patch": "XJ.z50p.json",
+      "file": "EG1630XJ.BIN",
+      "sha256": "baaeacafe75632b23305b83927194722316e9a09e7ac4702e38f27e47537447e",
+      "size": 31457010,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-xj/out/EG1630XJ.BIN"
+      ],
+      "builder": "sd-menu-xj/build_xj.py"
+    },
+    "XK": {
+      "parent": "XJ",
+      "patch": "XK.z50p.json",
+      "file": "EG1630XK.BIN",
+      "sha256": "f543869354dd81adbd796dc4e38fce953507b8abac799d0fc4dda8764120bc3f",
+      "size": 31457010,
+      "note": "",
+      "workspace": [
+        "open+lut/sd-menu-xk/out/EG1630XK.BIN"
+      ],
+      "builder": "sd-menu-xk/build_xk.py"
+    },
+    "XL": {
+      "parent": "XJ",
+      "patch": "XL.z50p.json",
+      "file": "EG1630XL.BIN",
+      "sha256": "18cdd15777b234658cb9f701f669fa769e6feebfe3b5a8e26af060cd3fb5b495",
+      "size": 31457010,
+      "note": "PLAY DEBUG",
+      "workspace": [
+        "open+lut/sd-menu-xl/out/EG1630XL.BIN"
+      ],
+      "builder": "sd-menu-xl/build_xl.py"
+    },
+    "XM": {
+      "parent": "XJ",
+      "patch": "XM.z50p.json",
+      "file": "EG1630XM.BIN",
+      "sha256": "9da748669619739b16141a605440eafe347a97f2c7fe10807ffc58f145cb6373",
+      "size": 31457010,
+      "note": "OG30 via USB, DSC_0071 65.065 s [CAM]. See PLAY 4 tests.",
+      "workspace": [
+        "open+lut/sd-menu-xm/out/EG1630XM.BIN"
+      ],
+      "builder": "sd-menu-xm/build_xm.py"
+    },
+    "XN": {
+      "parent": "XM",
+      "patch": "XN.z50p.json",
+      "file": "EG1630XN.BIN",
+      "sha256": "41e107a2c062a7706f175ae91739abbe726371d8fa2b8c5454ba39fc2fa4f41c",
+      "size": 31457270,
+      "note": "PLAY proxy experiment, requires prebuilt copies",
+      "workspace": [
+        "open+lut/sd-menu-xn/out/EG1630XN.BIN"
+      ],
+      "builder": "sd-menu-xn/build.py"
+    },
+    "XQ": {
+      "parent": "XN",
+      "patch": "XQ.z50p.json",
+      "file": "EG1630XQ.BIN",
+      "sha256": "71ff05cf18459d3938a94c103f08f6501049e927261e49c2a0ea11deaab87f72",
+      "size": 31457270,
+      "note": "OG30 regression on camera 0075/76",
+      "workspace": [
+        "open+lut/sd-menu-xq/out/EG1630XQ.BIN"
+      ],
+      "builder": "sd-menu-xq/build_q.py"
+    },
+    "XR": {
+      "parent": "XQ",
+      "patch": "XR.z50p.json",
+      "file": "EG1630XR.BIN",
+      "sha256": "376bd06fa374e18e0410feaa7a09be114ad34cb5c346227ce0cc0350e64fddaf",
+      "size": 31457270,
+      "note": "OG30 MOV 0078 on camera, short take",
+      "workspace": [
+        "open+lut/sd-menu-xr/out/EG1630XR.BIN"
+      ],
+      "builder": "sd-menu-xr/build_r.py"
+    },
+    "XS": {
+      "parent": "XR",
+      "patch": "XS.z50p.json",
+      "file": "EG1630XS.BIN",
+      "sha256": "4377b567670f1a168b3e82c6386cb91924f502ed3a80cb51406b722450b6d874",
+      "size": 31457270,
+      "note": "Timing, stable badge checks and original playback",
+      "workspace": [
+        "open+lut/sd-menu-xs/out/EG1630XS.BIN"
+      ],
+      "builder": "sd-menu-xs/build_s.py"
+    },
+    "XT": {
+      "parent": "XS",
+      "patch": "XT.z50p.json",
+      "file": "EG1630XT.BIN",
+      "sha256": "7c2b464adab004fd64d9618711317f897b7d0cf204af2eb925b7bc6e30849e0c",
+      "size": 31457270,
+      "note": "PLAY crop, display repaint",
+      "workspace": [
+        "open+lut/sd-menu-xt/out/EG1630XT.BIN"
+      ],
+      "builder": "sd-menu-xt/build_t.py"
+    },
+    "XU": {
+      "parent": "XT",
+      "patch": "XU.z50p.json",
+      "file": "EG1630XU.BIN",
+      "sha256": "2c62a00f36a1eb28b082066c68b51ee7305eb22ea6378640df0336cce174ac83",
+      "size": 31457270,
+      "note": "Full-width playback crop",
+      "workspace": [
+        "open+lut/sd-menu-xu/out/EG1630XU.BIN"
+      ],
+      "builder": "sd-menu-xu/build_u.py"
+    },
+    "XV": {
+      "parent": "XU",
+      "patch": "XV.z50p.json",
+      "file": "EG1630XV.BIN",
+      "sha256": "21ed5c0da109b8f96146d16ab36eb1ff5f60cabb2d42b1a45ae682f724034372",
+      "size": 31457270,
+      "note": "Guarded profile transitions, no fixed WAIT",
+      "workspace": [
+        "open+lut/sd-menu-xv/out/EG1630XV.BIN"
+      ],
+      "builder": "sd-menu-xv/build_v.py"
+    },
+    "XW": {
+      "parent": "XV",
+      "patch": "XW.z50p.json",
+      "file": "EG1630XW.BIN",
+      "sha256": "0eafa924c0f864bb75d4ae55e071b930a4cf78a0e4b6b05c7d93e30a507964f7",
+      "size": 31457270,
+      "note": "Two experimental 4096 variants",
+      "workspace": [
+        "open+lut/sd-menu-xw/out/EG1630XW.BIN"
+      ],
+      "builder": "sd-menu-xw/build_w.py"
+    },
+    "XX": {
+      "parent": "XW",
+      "patch": "XX.z50p.json",
+      "file": "EG1630XX.BIN",
+      "sha256": "fe97a93241487dc2e870b0e989714313b0f2547f15a54aff180fad95647f7e3d",
+      "size": 31457270,
+      "note": "MODS subdirectories",
+      "workspace": [
+        "open+lut/sd-menu-xx/out/EG1630XX.BIN"
+      ],
+      "builder": "sd-menu-xx/build_xx.py"
+    },
+    "XY": {
+      "parent": "XX",
+      "patch": "XY.z50p.json",
+      "file": "EG1630XY.BIN",
+      "sha256": "3afa14da5ef0549a291166531ad76f8277d3613b302da93d04c57850c60ca6a5",
+      "size": 31457270,
+      "note": "Profile identity and geometry, two-row menu separately",
+      "workspace": [
+        "open+lut/sd-menu-xy/out/EG1630XY.BIN"
+      ],
+      "builder": "sd-menu-xy/build_xy.py"
+    },
+    "XZ": {
+      "parent": "XY",
+      "patch": "XZ.z50p.json",
+      "file": "EG1630XZ.BIN",
+      "sha256": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+      "size": 31457270,
+      "note": "Picture Control re-entry and table selection. JPEG and MOV series, final SD tables bench only",
+      "workspace": [
+        "open+lut/sd-menu-xz/out/EG1630XZ.BIN"
+      ],
+      "builder": "sd-menu-xz/build_xz.py"
+    }
+  }
+}

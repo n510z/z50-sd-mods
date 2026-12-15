@@ -1,0 +1,33 @@
+{
+ "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+ "app": "eb84fcc52aefc93e56a2fbc063c133109e4c2998e418d909137c4622a3edca16",
+ "menu": "0142a3946cd340ed01ddee3d53a7b68015b3ccbb57241005b1868c98e0d8154d",
+ "log": "XZ / VIDEO LUT 1 CLIP / V1\r\nSTART LUT07.Z3D\r\nSEEN 2097151 TONES 0 ERROR 0\r\nRESTORED LUT07.Z3D\r\nSTEP LIVE VIEW\r\nISP SOURCES NOT READY\r\n",
+ "osd": [
+  "LOADING ALL 18 LOOKS",
+  "ISP SOURCES NOT READY"
+ ],
+ "physical": false,
+ "order": [
+  "OFF",
+  "SUNSET.Z3D",
+  "ARCTIC.Z3D",
+  "LOG10.NKC",
+  "LOG12.NKC",
+  "CINE.NKC",
+  "WARM.NKC",
+  "IRVIBES.Z3D",
+  "NORDIC.Z3D",
+  "EMBER.Z3D",
+  "SILVER.Z3D",
+  "LUT01.Z3D",
+  "LUT02.Z3D",
+  "LUT03.Z3D",
+  "LUT04.Z3D",
+  "LUT05.Z3D",
+  "LUT06.Z3D",
+  "LUT07.Z3D"
+ ],
+ "timing": [],
+ "hashes": []
+}

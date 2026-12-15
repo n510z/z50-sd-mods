@@ -1,0 +1,70 @@
+{
+  "before": {
+    "battery": 100,
+    "selector": 0,
+    "live": 0,
+    "usb": 0
+  },
+  "start": "0x2001",
+  "frames": [
+    {
+      "code": "0x2001",
+      "size": 11086,
+      "offset": 384,
+      "resolution": [
+        640,
+        424
+      ],
+      "digest": "6feaeba0f698",
+      "mean": 2.86,
+      "range": [
+        0,
+        255
+      ]
+    },
+    {
+      "code": "0x2001",
+      "size": 11332,
+      "offset": 384,
+      "resolution": [
+        640,
+        424
+      ],
+      "digest": "0a8368606a7c",
+      "mean": 2.9,
+      "range": [
+        0,
+        255
+      ]
+    },
+    {
+      "code": "0x2001",
+      "size": 12017,
+      "offset": 384,
+      "resolution": [
+        640,
+        424
+      ],
+      "digest": "7849875dde36",
+      "mean": 3.28,
+      "range": [
+        0,
+        255
+      ]
+    }
+  ],
+  "during": {
+    "battery": 100,
+    "selector": 0,
+    "live": 1,
+    "usb": 0
+  },
+  "end": "0x2001",
+  "after": {
+    "battery": 100,
+    "selector": 0,
+    "live": 0,
+    "usb": 0
+  },
+  "same_media": true
+}

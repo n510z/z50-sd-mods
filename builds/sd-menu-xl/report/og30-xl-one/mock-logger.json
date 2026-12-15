@@ -1,0 +1,21 @@
+{
+  "physical": false,
+  "simulated_replies": [
+    {
+      "t": 0.85,
+      "kind": "ack",
+      "code": "0xa004",
+      "params": [],
+      "param_count": 0
+    },
+    {
+      "t": 0.85,
+      "kind": "ack",
+      "code": "0xa004",
+      "params": [
+        0
+      ],
+      "param_count": 1
+    }
+  ]
+}

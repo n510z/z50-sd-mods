@@ -1,0 +1,358 @@
+{
+  "sha256": "41e107a2c062a7706f175ae91739abbe726371d8fa2b8c5454ba39fc2fa4f41c",
+  "physical": false,
+  "scope": "Thumb and ARM code, real request queue copy. Mock heap, mutex, file I/O and events. Decoder registers emulated, no hardware frames.",
+  "routes": [
+    {
+      "file": "DSC_0068.MOV",
+      "case": "normal",
+      "queued": "A:\\Z50PLAY\\3CAF8C06.MOV",
+      "reads": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+        "A:\\Z50PLAY\\3CAF8C06.MOV"
+      ]
+    },
+    {
+      "file": "camera.mov",
+      "case": "normal",
+      "queued": "A:\\Z50PLAY\\242205F2.MOV",
+      "reads": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+        "A:\\Z50PLAY\\242205F2.MOV"
+      ]
+    },
+    {
+      "file": "camera.mov",
+      "case": "normal",
+      "queued": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "reads": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ]
+    },
+    {
+      "file": "DSC_0068.MOV",
+      "case": "missing",
+      "queued": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "reads": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+        "A:\\Z50PLAY\\3CAF8C06.MOV"
+      ]
+    },
+    {
+      "file": "DSC_0068.MOV",
+      "case": "duration",
+      "queued": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "reads": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+        "A:\\Z50PLAY\\3CAF8C06.MOV"
+      ]
+    },
+    {
+      "file": "DSC_0068.MOV",
+      "case": "short",
+      "queued": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "reads": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+        "A:\\Z50PLAY\\3CAF8C06.MOV"
+      ]
+    },
+    {
+      "file": "DSC_0068.MOV",
+      "case": "wrong",
+      "queued": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "reads": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+        "A:\\Z50PLAY\\3CAF8C06.MOV"
+      ]
+    },
+    {
+      "file": "DSC_0068.MOV",
+      "case": "heap",
+      "queued": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "reads": []
+    },
+    {
+      "file": "DSC_0068.MOV",
+      "case": "offline",
+      "queued": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "reads": [
+        "A:\\DCIM\\100NZ_50\\DSC_0068.MOV"
+      ]
+    },
+    {
+      "file": "DSC_0068.MOV",
+      "case": "normal",
+      "queued": "A:\\OTHER\\DSC_0068.MOV",
+      "reads": []
+    },
+    {
+      "file": "DSC_0068.MOV",
+      "case": "normal",
+      "queued": "A:\\DCIM\\100NZ_50\\DSC_0068.MOV",
+      "reads": []
+    }
+  ],
+  "playback": [
+    {
+      "size": [
+        3840,
+        2560
+      ],
+      "restart": false,
+      "info": 0,
+      "decoder": 0,
+      "slots": 10,
+      "step": 14745600,
+      "codec_uv": 9830400,
+      "screen_uv": 9830400,
+      "lcd": [
+        576,
+        384,
+        72,
+        48,
+        648,
+        432
+      ],
+      "hdmi": [
+        1616,
+        1080,
+        152,
+        0,
+        1768,
+        1080
+      ]
+    },
+    {
+      "size": [
+        3840,
+        2560
+      ],
+      "restart": true,
+      "info": 0,
+      "decoder": 0,
+      "slots": 10,
+      "step": 14745600,
+      "codec_uv": 9830400,
+      "screen_uv": 9830400,
+      "lcd": [
+        576,
+        384,
+        72,
+        48,
+        648,
+        432
+      ],
+      "hdmi": [
+        1616,
+        1080,
+        152,
+        0,
+        1768,
+        1080
+      ]
+    },
+    {
+      "size": [
+        4096,
+        2304
+      ],
+      "restart": false,
+      "info": 0,
+      "decoder": 0,
+      "slots": 10,
+      "step": 14155776,
+      "codec_uv": 9437184,
+      "screen_uv": 9437184,
+      "lcd": [
+        720,
+        400,
+        0,
+        40,
+        720,
+        440
+      ],
+      "hdmi": [
+        1920,
+        1080,
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    {
+      "size": [
+        4096,
+        2304
+      ],
+      "restart": true,
+      "info": 0,
+      "decoder": 0,
+      "slots": 10,
+      "step": 14155776,
+      "codec_uv": 9437184,
+      "screen_uv": 9437184,
+      "lcd": [
+        720,
+        400,
+        0,
+        40,
+        720,
+        440
+      ],
+      "hdmi": [
+        1920,
+        1080,
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    {
+      "size": [
+        3216,
+        2160
+      ],
+      "restart": false,
+      "info": 0,
+      "decoder": 0,
+      "slots": 13,
+      "step": 12441600,
+      "codec_uv": 8294400,
+      "screen_uv": 8294400,
+      "lcd": [
+        720,
+        480,
+        0,
+        0,
+        720,
+        480
+      ],
+      "hdmi": [
+        1920,
+        1080,
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    {
+      "size": [
+        3216,
+        2160
+      ],
+      "restart": true,
+      "info": 0,
+      "decoder": 0,
+      "slots": 13,
+      "step": 12441600,
+      "codec_uv": 8294400,
+      "screen_uv": 8294400,
+      "lcd": [
+        720,
+        480,
+        0,
+        0,
+        720,
+        480
+      ],
+      "hdmi": [
+        1920,
+        1080,
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    {
+      "size": [
+        3840,
+        2160
+      ],
+      "restart": false,
+      "info": 0,
+      "decoder": 0,
+      "slots": 13,
+      "step": 12441600,
+      "codec_uv": 8294400,
+      "screen_uv": 8294400,
+      "lcd": [
+        720,
+        400,
+        0,
+        40,
+        720,
+        440
+      ],
+      "hdmi": [
+        1920,
+        1080,
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    {
+      "size": [
+        1920,
+        1080
+      ],
+      "restart": false,
+      "info": 1,
+      "decoder": 1,
+      "slots": 13,
+      "step": 3133440,
+      "codec_uv": 2088960,
+      "screen_uv": 2088960,
+      "lcd": [
+        720,
+        400,
+        0,
+        40,
+        720,
+        440
+      ],
+      "hdmi": [
+        1920,
+        1080,
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    {
+      "size": [
+        1280,
+        720
+      ],
+      "restart": false,
+      "info": 2,
+      "decoder": 2,
+      "slots": 13,
+      "step": 1382400,
+      "codec_uv": 921600,
+      "screen_uv": 921600,
+      "lcd": [
+        720,
+        400,
+        0,
+        40,
+        720,
+        440
+      ],
+      "hdmi": [
+        1920,
+        1080,
+        0,
+        0,
+        1920,
+        1080
+      ]
+    }
+  ]
+}

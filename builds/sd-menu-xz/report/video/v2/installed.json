@@ -1,0 +1,20 @@
+{
+ "app": "3ff592100b9d85d01d9dbc3347b2e2a823f482c14fc1f4e25d83e6bdb3ecfe3c",
+ "menu": "0142a3946cd340ed01ddee3d53a7b68015b3ccbb57241005b1868c98e0d8154d",
+ "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+ "unchanged": 158,
+ "backup": "report/video/v2/before-20261216-181455",
+ "cases": [
+  "odd",
+  "oddprep",
+  "oddoff",
+  "oddreset",
+  "oddrepeat",
+  "normal",
+  "cold",
+  "missing",
+  "early",
+  "bad"
+ ],
+ "physical": false
+}

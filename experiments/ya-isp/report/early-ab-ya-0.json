@@ -1,0 +1,30 @@
+{
+  "fw": "9f2e6e8975db9da71ddf1c17e400897c24821709c1e769c7a0ee1841126ba139",
+  "mode": 0,
+  "labels": [
+    [
+      1,
+      " OK OFF     MENU CANCEL"
+    ],
+    [
+      3,
+      " YA LOADING ISP  MENU CANCEL"
+    ],
+    [
+      354,
+      " YA ISP READY  UP AB OK SET"
+    ]
+  ],
+  "restore": 350,
+  "cancel": 380,
+  "after": {
+    "name": "",
+    "slot": 0,
+    "direct": 1,
+    "epoch": 4,
+    "effect": 0,
+    "blocked": 0,
+    "generation": 0,
+    "attempt": 1
+  }
+}

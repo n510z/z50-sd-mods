@@ -1,0 +1,144 @@
+{
+ "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+ "app": "3ff592100b9d85d01d9dbc3347b2e2a823f482c14fc1f4e25d83e6bdb3ecfe3c",
+ "menu": "0142a3946cd340ed01ddee3d53a7b68015b3ccbb57241005b1868c98e0d8154d",
+ "log": "XZ / VIDEO LUT 1 CLIP / V2\r\nSTART LUT07.Z3D\r\nLIVE SEEN 2097130 TONES 63 MASK 0 ACTIVE 1 IDLE 1 PREP 0 REC 0 FX 64 ACK 64 APPLIED 64 EPOCH 22/22 ERROR 0\r\nREADY / 18 x 3000 ms\r\nSTART REC SEEN 2097130 TONES 63 MASK 0 ACTIVE 1 IDLE 1 PREP 1 REC 1 FX 64 ACK 64 APPLIED 64 EPOCH 22/22 ERROR 0\r\n1 ms  OFF  DISABLE 3D LUT  mask=0 prep=1 sample=2790672543\r\n3007 ms  SUNSET.Z3D  SUNSET  mask=15 prep=1 sample=2239367827\r\n6012 ms  ARCTIC.Z3D  ARCTIC  mask=15 prep=1 sample=519942436\r\n9017 ms  LOG10.NKC  LOG 10  mask=16 prep=1 sample=710613526\r\n12022 ms  LOG12.NKC  LOG 12  mask=16 prep=1 sample=1817499413\r\n15006 ms  CINE.NKC  CINE  mask=16 prep=1 sample=2467173613\r\n18011 ms  WARM.NKC  WARM  mask=16 prep=1 sample=4099445978\r\n21016 ms  IRVIBES.Z3D  INFRARED VIBES  mask=15 prep=1 sample=330063891\r\n24021 ms  NORDIC.Z3D  NORDIC PORTRAIT  mask=15 prep=1 sample=1311776126\r\n27005 ms  EMBER.Z3D  AMBER DUSK  mask=15 prep=1 sample=2788237527\r\n30010 ms  SILVER.Z3D  SILVER MONO  mask=15 prep=1 sample=864423867\r\n33015 ms  LUT01.Z3D  SEA GLASS  mask=15 prep=1 sample=3904531239\r\n36020 ms  LUT02.Z3D  AEROCHROME  mask=15 prep=1 sample=1890801577\r\n39004 ms  LUT03.Z3D  LOMO PURPLE  mask=15 prep=1 sample=2146548184\r\n42009 ms  LUT04.Z3D  CINESTILL 800T  mask=15 prep=1 sample=2388037218\r\n45014 ms  LUT05.Z3D  PORTRA 400  mask=15 prep=1 sample=862243984\r\n48019 ms  LUT06.Z3D  KODAK 2383  mask=15 prep=1 sample=1466249658\r\n51003 ms  LUT07.Z3D  ALEXA 709  mask=15 prep=1 sample=3044869089\r\nEND 55120 ms\r\nEND TEST SEEN 18874346 TONES 63 MASK 15 ACTIVE 1 IDLE 1 PREP 0 REC 0 FX 88 ACK 88 APPLIED 88 EPOCH 39/39 ERROR 0\r\nRESTORED LUT07.Z3D\r\nSTEP ALEXA 709\r\nDONE 18\r\n",
+ "osd": [
+  "LOADING ALL 18 LOOKS",
+  "READY / REC AFTER MESSAGE",
+  "DONE 18"
+ ],
+ "physical": false,
+ "order": [
+  "OFF",
+  "SUNSET.Z3D",
+  "ARCTIC.Z3D",
+  "LOG10.NKC",
+  "LOG12.NKC",
+  "CINE.NKC",
+  "WARM.NKC",
+  "IRVIBES.Z3D",
+  "NORDIC.Z3D",
+  "EMBER.Z3D",
+  "SILVER.Z3D",
+  "LUT01.Z3D",
+  "LUT02.Z3D",
+  "LUT03.Z3D",
+  "LUT04.Z3D",
+  "LUT05.Z3D",
+  "LUT06.Z3D",
+  "LUT07.Z3D"
+ ],
+ "timing": [
+  [
+   1010,
+   64,
+   0
+  ],
+  [
+   4015,
+   88,
+   15
+  ],
+  [
+   7020,
+   96,
+   15
+  ],
+  [
+   10004,
+   69,
+   16
+  ],
+  [
+   13009,
+   70,
+   16
+  ],
+  [
+   16014,
+   65,
+   16
+  ],
+  [
+   19019,
+   66,
+   16
+  ],
+  [
+   22003,
+   88,
+   15
+  ],
+  [
+   25008,
+   96,
+   15
+  ],
+  [
+   28013,
+   88,
+   15
+  ],
+  [
+   31018,
+   96,
+   15
+  ],
+  [
+   34002,
+   88,
+   15
+  ],
+  [
+   37007,
+   96,
+   15
+  ],
+  [
+   40012,
+   88,
+   15
+  ],
+  [
+   43017,
+   96,
+   15
+  ],
+  [
+   46001,
+   88,
+   15
+  ],
+  [
+   49006,
+   96,
+   15
+  ],
+  [
+   52011,
+   88,
+   15
+  ]
+ ],
+ "hashes": [
+  "7898d7d35880dc3c5eb4dc084c9bb333c60a32484e712114971ee5a7e3be5a8a",
+  "88fe675c75e3953088033b2dec6dffd98ae624cc9e8c66c22466d66119660257",
+  "edf4c98710ca0c54c7229bb7cda5b87d7fae25ee299d3a4f0c7be8a256a79b90",
+  "f1db32fcd680f9037e3333bc5a4519846197649140555292fb5ce1307082dab8",
+  "97508b1b457987698956b93596de27c38e73097578d7844a7d4c58cc04dbdb46",
+  "ee2bf79f9c7dfb2ca87ba23e15df67ed705f55daeb429cec8d9a07bc41221ee1",
+  "2695abd166bb5a3f65ab5f0daa5e2ec297124b572776284d4b38484360192cbc",
+  "ca0811499dc7a5dd489932a1751b9c9af770c3a9b28ca62457689a8b55168c0d",
+  "f545617a1192d0d5bb4f6ed2aed1d23d7c1367c3264772102de355f593aba345",
+  "01de868b0eaf17a68940e100a97d3250e6c8e1d8d0b97ca400cdb536177c5581",
+  "23482d879dfd5aa175d115161d4288e63f6d81bdfaa2c1f154f70ac77663ba4b",
+  "893f0ed13099d2c4954a58100a59b692ab6b819dd741b6af1fbfe87dcaf6fd31",
+  "fb9acdfac0d3851a6b45954eb2664115269ba7b994ce41840f83548eae20de5b",
+  "75835e901448eeea14e80795dba9eb8f23adb19e9392dffac999f3fd3fb01b1a",
+  "82ae4938c258824942cdf43d91bef5eb57f2c4742ccf8b0b99cce312b5a3186d",
+  "db27f4afe9ce2fea22150eaf947113449b44db6527402400afb5cb2fc67e9b84",
+  "25d0e73a4fc6c858b863e4ddb42c9a8b13f1472d6ebd49c5b45c00654edcf4d7",
+  "6359593349b37587d95b65db827a86a04d2e0d3103ad41d5c0c829178ea40c3d"
+ ]
+}

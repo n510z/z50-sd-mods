@@ -1,0 +1,6 @@
+menus ['VIDEO PROFILES', 'SD PICTURE CONTROL', 'LOG VIEW ASSIST', 'MY LUTS'] ['SD ADD-ONS', 'APPS', 'GAMES', 'PLAY DEBUG', 'MY TOOLS', 'LIVE GUIDES']
+heap off
+native player {'size': [3840, 2560], 'restart': False, 'info': 0, 'decoder': 0, 'slots': 10, 'step': 14745600, 'codec_uv': 9830400, 'screen_uv': 9830400, 'lcd': (576, 384, 72, 48, 648, 432), 'hdmi': (1616, 1080, 152, 0, 1768, 1080)}
+NKA toggled True
+NKA toggled False
+PASS [[1, 1, 7], [2, 1, 7], [3, 1, 7], [4, 4, 7], [5, 4, 7], [6, 4, 7], [7, 4, 7], [8, 8, 7], [9, 8, 7], [10, 8, 7], [11, 8, 7], [12, 12, 7]]

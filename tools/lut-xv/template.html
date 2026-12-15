@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Z 50 · Цветовые профили XV</title>
+<style>
+*{box-sizing:border-box}body{background:#121516;color:#f1f1ec;font:16px/1.45 system-ui;margin:0}main{max-width:1130px;margin:auto;padding:36px 4% 64px}h1{font-size:clamp(28px,5vw,52px);letter-spacing:-.05em;line-height:1.08;margin:18px 0}h2{font-size:23px;letter-spacing:-.025em;margin:0 0 10px}p{color:#c3c8c9;margin:10px 0 16px;max-width:85ch}small,.k{font:12px/1.45 ui-monospace,Consolas,monospace;color:#adb6b8}.k{color:#f6cb6c;letter-spacing:.1em;text-transform:uppercase}nav,.line{display:flex;gap:6px;flex-wrap:wrap;align-items:center}button,label{border:1px solid #495052;border-radius:7px;color:#e5e9e8;background:#202627;cursor:pointer;padding:10px 14px;font:600 13px system-ui}button.on,label:hover,button:hover{background:#f6cb6c;color:#171a1d;border-color:#f6cb6c}section{padding:25px 0;border-top:1px solid #374041;margin-top:22px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.patch{padding:16px;border-radius:8px;min-height:93px;font-size:14px}.patch strong{display:block;margin-top:14px;font:600 17px Consolas,monospace}select,input{background:#1e2426;color:white;padding:6px;border:1px solid #546063;border-radius:6px;font:15px system-ui}.stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:20px}.stats b{display:block;font-size:25px}.strip{display:grid;grid-template-columns:repeat(20,1fr);gap:2px;margin:12px 0}.strip button{padding:0;height:54px;border:none;border-radius:3px}.strip button.current{outline:2px solid #fff;outline-offset:2px;z-index:2}.tip{border-left:3px solid #edb946;padding:0 0 0 15px}canvas{max-width:100%;display:block;margin:14px auto 6px}input[type=range]{width:100%;accent-color:#f6cb6c}#image{margin-top:16px}a{color:#f6cb6c}#photo[hidden]{display:none}footer{margin-top:24px;color:#a2aaac;font-size:13px}@media(max-width:650px){.grid{grid-template-columns:1fr 1fr}.stats{gap:16px}.strip{grid-template-columns:repeat(10,1fr)}.patch{padding:10px}.stats b{font-size:21px}button{padding:9px}}
+</style>
+<main>
+<div class="k">NIKON Z 50 &nbsp; / &nbsp; XV &nbsp; / &nbsp; STANDARD SDR</div>
+<h1>Как меняется цвет</h1>
+<p>Шесть авторских профилей. Выберите один, затем нажмите на образец или откройте своё фото. Расчёт выполняется локально.</p>
+<nav id="nav"></nav>
+<section>
+<h2 id="title"></h2><p id="style"></p>
+<div class="line"><select id="sample" aria-label="Образец"></select><small>Значения RGB от 0 до 255</small></div>
+<div id="strip" class="strip"></div><div class="grid" id="grid"></div>
+<p class="tip" id="note"></p>
+<div class="stats" id="stats"></div>
+<p><small>Сравнение .cube с моделью ISP на 286 715 пробах из 14 источников. Средняя ошибка учитывает три канала. Для 95-го процентиля и максимума взят худший канал каждого пикселя. Это проверка двух реализаций одного профиля. Реальные цвета новых MOV пока не измерены.</small></p>
+</section>
+<section><h2>Проверка на своём кадре</h2>
+<p>Выберите обычную фотографию в sRGB. Используйте ползунок для сравнения с расчётом по таблицам XV. Фото остаётся на устройстве.</p>
+<div class="line"><label for="file">Открыть фото</label><input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden><small id="status"></small></div>
+<div id="photo" hidden><div class="line" id="image"><button id="original" class="on">Слева исходник</button><button id="editor">Слева .cube</button><small>Справа модель ISP</small></div><canvas id="view"></canvas><input id="split" aria-label="Граница сравнения" type="range" min="0" max="100" value="50"></div></section>
+<section><h2>Что проверено</h2><p>Код XV в эмуляторе загрузил все шесть пар с карты. Таблицы при предварительном выборе и после OK совпали. У каждого профиля проверены оба процессора и оба банка. В центре экрана меню оставляет прозрачную область, через которую виден Live View.</p>
+<p>Цель — модель авторской цветокоррекции до округления. Для .cube используются 33³ узла. Для модели камеры взяты кривые, коэффициенты 32 цветовых секторов и усиление насыщенности из регистров эмулятора. Их соответствие физическому ISP зависит от порядка секторов, баланса белого и исходного Picture Control.</p>
+<p>Подходит для Standard и SDR. Для чистого сравнения закрепите баланс белого и экспозицию, отключите дополнительные LOG и стили. Если эффект уже записан в MOV, повторное применение .cube усилит его.</p>
+</section><footer>XV &nbsp; • &nbsp; Локальная модель &nbsp; • &nbsp; Для измерения реального отличия нужны парные кадры одной цветовой мишени с выключенным и включённым профилем.</footer></main>
+<script>
+const rows=/*DATA*/;
+const descriptions=[
+['Малиновая и розово-красная листва, голубое небо и нейтральный серый.','Цвет выделяется по оттенку. Похожая бирюза на ткани или воде тоже может покраснеть. ИК-датчик в расчёте не участвует.'],
+['Зелёный переходит в фиолетовый, жёлтый в розовый, голубой в циан. Красный остаётся красным.','На границе изумрудного и бирюзового цвет меняется быстрее всего. Оттенок сильно зависит от освещения.'],
+['Холодные сине-зелёные тени и тёплые источники света.','Лучше всего виден при смешанном свете. Пространственный ореол вокруг ламп и зерно в LUT не входят.'],
+['Приподнятые тени, мягкий контраст, тёплые тона кожи и более спокойная зелень.','На тёплом освещении сначала выставьте нейтральный баланс белого, чтобы избежать лишней желтизны.'],
+['Глубокие тени, плотные красные, нейтральные света и контрастный средний тон.','Интерпретация печатного позитива для готового SDR. При недодержке детали в тенях могут стать менее заметными.'],
+['Нейтральные серые, плавный переход в света и умеренная насыщенность.','Авторская версия для Nikon Standard. Официальный перевод ARRI LogC в Rec.709 требует другого входного сигнала. Пересветы LUT не восстанавливает.']];
+const keys=Object.keys(rows[0].chips),labels=['Листва','Оливковый','Хвоя в тени','Зелёный','Зелёная бирюза','Жёлтый','Охра','Оранжевый','Красный','Небо','Синий','Циан','Кожа','Тёмная кожа','Розовый','Фиолетовый','Тени','Серый','Белый','Свет лампы'];
+function model(t,r,g,b){
+ function cv(a,k){let u=a*k/255,i=Math.min(k-1,Math.floor(u));return [i,u-i]}
+ function curve(v,k){let [i,w]=cv(v,64),a=t.curves[k];return a[i]+w*(a[i+1]-a[i])}
+ r=curve(r,0);g=curve(g,1);b=curve(b,2);
+ const y=.2126*r+.7152*g+.0722*b,u=(b-y)/1.8556,v=(r-y)/1.5748;
+ let p=(Math.atan2(v,u)*16/Math.PI+32)%32,i=Math.floor(p),f=p-i;
+ function h(k){let a=t.h[k];return a[i]*(1-f)+a[(i+1)%32]*f}
+ const l=y+h(4)*u+h(5)*v,k=Math.max(0,Math.min(256,l*256)),j=Math.min(255,Math.floor(k)),s=t.gain[j]+(k-j)*(t.gain[j+1]-t.gain[j]);
+ const R=l+1.5748*s*(h(2)*u+h(3)*v),B=l+1.8556*s*(h(0)*u+h(1)*v);
+ return [R,(l-.2126*R-.0722*B)/.7152,B].map(c=>Math.round(255*Math.min(1,Math.max(0,c))))
+}
+function table(t,r,g,b){
+ let R=r*32/255,G=g*32/255,B=b*32/255,ir=Math.min(31,Math.floor(R)),ig=Math.min(31,Math.floor(G)),ib=Math.min(31,Math.floor(B)),base=3*(ir+33*ig+1089*ib);
+ let a=[[R-ir,3],[G-ig,99],[B-ib,3267]].sort((x,y)=>y[0]-x[0]);
+ return [0,1,2].map(z=>{let i=base+z,s=t[i];for(let [w,d] of a){s+=w*(t[i+d]-t[i]);i+=d}return Math.round(s/257)})
+}
+const el=k=>document.getElementById(k);
+let id=0,src=null,processed,other,showCube=false;
+function swatch(rgb){return 'rgb('+rgb.join(',')+')'}
+function chip(k){
+ el('sample').selectedIndex=k;
+ el('grid').innerHTML=rows[id].chips[keys[k]].map((rgb,j)=>'<div class="patch" style="background:'+swatch(rgb)+';color:'+(.21*rgb[0]+.72*rgb[1]+.07*rgb[2]>145?'#131818':'white')+'">'+['Исходный цвет','Цель','Файл .cube','Модель ISP XV'][j]+'<strong>'+rgb.join(' · ')+'</strong></div>').join('');
+ Array.from(el('strip').children).forEach((e,i)=>e.classList.toggle('current',k===i))
+}
+function select(i){
+ id=i;let r=rows[i],m=r.footage;
+ Array.from(el('nav').children).forEach((b,j)=>b.classList.toggle('on',i===j));
+ el('title').textContent=r.slot+'   /   '+r.name;
+ el('style').textContent=descriptions[i][0];el('note').textContent=descriptions[i][1];
+ el('stats').innerHTML=[['Средняя ошибка',m.mean],['95-й процентиль',m.p95],['Максимум',m.max],['Отсечение каналов',m.clip_pct+'%']].map(([k,v])=>'<div><small>'+k+'</small><b>'+String(v).replace('.',',')+'</b></div>').join('');
+ el('strip').replaceChildren();
+ labels.forEach((label,k)=>{let b=document.createElement('button');b.title=label;b.setAttribute('aria-label',label);b.style.background=swatch(r.chips[keys[k]][3]);b.onclick=()=>chip(k);el('strip').append(b)});
+ chip([0,0,16,12,18,17][i]);render()
+}
+function render(){
+ if(!src)return;
+ let r=rows[id],c=el('view'),ctx=c.getContext('2d'),s=src.data,t=new Uint16Array(Uint8Array.from(atob(r.lut),v=>v.charCodeAt(0)).buffer);
+ processed=ctx.createImageData(c.width,c.height);other=ctx.createImageData(c.width,c.height);
+ for(let k=0;k<s.length;k+=4){
+  processed.data.set(model(r.tables,s[k],s[k+1],s[k+2]),k);other.data.set(table(t,s[k],s[k+1],s[k+2]),k);processed.data[k+3]=other.data[k+3]=255;
+ }
+ draw()
+}
+function draw(){
+ if(!src)return;
+ let c=el('view'),ctx=c.getContext('2d'),x=Math.round(el('split').value*c.width/100);
+ ctx.putImageData(processed,0,0);if(x)ctx.putImageData(showCube?other:src,0,0,0,0,x,c.height);
+ if(x&&x<c.width){ctx.fillStyle='#fff';ctx.fillRect(x,0,1,c.height)}
+}
+el('file').onchange=async e=>{
+ let f=e.target.files[0];if(!f)return;
+ try{
+ let b=await createImageBitmap(f),c=el('view'),scale=Math.min(1,960/b.width,720/b.height);
+ c.width=Math.max(1,Math.round(b.width*scale));c.height=Math.max(1,Math.round(b.height*scale));
+ let ctx=c.getContext('2d');ctx.drawImage(b,0,0,c.width,c.height);b.close();src=ctx.getImageData(0,0,c.width,c.height);el('photo').hidden=false;el('status').textContent=f.name;render()
+ }catch{el('status').textContent='Попробуйте JPG или PNG'}
+};
+el('split').oninput=draw;
+for(let k of ['original','editor'])el(k).onclick=()=>{showCube=k==='editor';el('original').classList.toggle('on',!showCube);el('editor').classList.toggle('on',showCube);draw()};
+rows.forEach((r,i)=>{let b=document.createElement('button');b.textContent=r.name;b.onclick=()=>select(i);el('nav').append(b)});
+labels.forEach((k,i)=>el('sample').add(new Option(k,i)));el('sample').onchange=()=>chip(el('sample').selectedIndex);select(0)
+</script></html>
+

@@ -1,0 +1,144 @@
+{
+ "fw": "c1679c641ab17ac2ed6e6fb28cd711f0f1c288fbbe24a642b6a643a0314b7a55",
+ "app": "eb84fcc52aefc93e56a2fbc063c133109e4c2998e418d909137c4622a3edca16",
+ "menu": "0142a3946cd340ed01ddee3d53a7b68015b3ccbb57241005b1868c98e0d8154d",
+ "log": "XZ / VIDEO LUT 1 CLIP / V1\r\nSTART LUT07.Z3D\r\nREADY / 18 x 3000 ms\r\n1 ms  OFF  DISABLE 3D LUT  mask=0 prep=0 sample=1078953455\r\n3006 ms  SUNSET.Z3D  SUNSET  mask=15 prep=0 sample=2062195389\r\n6010 ms  ARCTIC.Z3D  ARCTIC  mask=15 prep=0 sample=1732570918\r\nEND 9665 ms\r\nSEEN 2097151 TONES 63 ERROR 0\r\nRESTORED LUT07.Z3D\r\nSTEP LOG 10\r\nMISSED STEP / ISP BUSY\r\n",
+ "osd": [
+  "LOADING ALL 18 LOOKS",
+  "AFTER THIS PRESS REC",
+  "MISSED STEP / ISP BUSY"
+ ],
+ "physical": false,
+ "order": [
+  "OFF",
+  "SUNSET.Z3D",
+  "ARCTIC.Z3D",
+  "LOG10.NKC",
+  "LOG12.NKC",
+  "CINE.NKC",
+  "WARM.NKC",
+  "IRVIBES.Z3D",
+  "NORDIC.Z3D",
+  "EMBER.Z3D",
+  "SILVER.Z3D",
+  "LUT01.Z3D",
+  "LUT02.Z3D",
+  "LUT03.Z3D",
+  "LUT04.Z3D",
+  "LUT05.Z3D",
+  "LUT06.Z3D",
+  "LUT07.Z3D"
+ ],
+ "timing": [
+  [
+   1010,
+   64,
+   0
+  ],
+  [
+   4014,
+   88,
+   15
+  ],
+  [
+   7018,
+   96,
+   15
+  ],
+  [
+   10016,
+   96,
+   15
+  ],
+  [
+   13016,
+   96,
+   15
+  ],
+  [
+   16016,
+   96,
+   15
+  ],
+  [
+   19016,
+   96,
+   15
+  ],
+  [
+   22016,
+   96,
+   15
+  ],
+  [
+   25016,
+   96,
+   15
+  ],
+  [
+   28016,
+   96,
+   15
+  ],
+  [
+   31016,
+   96,
+   15
+  ],
+  [
+   34016,
+   96,
+   15
+  ],
+  [
+   37016,
+   96,
+   15
+  ],
+  [
+   40016,
+   96,
+   15
+  ],
+  [
+   43016,
+   96,
+   15
+  ],
+  [
+   46016,
+   96,
+   15
+  ],
+  [
+   49016,
+   96,
+   15
+  ],
+  [
+   52016,
+   96,
+   15
+  ]
+ ],
+ "hashes": [
+  "2577e485737d434574abf45c06ff6a9d44142cdf3d17c5e3591f8b20e03a8230",
+  "1305771b4966f8db2be75afe13d6234e8c161859398fd55c933bc7a45aff3875",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf",
+  "12e2e8efd03cf8c4942ccaae5ef922f2bd21672855078e3183ba8edc6d0627cf"
+ ]
+}

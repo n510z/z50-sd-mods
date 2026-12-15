@@ -1,0 +1,432 @@
+{
+  "physical": true,
+  "seq": 260,
+  "sha256": "b2f8cd0a1d7f7d61f46421844527d52d1b6a6b626d633961de2d82140033d330",
+  "mov_sha256": "a896fe3bc2daae8ceed811f94132f2c12edf34ab54d58501f03add6ff9128b29",
+  "av": "19.1.0",
+  "points": [
+    [
+      1140,
+      1340
+    ],
+    [
+      2540,
+      1220
+    ],
+    [
+      500,
+      1100
+    ],
+    [
+      3260,
+      660
+    ],
+    [
+      540,
+      1500
+    ],
+    [
+      60,
+      900
+    ],
+    [
+      1540,
+      420
+    ],
+    [
+      2980,
+      700
+    ],
+    [
+      3340,
+      220
+    ],
+    [
+      1100,
+      1660
+    ],
+    [
+      1420,
+      2220
+    ],
+    [
+      2340,
+      2260
+    ],
+    [
+      1820,
+      2300
+    ],
+    [
+      2660,
+      2340
+    ],
+    [
+      2300,
+      2380
+    ],
+    [
+      1220,
+      2420
+    ],
+    [
+      260,
+      2460
+    ],
+    [
+      380,
+      2500
+    ],
+    [
+      2140,
+      2540
+    ],
+    [
+      2980,
+      2540
+    ]
+  ],
+  "measurements": [
+    {
+      "call": 1,
+      "slot": 0,
+      "frame": 1,
+      "kind": "I",
+      "top_sum": 0,
+      "runner_up": 19,
+      "normal_mae": 0.0,
+      "repeat_mae": 129.5,
+      "result": "clean"
+    },
+    {
+      "call": 4,
+      "slot": 2,
+      "frame": 3,
+      "kind": "P",
+      "top_sum": 0,
+      "runner_up": 15,
+      "normal_mae": 128.1,
+      "repeat_mae": 2.5,
+      "result": "repeat"
+    },
+    {
+      "call": 8,
+      "slot": 6,
+      "frame": 7,
+      "kind": "P",
+      "top_sum": 0,
+      "runner_up": 11,
+      "normal_mae": 128.7,
+      "repeat_mae": 1.6,
+      "result": "repeat"
+    },
+    {
+      "call": 12,
+      "slot": 0,
+      "frame": 11,
+      "kind": "P",
+      "top_sum": 0,
+      "runner_up": 10,
+      "normal_mae": 129.8,
+      "repeat_mae": 2.3,
+      "result": "repeat"
+    }
+  ],
+  "addresses": [
+    "0xa3c98000",
+    "0x9a77f000"
+  ],
+  "same_as_previous_input": true,
+  "same_as_previous_panel": true,
+  "scope": "First four signatures and last full thumbnail. 260 calls are not 260 saved frames. Reference perturbations are offline simulations, not observed Nikon registers.",
+  "models": {
+    "0": {
+      "1": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        }
+      },
+      "3": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 128.1,
+          "exact": 0,
+          "peak": 145
+        }
+      },
+      "7": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 128.7,
+          "exact": 0,
+          "peak": 145
+        }
+      },
+      "11": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 129.8,
+          "exact": 0,
+          "peak": 147
+        }
+      },
+      "51": {
+        "upper": {
+          "n": 5280,
+          "mae": 0.0003787878787878788,
+          "exact": 5278,
+          "peak": 1
+        },
+        "band": {
+          "n": 864,
+          "mae": 95.55787037037037,
+          "exact": 1,
+          "peak": 182
+        }
+      }
+    },
+    "2": {
+      "1": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        }
+      },
+      "3": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 29.4,
+          "exact": 2,
+          "peak": 110
+        }
+      },
+      "7": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 30.5,
+          "exact": 1,
+          "peak": 109
+        }
+      },
+      "11": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 31.2,
+          "exact": 0,
+          "peak": 110
+        }
+      },
+      "51": {
+        "upper": {
+          "n": 5280,
+          "mae": 0.0026515151515151517,
+          "exact": 5277,
+          "peak": 11
+        },
+        "band": {
+          "n": 864,
+          "mae": 43.2974537037037,
+          "exact": 14,
+          "peak": 214
+        }
+      }
+    },
+    "4": {
+      "1": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        }
+      },
+      "3": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 1.0,
+          "exact": 3,
+          "peak": 3
+        }
+      },
+      "7": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 1.0,
+          "exact": 3,
+          "peak": 2
+        }
+      },
+      "11": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 1.0,
+          "exact": 5,
+          "peak": 3
+        }
+      },
+      "51": {
+        "upper": {
+          "n": 5280,
+          "mae": 0.0007575757575757576,
+          "exact": 5278,
+          "peak": 3
+        },
+        "band": {
+          "n": 864,
+          "mae": 0.8738425925925926,
+          "exact": 463,
+          "peak": 40
+        }
+      }
+    },
+    "8": {
+      "1": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        }
+      },
+      "3": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 38.7,
+          "exact": 0,
+          "peak": 134
+        }
+      },
+      "7": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 38.5,
+          "exact": 0,
+          "peak": 137
+        }
+      },
+      "11": {
+        "upper": {
+          "n": 10,
+          "mae": 0.0,
+          "exact": 10,
+          "peak": 0
+        },
+        "band": {
+          "n": 10,
+          "mae": 38.6,
+          "exact": 0,
+          "peak": 139
+        }
+      },
+      "51": {
+        "upper": {
+          "n": 5280,
+          "mae": 0.001893939393939394,
+          "exact": 5277,
+          "peak": 7
+        },
+        "band": {
+          "n": 864,
+          "mae": 32.2650462962963,
+          "exact": 18,
+          "peak": 222
+        }
+      }
+    }
+  }
+}

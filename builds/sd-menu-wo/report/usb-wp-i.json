@@ -1,0 +1,47 @@
+{
+  "model": "Z50 V2.60 WP",
+  "path": "i / Set Picture Control / OK",
+  "mode": "A movie 2160p25",
+  "osd": "Nikon stock Auto SD NL VI MC",
+  "geometry": {
+    "osd_enabled": true,
+    "osd_format": 196614,
+    "osd_w": 720,
+    "osd_h": 480,
+    "osd_color_stride": 1440,
+    "osd_color": 3977408512,
+    "osd_alpha": 3978099712,
+    "osd_alpha_stride": 720,
+    "src_enabled": true,
+    "src_format": 3145732,
+    "src_w": 720,
+    "src_h": 480,
+    "src_bank": 0,
+    "src_y": 4059966464,
+    "src_uv": 4061200384,
+    "src_y_stride": 768,
+    "src_uv_stride": 768,
+    "src_uv_h": 240,
+    "src_x0": 0,
+    "src_y0": 0
+  },
+  "planes": [
+    [
+      "0xf1c5ac00",
+      "0xf1d88000"
+    ],
+    [
+      "0xf1e1ec00",
+      "0xf1f4c000"
+    ],
+    [
+      "0xf1fe2c00",
+      "0xf2110000"
+    ],
+    [
+      "0xf21a6c00",
+      "0xf22d4000"
+    ]
+  ],
+  "empty_uv_rows": 0
+}

@@ -1,0 +1,43 @@
+{
+  "mode": "movie",
+  "case": "blank",
+  "sha256": "e5048aff32fdf07475e72eec2419104a216f2692ee05dc6aec286412333dbc29",
+  "files": 0,
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 2
+  },
+  "initial": {
+    "ptr": "0xc2b80bc8",
+    "work": 1,
+    "effect": 0,
+    "name": "",
+    "attempt": 0,
+    "gen": 0,
+    "scan": 0
+  },
+  "before_injection": {
+    "ptr": "0xc2b80bc8",
+    "work": 2,
+    "effect": 0,
+    "name": "",
+    "attempt": 0,
+    "gen": 0,
+    "scan": 0
+  },
+  "root": [],
+  "frame": [],
+  "after": {
+    "ptr": "0xc2b80bc8",
+    "work": 2,
+    "effect": 0,
+    "name": "",
+    "attempt": 0,
+    "gen": 0,
+    "scan": 0
+  },
+  "menu_passed": true
+}

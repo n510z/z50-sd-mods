@@ -1,0 +1,30 @@
+{
+  "fw": "9f2e6e8975db9da71ddf1c17e400897c24821709c1e769c7a0ee1841126ba139",
+  "mode": 1,
+  "labels": [
+    [
+      1,
+      " OK OFF     MENU CANCEL"
+    ],
+    [
+      3,
+      " YA LOADING ISP  MENU CANCEL"
+    ],
+    [
+      38,
+      " YA ISP READY  UP AB OK SET"
+    ]
+  ],
+  "after": {
+    "name": "ZC03.Z3D",
+    "slot": 3,
+    "direct": 1,
+    "epoch": 4,
+    "effect": 24,
+    "blocked": 0,
+    "generation": 1,
+    "attempt": 1
+  },
+  "stock": "45c8dfd9664762a8f8db139f2a86130c7df33e85e130b90edd638f51667deadb",
+  "graded": "9632676cfcfbc623094bd927e58ef95d74cfcfd302801d5b7530caff481f1c32"
+}

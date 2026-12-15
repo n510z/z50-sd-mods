@@ -1,0 +1,43 @@
+{
+ "note": "WU cold start, before any RAM write",
+ "nka_state": [
+  "0x55d542d4",
+  "0x7f7ff995",
+  "0x544ce54f",
+  "0x4f44f5f5"
+ ],
+ "cell": [
+  "0xd55d654c",
+  "0x5ddcdd7d"
+ ],
+ "bit_errors": [
+  7,
+  8
+ ],
+ "window_0xd0395ec0": [
+  "0x45cf55c6",
+  "0x45cf55c6",
+  "0xd595d4ed",
+  "0xd554e55c",
+  "0x5555543e",
+  "0xc4555d57",
+  "0x55567dd7",
+  "0x5545ddf6",
+  "0x55d542d4",
+  "0x7f7ff995",
+  "0x544ce54f",
+  "0x4f44f5f5",
+  "0xd55d654c",
+  "0x5ddcdd7d",
+  "0x4dd5cd4f",
+  "0xd5455d7d",
+  "0xdd155547",
+  "0x4d48ddd4",
+  "0x5545f74c",
+  "0xd5ddb4d5",
+  "0xdf540ec4",
+  "0x44745541",
+  "0x754545cc",
+  "0xd4d655d5"
+ ]
+}

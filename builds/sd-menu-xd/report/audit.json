@@ -1,0 +1,192 @@
+{
+  "EG1630XC.BIN": {
+    "sha256": "ff2b4c1e2aeefc7f525a184e12cffb573de751e8f63305cf2c8b99eab6873161",
+    "edits": 21,
+    "growth": 1044,
+    "lut_branch": "0x11e3d162",
+    "target_in_image": false,
+    "verified_sites": [
+      [
+        "0x11e19732",
+        "photo base Picture Control"
+      ],
+      [
+        "0x11e1eee8",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ea46",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ea56",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ea98",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1e9f0",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1e798",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1e7ea",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ec92",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ef2c",
+        "start single worker"
+      ],
+      [
+        "0x11e1cdd8",
+        "photo post-menu refresh"
+      ],
+      [
+        "0x11e16de8",
+        "status label"
+      ],
+      [
+        "0x11e16d82",
+        "remove label"
+      ],
+      [
+        "0x11e16e0c",
+        "refresh dirty LCD rows"
+      ],
+      [
+        "0x11e1456c",
+        "OG30 row"
+      ],
+      [
+        "0x11e18486",
+        "OG30 ring"
+      ],
+      [
+        "0x100b2e42",
+        "STOP descriptor class"
+      ],
+      [
+        "0x100b2f56",
+        "STOP output class"
+      ],
+      [
+        "0x11e15f5a",
+        "live rectangle sensor check"
+      ],
+      [
+        "0x104f442c",
+        "match screen to registered DPB"
+      ],
+      [
+        "0x10463ca0",
+        "OG25 full-field LCD input"
+      ]
+    ]
+  },
+  "EG1630XD.BIN": {
+    "sha256": "e5048aff32fdf07475e72eec2419104a216f2692ee05dc6aec286412333dbc29",
+    "edits": 22,
+    "growth": 1124,
+    "lut_branch": "0x11e1e974",
+    "target_in_image": true,
+    "verified_sites": [
+      [
+        "0x11e19732",
+        "photo base Picture Control"
+      ],
+      [
+        "0x11e1eee8",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ea46",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ea56",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ea98",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1e9f0",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1e798",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1e7ea",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ec92",
+        "accept mode 0/1"
+      ],
+      [
+        "0x11e1ef2c",
+        "start single worker"
+      ],
+      [
+        "0x11e1cdd8",
+        "photo post-menu refresh"
+      ],
+      [
+        "0x11e16de8",
+        "status label"
+      ],
+      [
+        "0x11e16d82",
+        "remove label"
+      ],
+      [
+        "0x11e16e0c",
+        "refresh dirty LCD rows"
+      ],
+      [
+        "0x11e1456c",
+        "OG30 row"
+      ],
+      [
+        "0x11e18486",
+        "OG30 ring"
+      ],
+      [
+        "0x100b2e42",
+        "STOP descriptor class"
+      ],
+      [
+        "0x100b2f56",
+        "STOP output class"
+      ],
+      [
+        "0x11e15f5a",
+        "live rectangle sensor check"
+      ],
+      [
+        "0x104f442c",
+        "match screen to registered DPB"
+      ],
+      [
+        "0x11e1f7e0",
+        "OG25 LCD full image 576 x 384"
+      ],
+      [
+        "0x11e14578",
+        "OG30 rate pairs"
+      ]
+    ]
+  }
+}

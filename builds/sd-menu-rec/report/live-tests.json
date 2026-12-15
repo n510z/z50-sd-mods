@@ -1,0 +1,15 @@
+{
+  "off_cleared": true,
+  "sha256": "b57906ced6582eb23ce86a68e4c4ff047efe3f74aa5a0c40897f7f4c4426a03b",
+  "model": "Unicorn, C2.60 EG with OS, card and LCD fixtures",
+  "height": 404,
+  "stride": 768,
+  "width": 720,
+  "frames_changed": 24240,
+  "changed_by_scroll": 290880,
+  "applied": "ARCTIC",
+  "cancel_preserved": true,
+  "invalid_file_preserved": true,
+  "osd_restored": true,
+  "passed": true
+}

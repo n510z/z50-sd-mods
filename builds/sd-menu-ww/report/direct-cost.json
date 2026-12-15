@@ -1,0 +1,27 @@
+{
+  "sha256": "cff102e6b607ea5cd91c72b01c0b6c9a5c0230f113c7b9871e6f73772009f154",
+  "passed": true,
+  "order": [
+    "full",
+    "empty",
+    "full"
+  ],
+  "instructions": {
+    "DISABLE 3D LUT": [
+      1346,
+      120,
+      1342
+    ],
+    "INFRARED VIBES": [
+      45090,
+      120,
+      45092
+    ],
+    "ARCTIC": [
+      45090,
+      120,
+      45092
+    ]
+  },
+  "method": "Estimated Thumb instructions in executed extension blocks in Unicorn, including conditional instructions. Excludes native code and memcpy. No cycle or CPU load measurement."
+}

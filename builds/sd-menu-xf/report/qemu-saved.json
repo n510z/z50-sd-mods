@@ -1,0 +1,52 @@
+{
+  "mode": "movie",
+  "case": "saved",
+  "sha256": "67701819b90c6fecc7f05d5cdfc81242562ac050b05141d4b329e1d152d38cbd",
+  "files": 47,
+  "selector": {
+    "key_word8": 3,
+    "key_word9": 65536,
+    "movie_switch": true,
+    "setting_158e": 1,
+    "capture_mode": 2
+  },
+  "initial": {
+    "ptr": "0xc2b5b738",
+    "work": 2,
+    "effect": 24,
+    "name": "IRVIBES.Z3D",
+    "attempt": 1,
+    "gen": 16,
+    "scan": 0
+  },
+  "before_injection": {
+    "ptr": "0xc2b5b738",
+    "work": 2,
+    "effect": 24,
+    "name": "IRVIBES.Z3D",
+    "attempt": 1,
+    "gen": 16,
+    "scan": 0
+  },
+  "root": [
+    "VIDEO PROFILES",
+    "SD PICTURE CONTROL",
+    "LOG VIEW ASSIST",
+    "MY LUTS"
+  ],
+  "frame": [
+    "OG 3840x2560 25p",
+    "OG 3216x2160 30p",
+    "WIDE 4096x2304 25p"
+  ],
+  "after": {
+    "ptr": "0xc2b5b738",
+    "work": 2,
+    "effect": 24,
+    "name": "IRVIBES.Z3D",
+    "attempt": 1,
+    "gen": 16,
+    "scan": 0
+  },
+  "menu_passed": true
+}

@@ -1,0 +1,7 @@
+/Z_50_*.bin
+/Z_50_*.BIN
+/out-YA/
+/out-XZ/
+/tools/z50fw/.cache/
+__pycache__/
+*.pyc

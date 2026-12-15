@@ -1,0 +1,15 @@
+{
+  "length": 3145728,
+  "sha256": "66f576d2a78536a7fe6d4746f35cb27aeda1ba23974ea92ad61b0fae3c26e370",
+  "offset": 2654216,
+  "first_bytes": 491512,
+  "first_size": 800331,
+  "frames": 1086,
+  "frame_ticks": 1001,
+  "video_s": 36.2362,
+  "audio_s": 36.23620833333333,
+  "total_video_bytes": 550385673,
+  "min_video_sample": 319791,
+  "avcc_match_all_12": true,
+  "wv_0055_verified_frames": 372
+}

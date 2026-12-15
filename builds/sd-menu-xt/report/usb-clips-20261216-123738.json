@@ -1,0 +1,26 @@
+{
+  "after": "DSC_0077.MOV",
+  "clips": [
+    {
+      "name": "DSC_0078.MOV",
+      "bytes": 90533131,
+      "width": 3216,
+      "height": 2160,
+      "frames": 171,
+      "seconds": 5.706,
+      "profile": "OG 3216x2160 30p",
+      "verdict": "SHORT"
+    },
+    {
+      "name": "DSC_0079.MOV",
+      "bytes": 30807622,
+      "width": 3216,
+      "height": 2160,
+      "frames": 54,
+      "seconds": 1.802,
+      "profile": "OG 3216x2160 30p",
+      "verdict": "SHORT"
+    }
+  ],
+  "physical": true
+}

@@ -1,0 +1,53 @@
+{
+  "fw": "3afa14da5ef0549a291166531ad76f8277d3613b302da93d04c57850c60ca6a5",
+  "tests": [
+    {
+      "name": "LOG10",
+      "movie": 0,
+      "curve": "6ad6fc14e7b9e4dddcd46dd7e4a67045caa8c749f839524a0923c966610655c9",
+      "reboot_other": true
+    },
+    {
+      "name": "LOG12",
+      "movie": 0,
+      "curve": "13ab7fb783e19a1cb081d1a26add00af727b4fea2bbb1d90e9249f9d296d2d5b",
+      "reboot_other": true
+    },
+    {
+      "name": "CINE",
+      "movie": 0,
+      "curve": "611508ecdccf8bd6ae0484e34c5b56a7964a05ad44ca21a367c2d04e5f61652f",
+      "reboot_other": true
+    },
+    {
+      "name": "WARM",
+      "movie": 0,
+      "curve": "3a95f017517cf080574ed20f70515bf94f9a27723f556c80967f61a0402377e4",
+      "reboot_other": true
+    },
+    {
+      "name": "LOG10",
+      "movie": 1,
+      "curve": "6ad6fc14e7b9e4dddcd46dd7e4a67045caa8c749f839524a0923c966610655c9",
+      "reboot_other": true
+    },
+    {
+      "name": "LOG12",
+      "movie": 1,
+      "curve": "13ab7fb783e19a1cb081d1a26add00af727b4fea2bbb1d90e9249f9d296d2d5b",
+      "reboot_other": true
+    },
+    {
+      "name": "CINE",
+      "movie": 1,
+      "curve": "611508ecdccf8bd6ae0484e34c5b56a7964a05ad44ca21a367c2d04e5f61652f",
+      "reboot_other": true
+    },
+    {
+      "name": "WARM",
+      "movie": 1,
+      "curve": "3a95f017517cf080574ed20f70515bf94f9a27723f556c80967f61a0402377e4",
+      "reboot_other": true
+    }
+  ]
+}

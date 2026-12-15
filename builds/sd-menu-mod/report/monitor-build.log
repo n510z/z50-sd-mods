@@ -1,0 +1,5 @@
+compile
+link
+QEMU emulator version 10.2.4
+Copyright (c) 2003-2025 Fabrice Bellard and the QEMU Project developers
+{'nikon-z50-display.c': 'b746dd4b6439466d9e2109e1fe010bf1e93c17f3eec97f321be614bd30f2fc68', 'nikon-z50-h264.h': '16dad5e62f4240ad2d7a8f2c391a6e4658d378741fa078deda203a4649ae8b9d', 'monitor.inc': 'd973eece3f6ed1d0b861604aa9e64a694bea72e243183600549be75925e704e6', 'STOCK.NKC': '9be10688db8c4e4234df7b4679146dbaa4302105b1c570eec0336824c97c3b9d', 'rec_model.h': '3143c5194230c1b2a3ef874b17bfaea4843206638488028d6156fa51fc43a518', 'nv12.h': 'a570c6a0638a88b4b25d7a8006678b3d3bc3852b296f2ca704264d6fd50eb156', 'cube3d.h': 'cd0bae33b21ae881d83df2b3306e34f449b239f8a3f9c1bf32cd552965ec2198', 'qemu-z50-rec-lcd.exe': 'e35dc3a7007066452bebcc9fc01f4f4ab12f0d1e980dcfbca1b5edd7b0d57efd', 'preview_dma.inc': '18a48c6cb43084d0d7f06f4763d193c2338e4eb2f6cb61a40c842cebc568570b'}
