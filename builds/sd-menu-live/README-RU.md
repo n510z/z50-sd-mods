@@ -24,7 +24,7 @@
 
 ## Свои LUT
 
-Из каталога `open+lut\sd-menu-live` выполните команду ниже. Укажите новое имя папки и свои файлы .cube. Пример добавляет CROSS к демопрофилям SUNSET и ARCTIC. Готовая карта с тремя LUT (`out/CROSS-demo.zip`).
+Из каталога [`open+lut\sd-menu-live`](./) выполните команду ниже. Укажите новое имя папки и свои файлы .cube. Пример добавляет CROSS к демопрофилям SUNSET и ARCTIC. Готовая карта с тремя LUT (`out/CROSS-demo.zip`).
 
 ```powershell
 python -B make_card.py my-card ..\..\mv10\apps\lutlab\LUT\CROSS.cube

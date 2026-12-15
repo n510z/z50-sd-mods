@@ -12,11 +12,11 @@
 
 ## XZ · базовая версия
 
-Из корня github2, Python 3.12, штатная C2.60 по указанному пути. Выберите отдельную папку вывода.
+Откройте PowerShell в корне z50-sd-mods. Положите сюда свой пакет Nikon C2.60. Для Python 3.12 используйте новую папку вывода.
 
 ```powershell
-py -3.12 -B z50-sd-mods\tools\z50fw\z50fw.py latest --package ..\z50-work\Z_50_0260.bin -o C:\tmp\Z50-XZ
-py -3.12 -B z50-sd-mods\tools\z50fw\check_xz.py C:\tmp\Z50-XZ\XZ-card.zip
+py -3.12 -B tools\z50fw\z50fw.py latest --package .\Z_50_0260.bin -o C:\tmp\Z50-XZ
+py -3.12 -B tools\z50fw\check_xz.py C:\tmp\Z50-XZ\XZ-card.zip
 ```
 
 38 образов из патчей и 34 сборки из исходников совпали с оригиналами побайтно. Старый пример рецепта XN ниже демонстрирует переименование. Он отличается от реальной XN. Для XZ используйте `latest`. Для YA запустите `BUILD-YA.cmd`. [XZ](builds/sd-menu-xz/README.ru.md)
@@ -178,7 +178,7 @@ py z50fw.py make   recipes\example-XN-rename.json --package D:\nikon\Z_50_0260.b
 ## 5. Шаг 3 — сборка из исходников (уровень 3)
 
 Исходники каждой версии — `builds/sd-menu-<x>/` (C-код `*.c`, `*.inc`, сборщик `build*.py`, тесты `test_*.py`). Сборщики
-написаны под раскладку рабочей папки (`open+lut/…`, `emulator/tools/build_nka.py`, `mv10/apps/…`, образ-родитель в `out/`).
+написаны под раскладку рабочей папки (`open+lut/…`, [`emulator/tools/build_nka.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/build_nka.py), `mv10/apps/…`, образ-родитель в `out/`).
 `z50fw.py workspace` создаёт такую раскладку из github2 и кладёт все родительские образы, собранные из стока:
 
 ```powershell

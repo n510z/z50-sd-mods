@@ -2,7 +2,7 @@
 
 **Дата:** 13.12.2026  
 **Целевая платформа:** Nikon Z50, прошивка C 2.60 (`EG1630`, база `0x10020000`, 2× ARM Cortex-A7 @ 400 МГц, без L2, без VFP/NEON, EXPEED 6 / Milbeaut M-8M).  
-**Источники сверки:** локальные наработки `Z:\proshivka\open+lut\`, `mv10\apps\lutlab\`, `isledovania\`, `zf-research\`, декомпиляция `firewere\firmware\auto\`, SDK `m10v_ca7_rtos`, `abaeyens/qemu-expeed` и свежие релизы GitHub по 13.12.2026 (`WonderLantern/wonder-lantern-z30` PR #71 от 11–13.12, `Miku-Z/z30-direct-isp-tool` от 13.12, `JKWTCN/z7ii-extensions` v0.34.0 от 12.12, `WonderLantern/wonder-lantern-z5` B108, `WuYan-JH/Wonder-Lantern-Z-fc` v2.7).
+**Источники сверки:** локальные наработки [`Z:\proshivka\open+lut\`](./), [`mv10\apps\lutlab\`](https://github.com/n510z/z50-firmware-re/tree/main/mv10-workspace/apps/lutlab), [`isledovania\`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.ru.md), `zf-research\`, декомпиляция `firewere\firmware\auto\`, SDK `m10v_ca7_rtos`, `abaeyens/qemu-expeed` и свежие релизы GitHub по 13.12.2026 (`WonderLantern/wonder-lantern-z30` PR #71 от 11–13.12, `Miku-Z/z30-direct-isp-tool` от 13.12, `JKWTCN/z7ii-extensions` v0.34.0 от 12.12, `WonderLantern/wonder-lantern-z5` B108, `WuYan-JH/Wonder-Lantern-Z-fc` v2.7).
 
 > **Легенда достоверности фактов:**
 > - `[CAM]` — доказано на реальной камере Nikon Z50
@@ -24,7 +24,7 @@
    - цветовой хук 3×3 матрицы (`0x100e279a`) и режим `COLOR TEST` **на камере не проверялись**;
    - View Assist («экран проявлен / файл в Log») **не работал**.
 2. **LUTLAB v28** (`mv10\apps\out\lutlab2_v28\SNAKE.NKA`, 04.12.2026) собран и прошёл **86/86 тестов в Unicorn `[QEMU/UNI]`**, но **ни разу не запускался на камере Z50**. В нём есть `FROM ZERO` (`imp_config 0x100e19f2`), `HASSEY`, `FILES_MAX=512`, `LCF5`, фикс переполнения стека `hex_line` и 5 фиксов `ADD LUTS`, **НО** его `DISP LUT TEST` и `VIEW: FILE` сломаны (писали в пустой адрес `0x2014A000` и 3 угаданных регистра `LTBLASET`).
-3. **LUTLAB v29 пока не существует в коде `[SPEC/IDEA]`** — сессии S171–S203 в `open+lut\` занимались исключительно QEMU LiveView/SDES/IIP/H.264/Open Gate.
+3. **LUTLAB v29 пока не существует в коде `[SPEC/IDEA]`** — сессии S171–S203 в [`open+lut\`](./) занимались исключительно QEMU LiveView/SDES/IIP/H.264/Open Gate.
 4. **На ПК уже готовы к проверке на камере `[QEMU/UNI]`:**
    - 14 файлов `NKC2` (`isledovania\2026-12-03-round2-lut-opengate\b5-lut-fit\out_v2\*.NKC` + `HASSEY.NKC`) с медианной ошибкой ΔE00 `0.06–0.98`;
    - таблицы обратной проявки Log→Rec.709 (`b5-lut-fit\out\screen-log-tables.json`);
@@ -52,7 +52,7 @@
 | **3×3 цветовая матрица (`CMAT`)** | `lutlab2.c` (2.8) и `lutlab2_v28.c` (v28) | `[QEMU/UNI]` | Хук `0x100e279a → 0x10112960` совпал с MMIO-снимком байт-в-байт в Unicorn. **На камере не тестировался.** |
 | **`FROM ZERO` (независимость от Monochrome/PC)** | [`mv10\apps\lutlab\lutlab2_v28.c`](https://github.com/n510z/z50-firmware-re/blob/main/mv10-workspace/apps/lutlab/lutlab2_v28.c) → `out\lutlab2_v28\SNAKE.NKA` | `[QEMU/UNI]` | Хук входа `imp_config 0x100e19f2`, `SET BASE A/B`, `FLAT TABLES`, запись `0` в `0x20380018`, 86/86 Unicorn. **На камере не запускался.** |
 | **32-секторный HSL (`HS01`) + `RG01` (65/129) + `Y2Y/Y2C_GAIN` (257)** | `100e19f2_imp_config.c`, `10112d70`, `10112ebe`; QEMU `nikon-z50-mipu-lut.h` | `[ROM-S]` / `[Z30-CAM]` / `[QEMU/UNI]` | **Все 5 адресов Z50 подтверждены в ROM!** В QEMU S170 (50/50) и на реальной Z30 PR #71 работает. **В LUTLAB для камеры ещё не закодировано** (цель v29 / `Z50APP.BIN`). |
-| **12-бит внутренний тракт IIP (`ctx+0x964 = 1`)** | `isledovania\...\b7-bitdepth\`, `FUN_10128E40`, `FUN_100AC450` | `[QEMU/UNI]` | В Unicorn доказано: 14 клипов `0xFF→0xFFF`, середина `0x80→0x800`, 3 выходных порта `+0x68[7:4]=4` (сжатие 12→8 только на выходе). **Не проверено на камере, не встроено в LUTLAB.** |
+| **12-бит внутренний тракт IIP (`ctx+0x964 = 1`)** | [`isledovania\...\b7-bitdepth\`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/b7-bitdepth/REPORT-RU.md), `FUN_10128E40`, `FUN_100AC450` | `[QEMU/UNI]` | В Unicorn доказано: 14 клипов `0xFF→0xFFF`, середина `0x80→0x800`, 3 выходных порта `+0x68[7:4]=4` (сжатие 12→8 только на выходе). **Не проверено на камере, не встроено в LUTLAB.** |
 | **Запись расширенного Log** | `lut_builtin.h` (`LOG10`, `LOG12`, `NLOG`), `b5-lut-fit` | `[CAM]` (кривые) / `[BUG-FIX]` (ADL) | Кривые работают, дают ~25.5 кодов/EV (`LOG10`). Нужна проверка в `M + ADL OFF + FROM ZERO` + 180–200 Мбит/с (`0x106459CC`) + `ctx+0x964=1`. |
 | **View Assist (файл Log → экран Rec.709)** | `lutlab2_v28.c` (сломан); `FUN_1024b12a`, `FUN_1024b258`, `FUN_102688b8` | `[ROM-S]` / `[BUG-FIX]` / `[SPEC/IDEA]` | В v28 сломан (`0x2014A000`). **Точный протокол Z50 (`0x201444C0` маска `0x606`, `0x24050000/2000`, `LCC 0x201444D0`, `LGMMD=1`, `DCORE.RPGEN`) полностью вскрыт.** Готов к сборке в v29! |
 | **Загрузка `.cube` / `.YF4` / `.NP3` с SD** | `lut_core_v28.h` (`FILES_MAX=512`), `cube_fit_v2.py`, `cube_to_expeed6_mipu.py` | `[CAM]` (2.8) / `[QEMU/UNI]` (v28, PC) | 14 готовых `NKC2` ждут теста на камере. Баг `A:\NIKON\CUSTOMPC\` vs `B:\NIKON\CUSTOMPC\` (`0x101E9448`) и обрезка кривых при штатном SD-импорте NP3 не закрыты в коде. |

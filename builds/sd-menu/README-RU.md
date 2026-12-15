@@ -59,7 +59,7 @@ python -B check_card.py my-card
 
 ## Сборка и воспроизведение
 
-Нужны рабочая коллекция proshivka с S144 и исходным EG C2.60, имеющийся ARM GCC, Windows Python 3.12 с keystone-engine, capstone, unicorn, numpy и Pillow, для QEMU также собранный проектный эмулятор и зависимости MinGW. Запуск из `open+lut\sd-menu`. При повторном прогоне отчёты обновятся. Для тестов оставить в card исходный образец с 16 командами.
+Нужны рабочая коллекция proshivka с S144 и исходным EG C2.60, имеющийся ARM GCC, Windows Python 3.12 с keystone-engine, capstone, unicorn, numpy и Pillow, для QEMU также собранный проектный эмулятор и зависимости MinGW. Запуск из [`open+lut\sd-menu`](./). При повторном прогоне отчёты обновятся. Для тестов оставить в card исходный образец с 16 командами.
 
 ```powershell
 python -B build.py

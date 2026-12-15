@@ -12,11 +12,11 @@ All build inputs except your official Nikon Z 50 C2.60 package are in `z50-sd-mo
 
 ## XZ · base build
 
-From the github2 root with Python 3.12 and the official C2.60 package at the indicated path. Use a separate output folder.
+Open PowerShell in the z50-sd-mods root. Place your own Nikon C2.60 package here. Use Python 3.12 and a new output folder.
 
 ```powershell
-py -3.12 -B z50-sd-mods\tools\z50fw\z50fw.py latest --package ..\z50-work\Z_50_0260.bin -o C:\tmp\Z50-XZ
-py -3.12 -B z50-sd-mods\tools\z50fw\check_xz.py C:\tmp\Z50-XZ\XZ-card.zip
+py -3.12 -B tools\z50fw\z50fw.py latest --package .\Z_50_0260.bin -o C:\tmp\Z50-XZ
+py -3.12 -B tools\z50fw\check_xz.py C:\tmp\Z50-XZ\XZ-card.zip
 ```
 
 38 patch builds and 34 source builders matched their images byte for byte. The older XN recipe below is a rename demonstration. It differs from the real XN. Use `latest` for XZ and `BUILD-YA.cmd` for YA. [XZ](builds/sd-menu-xz/README.md)
@@ -177,7 +177,7 @@ Use the [XZ menu](builds/sd-menu-xz/kit/MODS/MENU/MOD01.Z50) as the reference fo
 ## 5. Step 3 — building from sources (level 3)
 
 Each version's sources are in `builds/sd-menu-<x>/` (C code `*.c`, `*.inc`, builder `build*.py`, tests `test_*.py`). The
-builders expect the workspace layout (`open+lut/…`, `emulator/tools/build_nka.py`, `mv10/apps/…`, parent image in `out/`).
+builders expect the workspace layout (`open+lut/…`, [`emulator/tools/build_nka.py`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/tools/build_nka.py), `mv10/apps/…`, parent image in `out/`).
 `z50fw.py workspace` recreates that layout from github2 and places every parent image, built from stock:
 
 ```powershell

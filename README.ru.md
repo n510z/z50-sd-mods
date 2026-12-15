@@ -1,5 +1,28 @@
 # z50-sd-mods — дополнения с SD-карты и LUT для Nikon Z50
 
+<!-- quick-start -->
+## Собрать XZ · Build XZ
+
+| Русский | English |
+|---|---|
+| Windows и Python 3.12. Положите свой официальный пакет Nikon Z50 C2.60 `Z_50_0260.bin` в корень клона. Нужна новая папка вывода. | Use Windows and Python 3.12. Place your official Nikon Z50 C2.60 package `Z_50_0260.bin` in the clone root. Use a new output folder. |
+| `latest` собирает XZ. Ожидайте `PASS 99 files` для `out-XZ/XZ-card.zip`. Сборка на ПК не проверяет загрузку камеры. Изменённая прошивка может нарушить запуск. | `latest` builds XZ. Expect `PASS 99 files` for `out-XZ/XZ-card.zip`. A PC build does not test the camera. Modified firmware can prevent booting. |
+| Для экспериментальной YA запустите `.\BUILD-YA.cmd` при отсутствии `out-YA`. Результат — `out-YA/YA-card.zip`. | For experimental YA, run `.\BUILD-YA.cmd` with no existing `out-YA` folder. Output is `out-YA/YA-card.zip`. |
+
+**PowerShell · из корня проекта / from the repository root**
+
+```powershell
+py -3.12 -B .\tools\z50fw\z50fw.py latest --package .\Z_50_0260.bin -o .\out-XZ
+py -3.12 -B .\tools\z50fw\check_xz.py .\out-XZ\XZ-card.zip
+```
+
+**RU** · [Сборка](FIRMWARE-BUILD.ru.md) · [Карта и меню](GUIDE.ru.md) · [Вариант YA](YA.ru.md)
+
+**EN** · [Build](FIRMWARE-BUILD.md) · [Card and menus](GUIDE.md) · [YA variant](YA.md)
+
+[Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.ru.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.ru.md)
+<!-- /quick-start -->
+
 [English version](README.md)
 
 > **[Поддержать проект](https://donatr.ee/zondst/)** · Разработка заняла почти два месяца. Ваша поддержка поможет продолжить исследования Nikon Z50, тестировать новые функции на камере и выпускать обновления.
