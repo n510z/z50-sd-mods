@@ -21,29 +21,29 @@ py -3.12 -B z50-sd-mods\tools\z50fw\check_xz.py C:\tmp\Z50-XZ\XZ-card.zip
 
 | Build | Builder | Exit | Output SHA-256 = released |
 |---|---|---|---|
-| WP | `builds/sd-menu-wo/build.py` | 0 | ✅ |
-| WQ | `builds/sd-menu-wq/build.py` | 0 | ✅ |
-| WR | `builds/sd-menu-wr/build.py` | 0 | ✅ |
-| WS | `builds/sd-menu-ws/build.py` | 0 | ✅ |
-| WT | `builds/sd-menu-wt/build.py` | 0 | ✅ |
-| WU | `builds/sd-menu-wu/build.py` | 0 | ✅ |
-| WV | `builds/sd-menu-wv/build.py` | 0 | ✅ |
-| WW | `builds/sd-menu-ww/build.py` | 0 | ✅ |
-| WY | `builds/sd-menu-wy/build.py` | 0 | ✅ |
-| WZ | `builds/sd-menu-wz/build.py` | 0 | ✅ |
-| XA | `builds/sd-menu-xa/build_xa.py` | 0 | ✅ |
-| XB | `builds/sd-menu-xb/build_xb.py` | 0 | ✅ |
-| XC | `builds/sd-menu-xc/build_xc.py` | 0 | ✅ |
-| XD | `builds/sd-menu-xd/build_xd.py` | 0 | ✅ |
-| XE | `builds/sd-menu-xe/build_xe.py` | 0 | ✅ |
-| XF | `builds/sd-menu-xf/build_xf.py` | 0 | ✅ |
-| XG | `builds/sd-menu-xg/build_xg.py` | 0 | ✅ |
-| XH | `builds/sd-menu-xh/build_xh.py` | 0 | ✅ |
-| XH-R2 | `builds/sd-menu-xh-r2/build_xh.py` | 0 | ✅ |
-| XJ | `builds/sd-menu-xj/build_xj.py` | 0 | ✅ |
-| XK | `builds/sd-menu-xk/build_xk.py` | 0 | ✅ |
-| XL | `builds/sd-menu-xl/build_xl.py` | 0 | ✅ |
-| XM | `builds/sd-menu-xm/build_xm.py` | 0 | ✅ |
+| WP | [`builds/sd-menu-wo/build.py`](../../builds/sd-menu-wo/build.py) | 0 | ✅ |
+| WQ | [`builds/sd-menu-wq/build.py`](../../builds/sd-menu-wq/build.py) | 0 | ✅ |
+| WR | [`builds/sd-menu-wr/build.py`](../../builds/sd-menu-wr/build.py) | 0 | ✅ |
+| WS | [`builds/sd-menu-ws/build.py`](../../builds/sd-menu-ws/build.py) | 0 | ✅ |
+| WT | [`builds/sd-menu-wt/build.py`](../../builds/sd-menu-wt/build.py) | 0 | ✅ |
+| WU | [`builds/sd-menu-wu/build.py`](../../builds/sd-menu-wu/build.py) | 0 | ✅ |
+| WV | [`builds/sd-menu-wv/build.py`](../../builds/sd-menu-wv/build.py) | 0 | ✅ |
+| WW | [`builds/sd-menu-ww/build.py`](../../builds/sd-menu-ww/build.py) | 0 | ✅ |
+| WY | [`builds/sd-menu-wy/build.py`](../../builds/sd-menu-wy/build.py) | 0 | ✅ |
+| WZ | [`builds/sd-menu-wz/build.py`](../../builds/sd-menu-wz/build.py) | 0 | ✅ |
+| XA | [`builds/sd-menu-xa/build_xa.py`](../../builds/sd-menu-xa/build_xa.py) | 0 | ✅ |
+| XB | [`builds/sd-menu-xb/build_xb.py`](../../builds/sd-menu-xb/build_xb.py) | 0 | ✅ |
+| XC | [`builds/sd-menu-xc/build_xc.py`](../../builds/sd-menu-xc/build_xc.py) | 0 | ✅ |
+| XD | [`builds/sd-menu-xd/build_xd.py`](../../builds/sd-menu-xd/build_xd.py) | 0 | ✅ |
+| XE | [`builds/sd-menu-xe/build_xe.py`](../../builds/sd-menu-xe/build_xe.py) | 0 | ✅ |
+| XF | [`builds/sd-menu-xf/build_xf.py`](../../builds/sd-menu-xf/build_xf.py) | 0 | ✅ |
+| XG | [`builds/sd-menu-xg/build_xg.py`](../../builds/sd-menu-xg/build_xg.py) | 0 | ✅ |
+| XH | [`builds/sd-menu-xh/build_xh.py`](../../builds/sd-menu-xh/build_xh.py) | 0 | ✅ |
+| XH-R2 | [`builds/sd-menu-xh-r2/build_xh.py`](../../builds/sd-menu-xh-r2/build_xh.py) | 0 | ✅ |
+| XJ | [`builds/sd-menu-xj/build_xj.py`](../../builds/sd-menu-xj/build_xj.py) | 0 | ✅ |
+| XK | [`builds/sd-menu-xk/build_xk.py`](../../builds/sd-menu-xk/build_xk.py) | 0 | ✅ |
+| XL | [`builds/sd-menu-xl/build_xl.py`](../../builds/sd-menu-xl/build_xl.py) | 0 | ✅ |
+| XM | [`builds/sd-menu-xm/build_xm.py`](../../builds/sd-menu-xm/build_xm.py) | 0 | ✅ |
 
 **23 / 23 byte-identical.** Not covered by this run:
 
@@ -63,12 +63,12 @@ Starting point: only the official `Z_50_0260.bin` (SHA-256 `69745c9e…1542e49`)
 |---|---|
 | automatic key recovery (`z50fw.py key`) + decryption | all 3 module CRCs and the package CRC valid; EG SHA-256 `57e834fa…` = stock C2.60 |
 | independent decryptor (WonderLantern nikon-fw-key-tool `decrypt_firmware.py`) with the recovered key | same stock EG SHA-256 |
-| `build all` (27 builds by patches) vs every `EG1630*.BIN` on disk: `releases/firmware`, `open+lut/sd-menu-*/out`, `mv10/apps/out/usbw`, `emulator/output/open-gate-s144`, `sd-menu-wy/wx` | **37 / 37 identical** |
+| `build all` (27 builds by patches) vs every `EG1630*.BIN` on disk: [`releases/firmware`](https://github.com/n510z/z50-open-gate/tree/main/collection/releases/firmware), `open+lut/sd-menu-*/out`, `mv10/apps/out/usbw`, `emulator/output/open-gate-s144`, [`sd-menu-wy/wx`](../../builds/sd-menu-wy/wx/) | **37 / 37 identical** |
 | the same vs every `EG1630*.BIN` inside release and update ZIPs (`*-card.zip`, `*-update.zip`, `*-to-*.zip`) | **49 / 49 identical** |
 | new `workspace` tree, all 23 original builders rerun (outputs deleted first) | **23 / 23 identical** |
 | `make` with the test recipe XN (XM + renamed OG30 indicator) | `EG1630XN.BIN` SHA-256 `25c120c8…`, CRC16 OK; differs from XM only at `0x11e1fb9d` and the 2 CRC bytes; `apply XM + XN.z50p.json` gives the same file |
 | `XN-card.zip` from `make` vs published `XM-card.zip` | 47 files each; 46 identical, only `EG1630XN.BIN` / `EG1630XM.BIN` differ |
-| XM card packed by `z50fw.py card` from the build folders (`sd-menu-wz/kit`, `sd-menu-xa/ir2`, `sd-menu-xm/out`) vs `XM-card.zip` | **47 / 47 identical** |
+| XM card packed by `z50fw.py card` from the build folders ([`sd-menu-wz/kit`](../../builds/sd-menu-wz/kit/), [`sd-menu-xa/ir2`](../../builds/sd-menu-xa/ir2/), [`sd-menu-xm/out`](../../builds/sd-menu-xm/out/)) vs `XM-card.zip` | **47 / 47 identical** |
 
 Time on the test PC: key + stock ~6 s, `make` from scratch 8.6 s, `build all` ~2 s with the stock cached.
 The rename example XN above is unrelated to the later registered XN firmware.

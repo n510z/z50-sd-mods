@@ -33,7 +33,7 @@ py -3.12 -B tools\z50fw\z50fw.py latest --package .\Z_50_0260.bin -o C:\tmp\Z50-
 py -3.12 -B tools\z50fw\check_xz.py C:\tmp\Z50-XZ\XZ-card.zip
 ```
 
-`latest` is pinned to XZ. It rebuilds the image from patches and assembles the verified kit. `check_xz.py` checks the ZIP against the local reference hashes. Expect `PASS 99 files`, including one EG image and 98 SD files, plus the empty `MODS/LOGS/` directory. The 10 menus expose OG25, OG30, 17 shared looks and OFF. The kit includes ZC3 and CAL VIDEO V5. The BIN alone omits the SD content. These commands write to the PC only. The last physical video sweep used V4. The final kit passed offline tests.
+`latest` is pinned to XZ. It rebuilds the image from patches and assembles the verified kit. [`check_xz.py`](tools/z50fw/check_xz.py) checks the ZIP against the local reference hashes. Expect `PASS 99 files`, including one EG image and 98 SD files, plus the empty `MODS/LOGS/` directory. The 10 menus expose OG25, OG30, 17 shared looks and OFF. The kit includes ZC3 and CAL VIDEO V5. The BIN alone omits the SD content. These commands write to the PC only. The last physical video sweep used V4. The final kit passed offline tests.
 
 [FIRMWARE-BUILD](FIRMWARE-BUILD.md) · [REBUILD-REPORT](tools/z50fw/REBUILD-REPORT.md)
 

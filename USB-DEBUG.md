@@ -87,7 +87,7 @@ with WpdCamera() as cam:
 |---|---|---|
 | capture ISP, resizer and IMP registers | `py -3.12 z50-firmware-re\tools\usb\z50_debug.py capture --profile quick --label 4k30-preview` (`full`, `imp-deep`, `playback`, `irq`) | WI/WO/WW |
 | LUT telemetry | `py -3.12 z50-sd-mods\builds\sd-menu-xa\read_xa.py [--live]` | XA…XM |
-| player and screen monitor | on the camera: Setup → PLAY DEBUG → USB MONITOR → OK (ON); on the PC `z50-sd-mods\builds\sd-menu-xl\Start-Monitor.ps1` | XL, XM |
+| player and screen monitor | on the camera: Setup → PLAY DEBUG → USB MONITOR → OK (ON); on the PC [`z50-sd-mods\builds\sd-menu-xl\Start-Monitor.ps1`](builds/sd-menu-xl/Start-Monitor.ps1) | XL, XM |
 | OG30 and REC state log | `py -3.12 z50-sd-mods\builds\sd-menu-xl\trace_xl.py` | XL, XM |
 | recording over USB | `py -3.12 z50-firmware-re\tools\usb\z50_record_test.py --app-mode` | any |
 
@@ -138,9 +138,9 @@ PTP 0x94FF: +0x0c 0x00000000  +0x10 0x11e147e1  +0x14 0x11e14841  (slots 0x11388
 
 | Need | Operation | What to hook | Example |
 |---|---|---|---|
-| return up to 4 numbers | `0x94FD` | slot +0x10 | `xa.c` (FEED), `build_usbwrite.py` (FEE4/FEE7) |
+| return up to 4 numbers | `0x94FD` | slot +0x10 | [`xa.c`](builds/sd-menu-xa/xa.c) (FEED), `build_usbwrite.py` (FEE4/FEE7) |
 | send a data block to the PC | `0x94FF` | +0x10 (checks) and +0x14 (send `0x104198FC(ctx, src, len, 5000)`) | S70R/XL builders (`FEE0`, `FEEB`) |
-| receive data into the camera | `0x94FE` | **all three**: +0x0C, +0x10, +0x14 | `z50-firmware-re/tools/fwpatch/build_usbwrite.py` (FEE3) |
+| receive data into the camera | `0x94FE` | **all three**: +0x0C, +0x10, +0x14 | [`z50-firmware-re/tools/fwpatch/build_usbwrite.py`](https://github.com/n510z/z50-firmware-re/blob/main/tools/fwpatch/build_usbwrite.py) (FEE3) |
 
 The S146/S147 lesson `[CAM]` about `0x94FE`:
 

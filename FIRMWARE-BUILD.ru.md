@@ -73,13 +73,13 @@ py -3.12 -B z50-sd-mods\tools\z50fw\check_xz.py C:\tmp\Z50-XZ\XZ-card.zip
   на них. Поэтому сборки WP…XM длиннее стока на 46–53 КБ.
 - Буквы `xx` в имени файла выбираете вы (WO, WS, XM…); камера имя не проверяет, но на карте должен лежать ровно один `EG1630*.BIN`.
 - Установка: файл в корень карты → **MENU → SETUP → Firmware version** (путь «голый модуль через меню» доказан на камере,
-  повторная прошивка 2.60 → 2.60 проходит — [z50-sapp/docs/fw-signing-service.ru.md](https://github.com/n510z/z50-sapp/blob/main/docs/fw-signing-service.ru.md) `3).
+  повторная прошивка 2.60 → 2.60 проходит — [z50-sapp/docs/fw-signing-service.ru.md, §3](https://github.com/n510z/z50-sapp/blob/main/docs/fw-signing-service.ru.md#3-таблица-способов-прошивки-z50)).
 
 ## 2. Что нужно
 
 | Для чего | Что |
 |---|---|
-| все команды `z50fw.py` | Python 3.10+ (только стандартная библиотека) |
+| все команды [`z50fw.py`](tools/z50fw/z50fw.py) | Python 3.10+ (только стандартная библиотека) |
 | стоковый EG из пакета Nikon | официальный `Z_50_0260.bin` (SHA-256 `69745c9e…1542e49`); ключ восстанавливается автоматически, сторонние инструменты не нужны |
 | `asm`-правки в рецептах | `pip install keystone-engine` |
 | уровень 3 (исходники) | Windows x64, Python 3.12 (`py -3.12`), `pip install keystone-engine capstone unicorn pyelftools numpy pillow`, xPack **arm-none-eabi-gcc 15.2.1-1.1** (каталог `bin`) |
@@ -169,7 +169,7 @@ py z50fw.py make   recipes\example-XN-rename.json --package D:\nikon\Z_50_0260.b
 |---|---|
 | какие места уже правились в каждой сборке (адрес, было/стало, назначение) | манифесты `EG1630xx.json` в [../releases/firmware/](https://github.com/n510z/z50-open-gate/tree/main/collection/releases/firmware) и `builds/sd-menu-*/out/*.json`; сами правки — функции `put()`/`patch()`/`jump()` в `builds/sd-menu-*/build*.py` |
 | найти строку и её адрес | `py z50fw.py info IMG.BIN --string "XM 2160 30P"` |
-| функции, таблицы, вызовы стоковой прошивки | [../z50-ghidra](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/README.ru.md), атлас `../z50-qemu-emulator/workspace-2026-12-16/docs/firmware-atlas/INDEX.md`, [../z50-firmware-re](https://github.com/n510z/z50-firmware-re/blob/main/README.ru.md) |
+| функции, таблицы, вызовы стоковой прошивки | [../z50-ghidra](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/README.ru.md), атлас [`../z50-qemu-emulator/workspace-2026-12-16/docs/firmware-atlas/INDEX.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/firmware-atlas/INDEX.md), [../z50-firmware-re](https://github.com/n510z/z50-firmware-re/blob/main/README.ru.md) |
 | режимы сенсора, кодер, битрейт, буферы | [../z50-open-gate/DOCS-INDEX.ru.md](https://github.com/n510z/z50-open-gate/blob/main/DOCS-INDEX.ru.md), [../z50-firmware-re/DOCS-INDEX.ru.md](https://github.com/n510z/z50-firmware-re/blob/main/DOCS-INDEX.ru.md) (12-MEMORY-POOLS, 09-ENCODER) |
 | что опасно трогать | [../z50-sapp/docs/forbidden-operations.ru.md](https://github.com/n510z/z50-sapp/blob/main/docs/forbidden-operations.ru.md) |
 
@@ -223,12 +223,12 @@ py -3.12 -B bundle_xm.py           # (по желанию) XM-update.zip и XM-c
 | `extract --package [--key] -o` | официальный пакет → стоковый EG (ключ автоматически), с проверкой SHA-256 |
 | `key --package -o key.json` | сохранить восстановленный ключ (формат nikon-fw-key-tool); не публикуйте его |
 | `info IMG… [--string TEXT]` | размер, CRC16, SHA-256, имя известной сборки, адрес строки |
-| `build NAME\|all --package\|--stock -o` | опубликованная сборка из стока по `patches/chain.json` |
+| `build NAME\|all --package\|--stock -o` | опубликованная сборка из стока по [`patches/chain.json`](tools/z50fw/patches/chain.json) |
 | `recipe RECIPE.json [--package\|--stock] [-o]` | новая сборка из базы и рецепта; манифест и патч рядом |
 | `diff BASE TARGET -o P.z50p.json` | патч из двух образов (только новые байты) |
 | `apply BASE P.z50p.json -o OUT` | применить патч, проверяя хеши базы и результата |
-| `add NAME IMG [--parent auto] --note --workspace --builder` | зарегистрировать новую сборку в `chain.json` (патч от родителя, проверка из стока) |
-| `verify --ws DIR [--only NAME…]` | запустить оригинальные сборщики в дереве `workspace` и сравнить с `chain.json` |
+| `add NAME IMG [--parent auto] --note --workspace --builder` | зарегистрировать новую сборку в [`chain.json`](tools/z50fw/patches/chain.json) (патч от родителя, проверка из стока) |
+| `verify --ws DIR [--only NAME…]` | запустить оригинальные сборщики в дереве `workspace` и сравнить с [`chain.json`](tools/z50fw/patches/chain.json) |
 | `fixcrc IMG [-o]` | пересчитать CRC16 после ручной правки |
 | `card FW.BIN --addons DIR\|ZIP … [--file F] -o DIR\|ZIP` | карта: один `EG1630*.BIN` + дополнения (без чужих BIN и пользовательских CFG) |
 | `workspace --package\|--stock --gcc-bin -o` | дерево для запуска оригинальных `build_*.py` |

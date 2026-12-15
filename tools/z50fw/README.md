@@ -22,9 +22,9 @@ py -3.12 -B z50-sd-mods\tools\z50fw\check_xz.py C:\tmp\Z50-XZ\XZ-card.zip
 ### Earlier XM baseline and rename example
 
 - Guide: [../../FIRMWARE-BUILD.md](../../FIRMWARE-BUILD.md) · [по-русски](../../FIRMWARE-BUILD.ru.md)
-- `patches/chain.json` — build tree, SHA-256 of every build, per-block hashes of the decrypted package (hashes only);
+- [`patches/chain.json`](patches/chain.json) — build tree, SHA-256 of every build, per-block hashes of the decrypted package (hashes only);
   `patches/*.z50p.json` — only our bytes (no Nikon code)
-- `recipes/` — example recipes; `REBUILD-REPORT.md` — what was verified and how
+- [`recipes/`](recipes/) — example recipes; [`REBUILD-REPORT.md`](REBUILD-REPORT.md) — what was verified and how
 
 ## Full path / Полный путь
 
@@ -55,7 +55,7 @@ py z50fw.py info out\EG1630XM.BIN --string "XM 2160 30P"          # SHA, CRC, bu
 py z50fw.py workspace --package D:\nikon\Z_50_0260.bin --gcc-bin <xpack-gcc>\bin -o D:\z50ws   # run original build_*.py
 ```
 
-Check `py z50fw.py list` first. XN exists. The example assumes an unused YB name and a prepared YB image. New build in the chain (see [../../../AGENT-HANDOFF.md](https://github.com/n510z/z50-open-gate/blob/main/collection/AGENT-HANDOFF.md) `4):
+Check `py z50fw.py list` first. XN exists. The example assumes an unused YB name and a prepared YB image. New build in the chain (see [../../../AGENT-HANDOFF.md, §4](https://github.com/n510z/z50-open-gate/blob/main/collection/AGENT-HANDOFF.md#4-a-new-firmware-build-eg-xn-step-by-step)):
 
 ```powershell
 py z50fw.py add YB EG1630YB.BIN --parent XM --note "..." --workspace open+lut/sd-menu-yb/out/EG1630YB.BIN --builder sd-menu-yb/build_yb.py

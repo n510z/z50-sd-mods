@@ -76,7 +76,7 @@ Real camera frames (remote-camera series, Nov 16): menu navigation with keys, re
 
 <img src="https://raw.githubusercontent.com/n510z/z50-apps-menu/main/images/stand/btscan-screen.png" width="640" alt="btscan-screen.png">
 
-The BTSCAN app — Bluetooth gamepad scan and pairing (▽=SELECT, OK=PAIR, MENU=EXIT). A Unicorn stand screenshot with test addresses; on the camera the scan worked from v5 (`z50-apps-menu/docs/archive/apps-dev-log.md`).
+The BTSCAN app — Bluetooth gamepad scan and pairing (▽=SELECT, OK=PAIR, MENU=EXIT). A Unicorn stand screenshot with test addresses; on the camera the scan worked from v5 ([`z50-apps-menu/docs/archive/apps-dev-log.md`](https://github.com/n510z/z50-apps-menu/blob/main/docs/archive/apps-dev-log.md)).
 
 ## 11. `[UNI]` The NES core on the stand
 

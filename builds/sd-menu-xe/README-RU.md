@@ -2,7 +2,7 @@
 
 Сделан из точного [EG1630XD](../sd-menu-xd/README-RU.md) (SHA-256 e5048aff…). Изменены только три места. **На камере не проверялся.** Это не официальное обновление Nikon. Ставится тем же способом EG, что XD: в корне карты должен остаться один EG*.BIN, XD сохранить отдельно.
 
-EG1630XE.BIN (`out/EG1630XE.BIN`) · архив с одним BIN (`out/XD-to-XE.zip`) · [правки и адреса](out/EG1630XE.json) · [хеши](out/release.json) · разбор причины (`../28-Z50-XD-OG30-RING-RU.md`)
+EG1630XE.BIN (`out/EG1630XE.BIN`) · архив с одним BIN (`out/XD-to-XE.zip`) · [правки и адреса](out/EG1630XE.json) · [хеши](out/release.json) · разбор причины ([`../28-Z50-XD-OG30-RING-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/docs/dec2026/28-Z50-XD-OG30-RING-RU.md))
 
 ## Что исправлено
 

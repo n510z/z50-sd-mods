@@ -1,6 +1,6 @@
 # Nikon Z50 MOD 1.2 • стенд C2.60
 
-Передача следующему агенту (`../17-Z50-SD-MOD-HANDOFF-RU.md`) · [Сверка сохранённых результатов](verify_handoff.py)
+Передача следующему агенту ([`../17-Z50-SD-MOD-HANDOFF-RU.md`](../../docs/17-Z50-SD-MOD-HANDOFF-RU.md)) · [Сверка сохранённых результатов](verify_handoff.py)
 
 Образ EG (`out/Z50-MOD.eg`) · Виртуальная карта (`out/Z50-MOD-card.zip`) · [API и рецепты](API-RU.md) · [Контрольные суммы](out/release.json)
 

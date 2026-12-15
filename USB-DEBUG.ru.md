@@ -87,7 +87,7 @@ with WpdCamera() as cam:
 |---|---|---|
 | снять регистры ISP, ресайзера и IMP | `py -3.12 z50-firmware-re\tools\usb\z50_debug.py capture --profile quick --label 4k30-preview` (`full`, `imp-deep`, `playback`, `irq`) | WI/WO/WW |
 | телеметрия LUT | `py -3.12 z50-sd-mods\builds\sd-menu-xa\read_xa.py [--live]` | XA…XM |
-| монитор плеера и экрана | на камере: Настройка → PLAY DEBUG → USB MONITOR → OK (ON); на ПК `z50-sd-mods\builds\sd-menu-xl\Start-Monitor.ps1` | XL, XM |
+| монитор плеера и экрана | на камере: Настройка → PLAY DEBUG → USB MONITOR → OK (ON); на ПК [`z50-sd-mods\builds\sd-menu-xl\Start-Monitor.ps1`](builds/sd-menu-xl/Start-Monitor.ps1) | XL, XM |
 | журнал состояния OG30 и REC | `py -3.12 z50-sd-mods\builds\sd-menu-xl\trace_xl.py` | XL, XM |
 | запись по USB | `py -3.12 z50-firmware-re\tools\usb\z50_record_test.py --app-mode` | любая |
 
@@ -138,9 +138,9 @@ PTP 0x94FF: +0x0c 0x00000000  +0x10 0x11e147e1  +0x14 0x11e14841  (slots 0x11388
 
 | Нужно | Операция | Что перехватывать | Образец |
 |---|---|---|---|
-| вернуть до 4 чисел | `0x94FD` | слот +0x10 | `xa.c` (FEED), `build_usbwrite.py` (FEE4/FEE7) |
+| вернуть до 4 чисел | `0x94FD` | слот +0x10 | [`xa.c`](builds/sd-menu-xa/xa.c) (FEED), `build_usbwrite.py` (FEE4/FEE7) |
 | отдать блок данных на ПК | `0x94FF` | +0x10 (проверка) и +0x14 (отправка `0x104198FC(ctx, src, len, 5000)`) | сборщики S70R/XL (`FEE0`, `FEEB`) |
-| принять данные в камеру | `0x94FE` | **все три**: +0x0C, +0x10, +0x14 | `z50-firmware-re/tools/fwpatch/build_usbwrite.py` (FEE3) |
+| принять данные в камеру | `0x94FE` | **все три**: +0x0C, +0x10, +0x14 | [`z50-firmware-re/tools/fwpatch/build_usbwrite.py`](https://github.com/n510z/z50-firmware-re/blob/main/tools/fwpatch/build_usbwrite.py) (FEE3) |
 
 Урок S146/S147 `[CAM]` про `0x94FE`:
 

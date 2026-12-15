@@ -72,13 +72,13 @@ Use only features supported by the target image. XZ ships with OG25 and OG30. Bo
   placed in stock code. That is why WP…XM are 46–53 KB longer than stock.
 - You choose the `xx` letters (WO, WS, XM…); the camera does not check the name, but the card must hold exactly one `EG1630*.BIN`.
 - Installation: file in the card root → **MENU → SETUP → Firmware version** (the "bare module from the menu" path is proven on
-  the camera, re-flashing 2.60 → 2.60 works — [z50-sapp/docs/fw-signing-service.md](https://github.com/n510z/z50-sapp/blob/main/docs/fw-signing-service.md) `3).
+  the camera, re-flashing 2.60 → 2.60 works — [z50-sapp/docs/fw-signing-service.md, §3](https://github.com/n510z/z50-sapp/blob/main/docs/fw-signing-service.md#3-table-of-z50-flashing-methods)).
 
 ## 2. Requirements
 
 | For | What |
 |---|---|
-| all `z50fw.py` commands | Python 3.10+ (standard library only) |
+| all [`z50fw.py`](tools/z50fw/z50fw.py) commands | Python 3.10+ (standard library only) |
 | stock EG from the Nikon package | official `Z_50_0260.bin` (SHA-256 `69745c9e…1542e49`); the key is recovered automatically, no third-party tools |
 | `asm` edits in recipes | `pip install keystone-engine` |
 | level 3 (sources) | Windows x64, Python 3.12 (`py -3.12`), `pip install keystone-engine capstone unicorn pyelftools numpy pillow`, xPack **arm-none-eabi-gcc 15.2.1-1.1** (`bin` folder) |
@@ -168,7 +168,7 @@ edit type — [recipes/example-XN-asm.json](tools/z50fw/recipes/example-XN-asm.j
 |---|---|
 | which places each build already changed (address, before/after, purpose) | `EG1630xx.json` manifests in [../releases/firmware/](https://github.com/n510z/z50-open-gate/tree/main/collection/releases/firmware) and `builds/sd-menu-*/out/*.json`; the edits themselves — `put()`/`patch()`/`jump()` in `builds/sd-menu-*/build*.py` |
 | find a string and its address | `py z50fw.py info IMG.BIN --string "XM 2160 30P"` |
-| stock functions, tables, calls | [../z50-ghidra](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/README.md), atlas `../z50-qemu-emulator/workspace-2026-12-16/docs/firmware-atlas/INDEX.md`, [../z50-firmware-re](https://github.com/n510z/z50-firmware-re/blob/main/README.md) |
+| stock functions, tables, calls | [../z50-ghidra](https://github.com/n510z/z50-firmware-re/blob/main/z50-ghidra/README.md), atlas [`../z50-qemu-emulator/workspace-2026-12-16/docs/firmware-atlas/INDEX.md`](https://github.com/n510z/z50-qemu-emulator/blob/main/workspace-2026-12-16/docs/firmware-atlas/INDEX.md), [../z50-firmware-re](https://github.com/n510z/z50-firmware-re/blob/main/README.md) |
 | sensor modes, encoder, bitrate, buffers | [../z50-open-gate/DOCS-INDEX.md](https://github.com/n510z/z50-open-gate/blob/main/DOCS-INDEX.md), [../z50-firmware-re/DOCS-INDEX.md](https://github.com/n510z/z50-firmware-re/blob/main/DOCS-INDEX.md) (12-MEMORY-POOLS, 09-ENCODER) |
 | what is dangerous to touch | [../z50-sapp/docs/forbidden-operations.md](https://github.com/n510z/z50-sapp/blob/main/docs/forbidden-operations.md) |
 
@@ -221,12 +221,12 @@ Use a separate workspace. Pick an unused name after checking `py z50fw.py list`.
 | `extract --package [--key] -o` | official package → stock EG (automatic key), SHA-256 checked |
 | `key --package -o key.json` | save the recovered key (nikon-fw-key-tool format); do not publish it |
 | `info IMG… [--string TEXT]` | size, CRC16, SHA-256, known build name, string address |
-| `build NAME\|all --package\|--stock -o` | published build from stock via `patches/chain.json` |
+| `build NAME\|all --package\|--stock -o` | published build from stock via [`patches/chain.json`](tools/z50fw/patches/chain.json) |
 | `recipe RECIPE.json [--package\|--stock] [-o]` | new build from a base and a recipe; manifest and patch alongside |
 | `diff BASE TARGET -o P.z50p.json` | patch from two images (new bytes only) |
 | `apply BASE P.z50p.json -o OUT` | apply a patch, checking base and result hashes |
-| `add NAME IMG [--parent auto] --note --workspace --builder` | register a new build in `chain.json` (patch from its parent, verified from stock) |
-| `verify --ws DIR [--only NAME…]` | run the original builders in a `workspace` tree and compare with `chain.json` |
+| `add NAME IMG [--parent auto] --note --workspace --builder` | register a new build in [`chain.json`](tools/z50fw/patches/chain.json) (patch from its parent, verified from stock) |
+| `verify --ws DIR [--only NAME…]` | run the original builders in a `workspace` tree and compare with [`chain.json`](tools/z50fw/patches/chain.json) |
 | `fixcrc IMG [-o]` | recompute CRC16 after a manual edit |
 | `card FW.BIN --addons DIR\|ZIP … [--file F] -o DIR\|ZIP` | card: one `EG1630*.BIN` + add-ons (no foreign BINs, no user CFG) |
 | `workspace --package\|--stock --gcc-bin -o` | tree for running the original `build_*.py` |

@@ -31,7 +31,7 @@
 
 QEMU загружал готовый XB [с IR2](report/qemu-ir2.json) и [с пустой картой](report/qemu-blank.json). После загрузки выполнены изолированные вызовы 104f232a и USB-диагностики. [DSC_0312.MOV](report/movies.json) из S197 декодирован программно на ПК, все 162 кадра согласуются с размером слота. В QEMU не проигрывался ролик через меню. Не проверены аппаратное декодирование потока выше стандартного размера кадра AVC 5.1, фактический вход из парсера, LCD, HDMI, звук и перемотка.
 
-Сверялись обзор цепочки Z50 и M10V (`../../isledovania/2026-12-04-Z50-H264-PLAYBACK-RU.md`), [модель кодера EXPEED](https://github.com/abaeyens/qemu-expeed/blob/2a29e303ead1888c52a3b2e3fcb9c70c4cb2e209/qemu/expeed6_h264.c#L1-L10), [работа с RAW у Z30](https://github.com/WonderLantern/wonder-lantern-z30/blob/acf7cb18a96fdef65c280e6b09b454253beaca82/docs/aspect-raw-playback-v43.md). Адреса и размеры взяты только из Z50 C2.60. Перенос кода Sony, Sigma или GoPro не потребовался.
+Сверялись обзор цепочки Z50 и M10V ([`../../isledovania/2026-12-04-Z50-H264-PLAYBACK-RU.md`](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-04-Z50-H264-PLAYBACK-RU.md)), [модель кодера EXPEED](https://github.com/abaeyens/qemu-expeed/blob/2a29e303ead1888c52a3b2e3fcb9c70c4cb2e209/qemu/expeed6_h264.c#L1-L10), [работа с RAW у Z30](https://github.com/WonderLantern/wonder-lantern-z30/blob/acf7cb18a96fdef65c280e6b09b454253beaca82/docs/aspect-raw-playback-v43.md). Адреса и размеры взяты только из Z50 C2.60. Перенос кода Sony, Sigma или GoPro не потребовался.
 
 Воспроизведение проверок из каталога sd-menu-xb с зависимостями проекта
 

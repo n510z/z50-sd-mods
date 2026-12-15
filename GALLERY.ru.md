@@ -76,7 +76,7 @@ LIVE GUIDES: спирали, золотое сечение, правило тр�
 
 <img src="https://raw.githubusercontent.com/n510z/z50-apps-menu/main/images/stand/btscan-screen.png" width="640" alt="btscan-screen.png">
 
-Приложение BTSCAN — поиск и сопряжение Bluetooth-геймпада (▽=SELECT, OK=PAIR, MENU=EXIT). Снимок со стенда Unicorn, адреса тестовые; на камере поиск заработал в версии v5 (журнал `z50-apps-menu/docs/archive/apps-dev-log.ru.md`).
+Приложение BTSCAN — поиск и сопряжение Bluetooth-геймпада (▽=SELECT, OK=PAIR, MENU=EXIT). Снимок со стенда Unicorn, адреса тестовые; на камере поиск заработал в версии v5 (журнал [`z50-apps-menu/docs/archive/apps-dev-log.ru.md`](https://github.com/n510z/z50-apps-menu/blob/main/docs/archive/apps-dev-log.ru.md)).
 
 ## 11. `[UNI]` NES-ядро на стенде
 
