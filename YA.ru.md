@@ -2,21 +2,59 @@
 
 [English](README.md)
 
-**Что вы получите** — `out-YA\YA-card.zip` с одним `EG1630YA.BIN`, 98 файлами в `MODS` и пустой папкой `MODS/LOGS`. В комплекте 10 меню, два режима Open Gate (3840×2560 25p, 3216×2160 30p), 17 LUT для фото и видео, OFF, приложения CAL, сетки и инструменты. На новой карте LUT выключен. Linux, сторонние игры и пользовательские настройки сюда не входят.
+## Nikon Z50 C2.60 · YA · Windows и macOS / Windows and macOS
 
-**YA — экспериментальная версия для Nikon Z 50 C2.60.** Проверена в Unicorn. На физической камере работа YA пока не подтверждена. Изменённая прошивка может привести к сбою загрузки.
+**RU** · Для последней экспериментальной версии YA достаточно этой папки и вашего файла Nikon. В комплекте Open Gate 3840×2560 25p и 3216×2160 30p, 17 LUT, 10 меню, 10 приложений NKA, сетки и инструменты. В YA изменено ожидание готовности ISP при выборе LUT. Команда `z50fw.py latest` по-прежнему собирает предыдущую XZ.
 
-## Один репозиторий
+**EN** · This folder and your Nikon file are enough to build YA, the latest experimental version. It includes Open Gate 3840×2560 25p and 3216×2160 30p, 17 LUTs, 10 menus, 10 NKA apps, guides and tools. YA changes how the LUT picker waits for the ISP. The separate `z50fw.py latest` command still builds the earlier XZ.
 
-1. Скачайте `z50-sd-mods` целиком или распакуйте компактный `Z50-YA-builder.zip` на ПК. Достаточно одного варианта. Папка `github2` и другие репозитории для этой сборки не требуются.
-2. Установите Python 3.12 с командой `py` для Windows. Положите свой официальный пакет Nikon Z 50 C2.60 `Z_50_0260.bin` рядом с `BUILD-YA.cmd`. Штатная прошивка в исходники не включена.
-3. Запустите `BUILD-YA.cmd` двойным щелчком. Либо выполните команду ниже в PowerShell из папки с этим файлом. Для повторной сборки выберите новую папку вывода.
+> **Только оригинальная Z50.** YA пока не проверена на камере. Установка может нарушить загрузку. Сборщик работает на компьютере и ничего не устанавливает.
+>
+> **Original Z50 only.** YA has not yet been validated on a camera. Installation can prevent startup. The builder runs locally and installs nothing.
+
+### 1. Подготовка / Get the files
+
+| Русский | English |
+|---|---|
+| [Скачайте ZIP этого проекта](https://github.com/n510z/z50-sd-mods/archive/refs/heads/main.zip) и распакуйте на компьютер. Откройте папку с `build.py`. | [Download this project](https://github.com/n510z/z50-sd-mods/archive/refs/heads/main.zip), extract it on your computer and open the folder containing `build.py`. |
+| Установите [Python 3.12](https://www.python.org/downloads/release/python-31210/). Оставьте около 1 ГБ свободного места. | Install [Python 3.12](https://www.python.org/downloads/release/python-31210/). Allow about 1 GB of free space. |
+| Скачайте [Z 50 C2.60 у Nikon](https://downloadcenter.nikonimglib.com/en/download/fw/555.html). Положите `Z_50_0260.bin` **рядом с build.py**. | Download [Z 50 C2.60 from Nikon](https://downloadcenter.nikonimglib.com/en/download/fw/555.html). Put `Z_50_0260.bin` **next to build.py**. |
+
+### 2. Сборка / Build
+
+**Windows** · В адресной строке Проводника в этой папке введите `powershell` и нажмите Enter. / Type `powershell` in the folder's address bar in File Explorer and press Enter.
 
 ```powershell
-py -3.12 -B experiments\ya-isp\build_ya.py --package .\Z_50_0260.bin -o .\out-YA
+py -3.12 -I -S -B build.py
 ```
 
-Дождитесь `PASS YA candidate`. Проверка XZ в середине сборки ожидаема. YA использует её как основу. Отдельная команда `z50fw.py latest` по-прежнему выдаёт XZ.
+**macOS** · В Терминале введите `cd` и пробел, перетащите папку из Finder и нажмите Return. / In Terminal, type `cd` and a space, drag the folder from Finder and press Return.
+
+```sh
+python3.12 -I -S -B build.py
+```
+
+### 3. Проверка / Verify
+
+**RU** · Дождитесь **`PASS YA 99/99`**. Сначала собирается XZ, затем YA. Результат в `out-YA/SD-card/`, копия в `out-YA/YA-card.zip`. Повторный запуск создаст `out-YA-2` и далее. Если проверка не прошла, остановитесь.
+
+**EN** · Wait for **`PASS YA 99/99`**. XZ is built first, then YA. Find the files in `out-YA/SD-card/` and a ZIP copy in `out-YA/YA-card.zip`. Subsequent runs create `out-YA-2`, etc. Stop if verification fails.
+
+**EG1630YA.BIN · SHA-256**
+
+`9f2e6e8975db9da71ddf1c17e400897c24821709c1e769c7a0ee1841126ba139`
+
+**RU** · Перед переносом сохраните резервную копию карты. В корень чистой SD идут только `EG1630YA.BIN` и папка `MODS` из `SD-card`. На карте должен быть один `EG1630*.BIN`. Замена одних MODS не обновит XZ до YA.
+
+**EN** · Back up your card first. Copy only `EG1630YA.BIN` and `MODS` from `SD-card` to the root of a clean card. Keep one `EG1630*.BIN` there. Replacing MODS alone will not upgrade XZ to YA.
+
+### Если возникли вопросы
+
+- На Mac при ошибке `command not found` после установки Python.org откройте новый Терминал и попробуйте `/Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12 -I -S -B build.py` в папке проекта.
+- При ошибке входного файла проверьте имя, модель и версию C2.60. Не переименовывайте пакет другой камеры.
+- Проверить файлы на Mac можно из папки результата командой `cd SD-card && shasum -a 256 -c ../SD-card-SHA256.txt`. Ожидаются 99 строк OK. ZIP на разных системах может отличаться служебными полями. Сверяйте содержимое.
+- В отдельном комплекте на Mac с Python 3.12.7 прошли две сборки. В Windows проверена команда из этого репозитория. Это проверка файлов. Физический тест YA ещё нужен.
+- Альтернативный запуск через `BUILD-YA.cmd` создаёт ZIP и BIN, завершается на `PASS YA candidate`. Для распакованной папки и проверки 99/99 используйте `build.py`.
 
 ## Перенос на карту
 
@@ -26,7 +64,3 @@ py -3.12 -B experiments\ya-isp\build_ya.py --package .\Z_50_0260.bin -o .\out-YA
 2. Распакуйте **содержимое** `YA-card.zip` в корень SD. Проверьте `EG1630YA.BIN` и `MODS/MENU/MOD01.Z50` в корне и по указанному пути. Должен быть ровно один образ `EG1630*.BIN`. Сборщик, исходный пакет Nikon и сам ZIP на карту копировать не нужно.
 3. Если уже установлен полный комплект XZ с ZC3 и CAL VIDEO V5, файлы MODS совпадают с YA. Сохраните свои настройки и замените только предыдущий BIN. Для исправления Picture Control нужна установка YA через меню версии прошивки на камере с полностью заряженной батареей. Не прерывайте обновление.
 4. После запуска откройте **i → Picture Control** и выберите LUT. Дождитесь `YA ISP READY` и нажмите OK. Во время `YA LOADING ISP` кнопка MENU отменяет ожидание. Если ожидание завершилось без применения, откройте меню снова. Метка `XZ 2160 30P` сохранена для совместимости CAL.
-
-SHA-256 образа EG1630YA.BIN
-
-`9f2e6e8975db9da71ddf1c17e400897c24821709c1e769c7a0ee1841126ba139`

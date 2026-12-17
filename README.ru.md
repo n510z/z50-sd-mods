@@ -3,51 +3,63 @@
 [English version](README.md)
 
 <!-- quick-start -->
-**RU**  Здесь можно собрать прошивку XZ для Nikon Z50 с двумя режимами Open Gate и 17 профилями цвета. Набор MODS содержит приложения и таблицы для SD-карты.
+## Nikon Z50 C2.60 · YA · Windows и macOS / Windows and macOS
 
-**EN**  Build XZ firmware for the Nikon Z50 with two Open Gate modes and 17 colour profiles. The MODS folder provides apps and tables for the SD card.
+**RU** · Для последней экспериментальной версии YA достаточно этой папки и вашего файла Nikon. В комплекте Open Gate 3840×2560 25p и 3216×2160 30p, 17 LUT, 10 меню, 10 приложений NKA, сетки и инструменты. В YA изменено ожидание готовности ISP при выборе LUT. Команда `z50fw.py latest` по-прежнему собирает предыдущую XZ.
 
-## Проверка на ПК · Check on your PC
+**EN** · This folder and your Nikon file are enough to build YA, the latest experimental version. It includes Open Gate 3840×2560 25p and 3216×2160 30p, 17 LUTs, 10 menus, 10 NKA apps, guides and tools. YA changes how the LUT picker waits for the ISP. The separate `z50fw.py latest` command still builds the earlier XZ.
+
+> **Только оригинальная Z50.** YA пока не проверена на камере. Установка может нарушить загрузку. Сборщик работает на компьютере и ничего не устанавливает.
+>
+> **Original Z50 only.** YA has not yet been validated on a camera. Installation can prevent startup. The builder runs locally and installs nothing.
+
+### 1. Подготовка / Get the files
 
 | Русский | English |
 |---|---|
-| Для проверки нужен только Python 3.12. Официальный файл Nikon потребуется на этапе сборки. | The input check uses Python 3.12 alone. Building the firmware requires your official Nikon file. |
-| `XZ-INPUTS-PASS` проверяет связи 21 патча и SHA-256 всех 98 файлов MODS. | `XZ-INPUTS-PASS` checks the metadata chain for 21 patches and the hashes of all 98 MODS files. |
+| [Скачайте ZIP этого проекта](https://github.com/n510z/z50-sd-mods/archive/refs/heads/main.zip) и распакуйте на компьютер. Откройте папку с `build.py`. | [Download this project](https://github.com/n510z/z50-sd-mods/archive/refs/heads/main.zip), extract it on your computer and open the folder containing `build.py`. |
+| Установите [Python 3.12](https://www.python.org/downloads/release/python-31210/). Оставьте около 1 ГБ свободного места. | Install [Python 3.12](https://www.python.org/downloads/release/python-31210/). Allow about 1 GB of free space. |
+| Скачайте [Z 50 C2.60 у Nikon](https://downloadcenter.nikonimglib.com/en/download/fw/555.html). Положите `Z_50_0260.bin` **рядом с build.py**. | Download [Z 50 C2.60 from Nikon](https://downloadcenter.nikonimglib.com/en/download/fw/555.html). Put `Z_50_0260.bin` **next to build.py**. |
 
-**Code → Download ZIP** · Распакуйте проект и откройте PowerShell в папке с [reproduce.py](reproduce.py). / Extract the project and open PowerShell in the folder containing [reproduce.py](reproduce.py).
+### 2. Сборка / Build
 
-```powershell
-py -3.12 -B reproduce.py
-```
-
-### Сборка XZ · Build XZ
-
-**RU**  Положите официальный `Z_50_0260.bin` от Nikon Z50 C2.60 рядом с README. Выберите новую папку вывода. Ожидайте `PASS 99 files`. Изменённая прошивка может нарушить загрузку камеры.
-
-**EN**  Place the official Nikon Z50 C2.60 `Z_50_0260.bin` beside this README. Use a fresh output folder. Expect `PASS 99 files`. Modified firmware can prevent the camera from starting.
+**Windows** · В адресной строке Проводника в этой папке введите `powershell` и нажмите Enter. / Type `powershell` in the folder's address bar in File Explorer and press Enter.
 
 ```powershell
-py -3.12 -B tools\z50fw\z50fw.py latest --package .\Z_50_0260.bin -o out-XZ
-py -3.12 -B tools\z50fw\check_xz.py out-XZ\XZ-card.zip
+py -3.12 -I -S -B build.py
 ```
 
-**RU** · [Сборка](FIRMWARE-BUILD.ru.md) · [Карта и меню](GUIDE.ru.md) · [Вариант YA](YA.ru.md)
+**macOS** · В Терминале введите `cd` и пробел, перетащите папку из Finder и нажмите Return. / In Terminal, type `cd` and a space, drag the folder from Finder and press Return.
 
-**EN** · [Build](FIRMWARE-BUILD.md) · [Card and menus](GUIDE.md) · [YA variant](YA.md)
+```sh
+python3.12 -I -S -B build.py
+```
+
+### 3. Проверка / Verify
+
+**RU** · Дождитесь **`PASS YA 99/99`**. Сначала собирается XZ, затем YA. Результат в `out-YA/SD-card/`, копия в `out-YA/YA-card.zip`. Повторный запуск создаст `out-YA-2` и далее. Если проверка не прошла, остановитесь.
+
+**EN** · Wait for **`PASS YA 99/99`**. XZ is built first, then YA. Find the files in `out-YA/SD-card/` and a ZIP copy in `out-YA/YA-card.zip`. Subsequent runs create `out-YA-2`, etc. Stop if verification fails.
+
+**EG1630YA.BIN · SHA-256**
+
+`9f2e6e8975db9da71ddf1c17e400897c24821709c1e769c7a0ee1841126ba139`
+
+**RU** · Перед переносом сохраните резервную копию карты. В корень чистой SD идут только `EG1630YA.BIN` и папка `MODS` из `SD-card`. На карте должен быть один `EG1630*.BIN`. Замена одних MODS не обновит XZ до YA.
+
+**EN** · Back up your card first. Copy only `EG1630YA.BIN` and `MODS` from `SD-card` to the root of a clean card. Keep one `EG1630*.BIN` there. Replacing MODS alone will not upgrade XZ to YA.
+
+[Карта, обновление и LUT](YA.ru.md) · [SD card, update and LUTs](YA.md) · [Меню](GUIDE.ru.md) · [Menus](GUIDE.md) · [Видео / Video](https://youtu.be/uACvmyoeXV8)
+
+Для проверки исходных файлов XZ без пакета Nikon используйте `py -3.12 -B reproduce.py` (Windows) или `python3.12 -B reproduce.py` (macOS). / To check the XZ inputs without Nikon firmware, run the same command for your OS. Expect `XZ-INPUTS-PASS`.
+
+[Проверки YA / YA tests](experiments/ya-isp/README.md) · [Все репозитории / All repositories](https://github.com/n510z)
 
 [Опыты по теме / Related tests (reports in Russian)](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/2026-12-03-round2-lut-opengate/README.ru.md) · [Все 12 серий / All 12 series](https://github.com/n510z/z50-open-gate/blob/main/collection/workspace-archive/isledovania/README.ru.md)
 
 <!-- /quick-start -->
 
 > **[Поддержать проект](https://donatr.ee/zondst/)** · Разработка заняла почти два месяца. Ваша поддержка поможет продолжить исследования Nikon Z50, тестировать новые функции на камере и выпускать обновления.
-
-## Прошивка YA · один репозиторий
-
-Для сборки нужен только один репозиторий — `z50-sd-mods`. Нужны Windows, Python 3.12 и официальный пакет Nikon Z 50 C2.60. Поместите `Z_50_0260.bin` рядом с [BUILD-YA.cmd](BUILD-YA.cmd) и запустите его двойным щелчком. [Пошаговая инструкция](YA.ru.md).
-
-В `out-YA/YA-card.zip` входят `EG1630YA.BIN`, 98 файлов MODS и пустая папка LOGS. Распакуйте содержимое ZIP в корень подготовленной карты. На карте должен остаться один `EG1630*.BIN`. Команда `latest` закреплена за XZ.
-
-**Экспериментальная сборка.** YA повторяет применение LUT при раннем входе в Picture Control. [Испытания в Unicorn](experiments/ya-isp/README.ru.md). На физической камере результат пока не подтверждён. Изменённая прошивка может вызвать сбой загрузки.
 
 **XZ · 16 декабря 2026**. Два режима записи Open Gate и 17 общих LUT. [CAM] Предыдущие серии JPEG и MOV на XZ. [UNI] Итоговые таблицы ZC3 и CAL VIDEO V5.
 

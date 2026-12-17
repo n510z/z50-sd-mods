@@ -16,7 +16,7 @@ def read(name):
 
 def inputs():
     paths = {n: n for n in (
-        'LICENSE', '.gitignore', '.gitattributes', 'BUILD-YA.cmd',
+        'LICENSE', '.gitignore', '.gitattributes', 'BUILD-YA.cmd', 'build.py',
         'experiments/ya-isp/build_ya.py', 'experiments/ya-isp/YA.json',
         TOOLS + 'check_xz.py', TOOLS + 'z50fw.py', TOOLS + 'patches/chain.json',
         XZ + 'kit.sha256.json', XZ + 'cal3/installed-picker.json')}
