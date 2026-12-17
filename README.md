@@ -9,9 +9,13 @@
 
 **EN** · This folder and your Nikon file are enough to build YA, the latest experimental version. It includes Open Gate 3840×2560 25p and 3216×2160 30p, 17 LUTs, 10 menus, 10 NKA apps, guides and tools. YA changes how the LUT picker waits for the ISP. The separate `z50fw.py latest` command still builds the earlier XZ.
 
-> **Только оригинальная Z50.** YA пока не проверена на камере. Установка может нарушить загрузку. Сборщик работает на компьютере и ничего не устанавливает.
+> **Только для оригинальной Nikon Z50, база C2.60.** Для сборки камера и карта не нужны.
 >
-> **Original Z50 only.** YA has not yet been validated on a camera. Installation can prevent startup. The builder runs locally and installs nothing.
+> **Автор проекта проверил YA на реальной Nikon Z50.** Прошивка остаётся экспериментальной. При обновлении возможен сбой, после которого камера перестанет загружаться. Если это произошло, сначала прочитайте [руководство по восстановлению Z50 через SAPP](https://github.com/n510z/z50-sapp/blob/main/docs/rescue-guide.ru.md). Восстановление не гарантировано.
+>
+> **Original Nikon Z50 only, based on C2.60.** You can build without a camera or SD card.
+>
+> **The project author tested YA on a physical Nikon Z50.** This firmware is still experimental. An update can fail and leave the camera unable to start. If that happens, read the [Z50 SAPP recovery guide](https://github.com/n510z/z50-sapp/blob/main/docs/rescue-guide.md) before attempting recovery. Recovery is not guaranteed.
 
 ### 1. Подготовка / Get the files
 
@@ -67,7 +71,7 @@ python3.12 -I -S -B build.py
 
 ## On the Nikon Z50 display
 
-Compare the colours of the remote buttons in the preview. The video does not identify the firmware build. YA still needs testing on the camera. Select a frame to watch that moment on YouTube.
+Compare the colours of the remote buttons in the preview. The video does not identify the firmware build. Select a frame to watch that moment on YouTube.
 
 | LUT off | Infrared Vibes LUT | Aerochrome LUT |
 | --- | --- | --- |

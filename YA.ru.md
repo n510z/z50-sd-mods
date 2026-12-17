@@ -8,9 +8,13 @@
 
 **EN** · This folder and your Nikon file are enough to build YA, the latest experimental version. It includes Open Gate 3840×2560 25p and 3216×2160 30p, 17 LUTs, 10 menus, 10 NKA apps, guides and tools. YA changes how the LUT picker waits for the ISP. The separate `z50fw.py latest` command still builds the earlier XZ.
 
-> **Только оригинальная Z50.** YA пока не проверена на камере. Установка может нарушить загрузку. Сборщик работает на компьютере и ничего не устанавливает.
+> **Только для оригинальной Nikon Z50, база C2.60.** Для сборки камера и карта не нужны.
 >
-> **Original Z50 only.** YA has not yet been validated on a camera. Installation can prevent startup. The builder runs locally and installs nothing.
+> **Автор проекта проверил YA на реальной Nikon Z50.** Прошивка остаётся экспериментальной. При обновлении возможен сбой, после которого камера перестанет загружаться. Если это произошло, сначала прочитайте [руководство по восстановлению Z50 через SAPP](https://github.com/n510z/z50-sapp/blob/main/docs/rescue-guide.ru.md). Восстановление не гарантировано.
+>
+> **Original Nikon Z50 only, based on C2.60.** You can build without a camera or SD card.
+>
+> **The project author tested YA on a physical Nikon Z50.** This firmware is still experimental. An update can fail and leave the camera unable to start. If that happens, read the [Z50 SAPP recovery guide](https://github.com/n510z/z50-sapp/blob/main/docs/rescue-guide.md) before attempting recovery. Recovery is not guaranteed.
 
 ### 1. Подготовка / Get the files
 
@@ -53,7 +57,7 @@ python3.12 -I -S -B build.py
 - На Mac при ошибке `command not found` после установки Python.org откройте новый Терминал и попробуйте `/Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12 -I -S -B build.py` в папке проекта.
 - При ошибке входного файла проверьте имя, модель и версию C2.60. Не переименовывайте пакет другой камеры.
 - Проверить файлы на Mac можно из папки результата командой `cd SD-card && shasum -a 256 -c ../SD-card-SHA256.txt`. Ожидаются 99 строк OK. ZIP на разных системах может отличаться служебными полями. Сверяйте содержимое.
-- В отдельном комплекте на Mac с Python 3.12.7 прошли две сборки. В Windows проверена команда из этого репозитория. Это проверка файлов. Физический тест YA ещё нужен.
+- В отдельном комплекте на Mac с Python 3.12.7 прошли две сборки. В Windows проверена команда из этого репозитория. Эти проверки относятся к файлам сборки.
 - Альтернативный запуск через `BUILD-YA.cmd` создаёт ZIP и BIN, завершается на `PASS YA candidate`. Для распакованной папки и проверки 99/99 используйте `build.py`.
 
 ## Перенос на карту
